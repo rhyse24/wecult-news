@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2822,
+  "totalArticles": 2825,
   "runs": [
+    {
+      "timestamp": "2026-11-28T14:01:09.630Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 208,
+      "totalCandidates": 42,
+      "written": [
+        {
+          "title": "‘Spider-Man: Brand New Day’ Hits No. 1 on Netflix in Nearly 40 Countries; No US Release Yet",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "slug": "d7ff0fe6-spider-man-brand-new-day-hits-no-1-on-netflix-in-nearly-40-c"
+        },
+        {
+          "title": "‘The Child’ Netflix Review: Belén Cuesta Leads a Moving Spanish Drama on Real-Life Tragedy",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 11,
+          "slug": "78808d6c-the-child-netflix-review-beln-cuesta-leads-a-moving-spanish-"
+        },
+        {
+          "title": "Danny McBride’s Cult HBO Comedy Series Heading to Netflix for the First Time",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 10,
+          "slug": "e02e8ab3-danny-mcbrides-cult-hbo-comedy-series-heading-to-netflix-for"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-28T12:01:17.165Z",
       "status": "success",
@@ -2299,39 +2331,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-16T20:23:10.957Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 243,
-      "totalCandidates": 24,
-      "written": [
-        {
-          "title": "‘The Odyssey’ Cinematographer Hoyte van Hoytema Breaks Down Filming Climactic Thunderstorm Scene in Imax",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "e294b6fc-the-odyssey-cinematographer-hoyte-van-hoytema-breaks-down-fi"
-        },
-        {
-          "title": "Every MCU Post-Credits Scene That Sets Up Avengers: Doomsday Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "slug": "0c0141d2-every-mcu-post-credits-scene-that-sets-up-avengers-doomsday-"
-        },
-        {
-          "title": "In Choosing Robert Pattinson, Bond Producers Have Taken the Safe Bet — But Is It the Right One? (Opinion)",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "4b1bc431-in-choosing-robert-pattinson-bond-producers-have-taken-the-s"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-28T12:01:17.165Z"
+  "lastUpdated": "2026-11-28T14:01:09.630Z"
 }
