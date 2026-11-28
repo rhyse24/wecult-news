@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2825,
+  "totalArticles": 2828,
   "runs": [
+    {
+      "timestamp": "2026-11-28T16:01:17.041Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 196,
+      "totalCandidates": 76,
+      "written": [
+        {
+          "title": " The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 15,
+          "slug": "b7f0ea5f-the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-"
+        },
+        {
+          "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "cee2d6f3-gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-"
+        },
+        {
+          "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "772113d4-concern-for-rumored-the-simpsons-hit-run-remake-amid-radical"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-28T14:01:09.630Z",
       "status": "success",
@@ -2299,39 +2331,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-17T00:26:47.663Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 251,
-      "totalCandidates": 82,
-      "written": [
-        {
-          "title": "Delete GTA 6 For A Chance To Win Another Game",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "c5ec57e0-delete-gta-6-for-a-chance-to-win-another-game"
-        },
-        {
-          "title": "The Head Of GTA 6’s Parent Company Helped Make One Of The Best Christmas Movies Of All Time",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "eea9d1ff-the-head-of-gta-6s-parent-company-helped-make-one-of-the-bes"
-        },
-        {
-          "title": " GTA 6 online rumors: When might the inevitable multiplayer launch happen? ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "db32c4d6-gta-6-online-rumors-when-might-the-inevitable-multiplayer-la"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-28T14:01:09.630Z"
+  "lastUpdated": "2026-11-28T16:01:17.041Z"
 }
