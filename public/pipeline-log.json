@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2828,
+  "totalArticles": 2829,
   "runs": [
+    {
+      "timestamp": "2026-11-28T19:32:55.911Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 196,
+      "totalCandidates": 21,
+      "written": [
+        {
+          "title": "Scout Willis, Will Peltz and Kurt Deimer to Star in Indie Thriller ‘The Prostitute’ (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "1d79d212-scout-willis-will-peltz-and-kurt-deimer-to-star-in-indie-thr"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-28T16:01:17.041Z",
       "status": "success",
@@ -2313,25 +2331,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-17T04:53:15.786Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 252,
-      "totalCandidates": 52,
-      "written": [
-        {
-          "title": "VisionQuest Proved That Wanda Maximoff Is an Anchor of the MCU",
-          "category": "tv",
-          "source": "Den of Geek TV",
-          "score": 15,
-          "slug": "f61fcd9a-visionquest-proved-that-wanda-maximoff-is-an-anchor-of-the-m"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-28T16:01:17.041Z"
+  "lastUpdated": "2026-11-28T19:32:55.911Z"
 }
