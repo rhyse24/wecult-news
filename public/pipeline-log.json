@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2837,
+  "totalArticles": 2840,
   "runs": [
+    {
+      "timestamp": "2026-11-29T13:22:14.332Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 181,
+      "totalCandidates": 83,
+      "written": [
+        {
+          "title": "Zelda: Ocarina Of Time Vets Love The Remake, But What About A First Timer?",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "slug": "70eb606d-zelda-ocarina-of-time-vets-love-the-remake-but-what-about-a-"
+        },
+        {
+          "title": "5 Games That Rival 'GTA 6'",
+          "category": "games",
+          "source": "Collider Games",
+          "score": 13,
+          "slug": "3488456f-5-games-that-rival-gta-6"
+        },
+        {
+          "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 12,
+          "slug": "276236b9-the-sony-playstation-dualsense-edge-controller-drops-to-152-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-29T09:26:25.214Z",
       "status": "success",
@@ -2259,39 +2291,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-18T01:56:59.369Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 266,
-      "totalCandidates": 49,
-      "written": [
-        {
-          "title": "Paul Bettany and Ruaridh Mollica Can Finally Talk About Those ‘VisionQuest’ Spoilers",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 16,
-          "slug": "a42fc98f-paul-bettany-and-ruaridh-mollica-can-finally-talk-about-thos"
-        },
-        {
-          "title": "‘The Body’ Creator Quinn Shephard on Quitting Acting and Turning Religious Trauma Into Queer, Catholic Ecstasy",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "6f07c7c4-the-body-creator-quinn-shephard-on-quitting-acting-and-turni"
-        },
-        {
-          "title": "‘The Body’ Debuts With 5.1 Million Views in Five Days",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "ce549f50-the-body-debuts-with-51-million-views-in-five-days"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-29T09:26:25.214Z"
+  "lastUpdated": "2026-11-29T13:22:14.332Z"
 }
