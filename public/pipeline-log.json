@@ -1,6 +1,31 @@
 {
-  "totalArticles": 2832,
+  "totalArticles": 2834,
   "runs": [
+    {
+      "timestamp": "2026-11-29T02:19:07.377Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 202,
+      "totalCandidates": 6,
+      "written": [
+        {
+          "title": "Fear is the Mind Killer: Comics for DUNE Fans",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 8,
+          "slug": "5921d255-fear-is-the-mind-killer-comics-for-dune-fans"
+        },
+        {
+          "title": "Where Fiona Shaw Finds ‘Unmatchable and Seemingly Simple Joy’",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 4,
+          "slug": "aff1a358-where-fiona-shaw-finds-unmatchable-and-seemingly-simple-joy"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-28T22:52:21.539Z",
       "status": "success",
@@ -2274,39 +2299,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-17T13:37:01.133Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 257,
-      "totalCandidates": 55,
-      "written": [
-        {
-          "title": "Disney+ and Hulu App Merger Slated to Be Complete in December",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "c8b03802-disney-and-hulu-app-merger-slated-to-be-complete-in-december"
-        },
-        {
-          "title": " TV Spy — The Hunting Wives, Blade Runner 2099, and all the US dramas you can watch on UK services: 21-27 November ",
-          "category": "tv",
-          "source": "What to Watch",
-          "score": 13,
-          "slug": "36253c16-tv-spy-the-hunting-wives-blade-runner-2099-and-all-the-us-dr"
-        },
-        {
-          "title": "5 TV Shows To Watch If You Like The Body",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "ddbcb063-5-tv-shows-to-watch-if-you-like-the-body"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-28T22:52:21.539Z"
+  "lastUpdated": "2026-11-29T02:19:07.377Z"
 }
