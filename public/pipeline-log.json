@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2829,
+  "totalArticles": 2832,
   "runs": [
+    {
+      "timestamp": "2026-11-28T22:52:21.539Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 202,
+      "totalCandidates": 35,
+      "written": [
+        {
+          "title": "Webtoon-Based Live-Action Series Portraits of Delusion Sets January 6 Premiere on Disney+",
+          "category": "tv",
+          "source": "Anime News Network",
+          "score": 10,
+          "slug": "fde6c62d-webtoon-based-live-action-series-portraits-of-delusion-sets-"
+        },
+        {
+          "title": "High Potential Star Kaitlin Olson Was In An Animated Series With Matthew McConaughey As Elvis",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 9,
+          "slug": "a3969dbe-high-potential-star-kaitlin-olson-was-in-an-animated-series-"
+        },
+        {
+          "title": "‘The Further Mis-Adventures of Cliff Booth’ Ending Explained and Our Burning Questions",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 8,
+          "slug": "6ff56411-the-further-mis-adventures-of-cliff-booth-ending-explained-a"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-28T19:32:55.911Z",
       "status": "quota",
@@ -2274,64 +2306,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-17T09:12:40.777Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 255,
-      "totalCandidates": 23,
-      "written": [
-        {
-          "title": "‘Spider-Man: Brand New Day’ Extended Cut Sets December Release Date in Theaters",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "05d2f521-spider-man-brand-new-day-extended-cut-sets-december-release-"
-        },
-        {
-          "title": "3 Best Movies on Prime Video This Week (Nov 16-20)",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "slug": "2f3f8be8-3-best-movies-on-prime-video-this-week-nov-16-20"
-        },
-        {
-          "title": "Jennifer Lawrence Reunites With ‘Hunger Games’ Co-Star Josh Hutcherson at ‘Sunrise on the Reaping’ World Premiere",
-          "category": "film",
-          "source": "Variety",
-          "score": 10,
-          "slug": "3c029ccc-jennifer-lawrence-reunites-with-hunger-games-co-star-josh-hu"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Zendaya Felt ‘Incredibly Nervous’ While Shooting ‘The Odyssey’ but Credits Tom Holland for Supporting Her: He Was ‘in the Corner Like, “You Got This”’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        },
-        {
-          "title": "Why Franklin Richards Could Be The Key To Avengers: Doomsday",
-          "category": "film",
-          "source": "Looper",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Elizabeth Debicki Says ‘Tenet’ Co-Star Robert Pattinson Will Be the ‘Perfect’ James Bond: ‘I’m So Thrilled’",
-          "category": "film",
-          "source": "Variety",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-11-28T19:32:55.911Z"
+  "lastUpdated": "2026-11-28T22:52:21.539Z"
 }
