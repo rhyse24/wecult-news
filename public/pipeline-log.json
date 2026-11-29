@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2834,
+  "totalArticles": 2837,
   "runs": [
+    {
+      "timestamp": "2026-11-29T09:26:25.214Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 197,
+      "totalCandidates": 22,
+      "written": [
+        {
+          "title": "‘Hunger Games: Sunrise on the Reaping’ Carts Away $22.5M at Black Friday Box Office as ‘Hexed’ Fizzles",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 15,
+          "slug": "d128751a-hunger-games-sunrise-on-the-reaping-carts-away-225m-at-black"
+        },
+        {
+          "title": "Reza Rahadian’s Gambar Gerak Unveils His Sophomore Directorial Feature ‘Casparina,’ ‘Jangan Lupa Maghrib’ and Prison Island Doc (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "11cf3b8d-reza-rahadians-gambar-gerak-unveils-his-sophomore-directoria"
+        },
+        {
+          "title": "Yosep Anggi Noen’s ‘Tiket Satu Arah,’ Anggita Puri’s ‘Satu per Satu’ Are First Films for Indonesia’s Sinerona",
+          "category": "film",
+          "source": "Variety",
+          "score": 7,
+          "slug": "d5e05979-yosep-anggi-noens-tiket-satu-arah-anggita-puris-satu-per-sat"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "8 Movies You're Not Allowed To Watch",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 9,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-11-29T06:01:00.459Z",
       "status": "quota",
@@ -2251,39 +2291,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-17T21:52:24.783Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 266,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "Avengers: Doomsday Can Give Us the Radical X-Men We Want",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "slug": "4545c573-avengers-doomsday-can-give-us-the-radical-x-men-we-want"
-        },
-        {
-          "title": "Elliot Page and Chris Columbus Board Queer Dark Comedy ‘Callback’ as Executive Producers (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "9d62c82c-elliot-page-and-chris-columbus-board-queer-dark-comedy-callb"
-        },
-        {
-          "title": "Why Denis Villeneuve Cast Robert Pattinson as James Bond: ‘I Need to Believe This Man Is a Killer’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "cc398fda-why-denis-villeneuve-cast-robert-pattinson-as-james-bond-i-n"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-29T06:01:00.459Z"
+  "lastUpdated": "2026-11-29T09:26:25.214Z"
 }
