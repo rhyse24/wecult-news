@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2843,
+  "totalArticles": 2846,
   "runs": [
+    {
+      "timestamp": "2026-11-29T21:07:24.491Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 170,
+      "totalCandidates": 18,
+      "written": [
+        {
+          "title": "5 Best TV Shows Like Blade Runner 2099",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "slug": "4b3041b9-5-best-tv-shows-like-blade-runner-2099"
+        },
+        {
+          "title": "Luke Wilson Says Sarah Jessica Parker ‘Helped Put’ ‘The Family Stone’ Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "11a30995-luke-wilson-says-sarah-jessica-parker-helped-put-the-family-"
+        },
+        {
+          "title": "Leonardo DiCaprio Declined to Reprise His Role in ‘The Further Mis-Adventures of Cliff Booth’ Because of the ‘Padding’ He’d Need to Appear ‘Chubby,’ Says David Fincher",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "49b9cbdb-leonardo-dicaprio-declined-to-reprise-his-role-in-the-furthe"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Hunger Games’ Box Office: ‘Sunrise on the Reaping’ Hits $419 Million Globally, Eclipsing ‘Ballad of Songbirds and Snakes’ Entire Run After Just 10 Days",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-11-29T17:11:47.880Z",
       "status": "success",
@@ -2220,78 +2260,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-18T10:06:38.658Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 261,
-      "totalCandidates": 26,
-      "written": [
-        {
-          "title": "The Hunger Games: Sunrise on the Reaping Review – Viva La Revolution",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 12,
-          "slug": "83e5fef1-the-hunger-games-sunrise-on-the-reaping-review-viva-la-revol"
-        },
-        {
-          "title": "Matt Damon Reveals Why Christopher Nolan Doesn’t Release Deleted Scenes",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 9,
-          "slug": "653c3554-matt-damon-reveals-why-christopher-nolan-doesnt-release-dele"
-        },
-        {
-          "title": "5 Must-See Cheesy Christmas Movies Coming Out in 2026",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 8,
-          "slug": "e18e8798-5-must-see-cheesy-christmas-movies-coming-out-in-2026"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Former Bond Villain Rami Malek Says Robert Pattinson Will Be an ‘Extraordinary’ 007: ‘I Could Not Be More Proud’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Robert Pattinson Is Officially the Next James Bond",
-          "category": "film",
-          "source": "The Film Stage",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Hong Kong Golden Horse Nominee ‘We Are Born Good’ Heads to U.K. With Trinity CineAsia (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        },
-        {
-          "title": "10 Underrated Crime Movies You Probably Haven't Seen Before",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 9,
-          "reason": "hallucination_guard"
-        },
-        {
-          "title": "Joseph Zada Spent a Month Watching “Everything Woody Harrelson Has Ever Done” to Prepare for ‘Hunger Games’ Role",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 8,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-11-29T17:11:47.880Z"
+  "lastUpdated": "2026-11-29T21:07:24.491Z"
 }
