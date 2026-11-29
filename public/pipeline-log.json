@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2840,
+  "totalArticles": 2843,
   "runs": [
+    {
+      "timestamp": "2026-11-29T17:11:47.880Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 172,
+      "totalCandidates": 39,
+      "written": [
+        {
+          "title": "5 Things You Might’ve Missed on Netflix in November 2026",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 16,
+          "slug": "f3aa31c8-5-things-you-mightve-missed-on-netflix-in-november-2026"
+        },
+        {
+          "title": "Why Elias From Blade Runner 2099 Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 14,
+          "slug": "8a1ce917-why-elias-from-blade-runner-2099-looks-so-familiar"
+        },
+        {
+          "title": "Horror had an absolutely crazy 2026, which feels about right",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 9,
+          "slug": "a3f794f2-horror-had-an-absolutely-crazy-2026-which-feels-about-right"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-29T13:22:14.332Z",
       "status": "success",
@@ -2259,39 +2291,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-18T06:00:48.323Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 264,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "Breaking news: a new James Bond has been chosen!",
-          "category": "books",
-          "source": "CrimeReads",
-          "score": 11,
-          "slug": "4af0a500-breaking-news-a-new-james-bond-has-been-chosen"
-        },
-        {
-          "title": "3 Body Problem’s Alien Invasian Arrives in Season 2 Teaser",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 10,
-          "slug": "f4c5fde8-3-body-problems-alien-invasian-arrives-in-season-2-teaser"
-        },
-        {
-          "title": "Neuromancer TV Series Will Tell a Story William Gibson Couldn’t Fit Into the Book",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 9,
-          "slug": "01e1cf6c-neuromancer-tv-series-will-tell-a-story-william-gibson-could"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-29T13:22:14.332Z"
+  "lastUpdated": "2026-11-29T17:11:47.880Z"
 }
