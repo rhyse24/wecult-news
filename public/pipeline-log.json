@@ -2,6 +2,16 @@
   "totalArticles": 2834,
   "runs": [
     {
+      "timestamp": "2026-11-29T06:01:00.459Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 197,
+      "totalCandidates": 22,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-11-29T02:19:07.377Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2273,33 +2283,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-17T17:58:15.099Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 257,
-      "totalCandidates": 74,
-      "written": [
-        {
-          "title": "Exodus Reveals Female Protagonist and Voice Actor, Shown in New Trailer for Upcoming Mass Effect-Like RPG",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 15,
-          "slug": "ab57e7ff-exodus-reveals-female-protagonist-and-voice-actor-shown-in-n"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The New, Non-GTA 6 Games You Should Be Playing Right Now",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 18,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-11-29T02:19:07.377Z"
+  "lastUpdated": "2026-11-29T06:01:00.459Z"
 }
