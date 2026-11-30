@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2851,
+  "totalArticles": 2854,
   "runs": [
+    {
+      "timestamp": "2026-11-30T13:43:25.301Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 192,
+      "totalCandidates": 21,
+      "written": [
+        {
+          "title": "‘You Can See Everything’ Becomes Highest-Grossing Doc of All Time in India",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "ab6363a4-you-can-see-everything-becomes-highest-grossing-doc-of-all-t"
+        },
+        {
+          "title": "Inside Indonesia’s Next Wave: The 2027 Films to Watch, From Joko Anwar’s ‘Satan’s Slaves 3’ to Kamila Andini’s ‘Moonflower’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "d8b0ee5e-inside-indonesias-next-wave-the-2027-films-to-watch-from-jok"
+        },
+        {
+          "title": "‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "88691879-outlander-star-sam-heughan-joins-lord-of-the-rings-the-hunt-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-30T09:20:48.908Z",
       "status": "success",
@@ -2183,47 +2215,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-19T02:29:54.175Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 262,
-      "totalCandidates": 97,
-      "written": [
-        {
-          "title": "PSN Down Sporadically for Some as GTA 6 Launches Around the World",
-          "category": "games",
-          "source": "Push Square",
-          "score": 14,
-          "slug": "de1fffbc-psn-down-sporadically-for-some-as-gta-6-launches-around-the-"
-        },
-        {
-          "title": "GTA 6 Launch Causes Massive Spike in Traffic for Internet Provider Xfinity",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "312147f2-gta-6-launch-causes-massive-spike-in-traffic-for-internet-pr"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The New, Non-GTA 6 Games You Should Be Playing Right Now",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 14,
-          "reason": "hallucination_guard"
-        },
-        {
-          "title": "Sunken Echo: The Helmet quest walkthrough in Disney Dreamlight Valley The Keepsake Sea",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-11-30T09:20:48.908Z"
+  "lastUpdated": "2026-11-30T13:43:25.301Z"
 }
