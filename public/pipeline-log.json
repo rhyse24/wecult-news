@@ -2,6 +2,16 @@
   "totalArticles": 2846,
   "runs": [
     {
+      "timestamp": "2026-11-30T01:11:04.354Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 158,
+      "totalCandidates": 73,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-11-29T21:07:24.491Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2220,47 +2230,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-18T14:10:46.392Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 255,
-      "totalCandidates": 82,
-      "written": [
-        {
-          "title": "6 things to know about how GTA 6 plays differently from past games",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 18,
-          "slug": "c8177e0e-6-things-to-know-about-how-gta-6-plays-differently-from-past"
-        },
-        {
-          "title": "All Disney Dreamlight Valley The Keepsake Sea recipes",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 15,
-          "slug": "ff4e68f1-all-disney-dreamlight-valley-the-keepsake-sea-recipes"
-        },
-        {
-          "title": "GTA 6 is the highest-rated game of all time",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 15,
-          "slug": "e1d22160-gta-6-is-the-highest-rated-game-of-all-time"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "\"It’s hard not to worry\": Even as GTA 6 launches on console amid glowing reviews, Rockstar devs are already concerned about getting laid off",
-          "category": "games",
-          "source": "Rock Paper Shotgun",
-          "score": 15,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-11-29T21:07:24.491Z"
+  "lastUpdated": "2026-11-30T01:11:04.354Z"
 }
