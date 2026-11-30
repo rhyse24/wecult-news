@@ -1,6 +1,31 @@
 {
-  "totalArticles": 2846,
+  "totalArticles": 2848,
   "runs": [
+    {
+      "timestamp": "2026-11-30T05:02:52.030Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 168,
+      "totalCandidates": 75,
+      "written": [
+        {
+          "title": "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "c8b83ae0-im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts"
+        },
+        {
+          "title": " As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build' ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 13,
+          "slug": "f28a140f-as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-t"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-30T01:11:04.354Z",
       "status": "quota",
@@ -2198,39 +2223,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-18T18:19:16.838Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 268,
-      "totalCandidates": 47,
-      "written": [
-        {
-          "title": "‘The Traitors: New Blood’s Alan Cumming Reveals When He Feels Like a ‘James Bond Villain’ ",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 12,
-          "slug": "bb09e996-the-traitors-new-bloods-alan-cumming-reveals-when-he-feels-l"
-        },
-        {
-          "title": "Gabriel Luna on How Arnold Schwarzenegger’s Christmas Party Led Him to ‘The Terminal List’ and ‘Dexter: Resurrection’",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 11,
-          "slug": "255c9dad-gabriel-luna-on-how-arnold-schwarzeneggers-christmas-party-l"
-        },
-        {
-          "title": "Marshals Star Luke Grimes Admits He Struggled With One Major Change From Yellowstone",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "slug": "0c77f3bf-marshals-star-luke-grimes-admits-he-struggled-with-one-major"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-30T01:11:04.354Z"
+  "lastUpdated": "2026-11-30T05:02:52.030Z"
 }
