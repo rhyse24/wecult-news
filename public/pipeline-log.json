@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2848,
+  "totalArticles": 2851,
   "runs": [
+    {
+      "timestamp": "2026-11-30T09:20:48.908Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 161,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "Denis Villeneuve promises traditional James Bond movie",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 9,
+          "slug": "e9be8509-denis-villeneuve-promises-traditional-james-bond-movie"
+        },
+        {
+          "title": "‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 7,
+          "slug": "f33b8976-the-gilded-age-stars-carrie-coon-and-morgan-spector-break-do"
+        },
+        {
+          "title": "8 Most Infuriating TV Character Deaths of the Year",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 7,
+          "slug": "dfe38806-8-most-infuriating-tv-character-deaths-of-the-year"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-11-30T05:02:52.030Z",
       "status": "quota",
@@ -2191,39 +2223,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-18T22:23:56.826Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 267,
-      "totalCandidates": 30,
-      "written": [
-        {
-          "title": "Doctor Doom's Comic Book Past With The Avengers: Doomsday Characters Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "slug": "6835f2ca-doctor-dooms-comic-book-past-with-the-avengers-doomsday-char"
-        },
-        {
-          "title": "“Grand Theft Auto VI” Surpasses All Expectations",
-          "category": "film",
-          "source": "RogerEbert",
-          "score": 10,
-          "slug": "43ea1c58-grand-theft-auto-vi-surpasses-all-expectations"
-        },
-        {
-          "title": "The Best Film-Related Books of 2026",
-          "category": "film",
-          "source": "The Film Stage",
-          "score": 10,
-          "slug": "c50c23d5-the-best-film-related-books-of-2026"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-11-30T05:02:52.030Z"
+  "lastUpdated": "2026-11-30T09:20:48.908Z"
 }
