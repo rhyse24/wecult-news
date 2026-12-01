@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2863,
+  "totalArticles": 2866,
   "runs": [
+    {
+      "timestamp": "2026-12-01T10:00:59.214Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 249,
+      "totalCandidates": 44,
+      "written": [
+        {
+          "title": " TV Spy — Mistletoe Murders, Only Murders in London, and all the US dramas you can watch on UK services: 5-11 December ",
+          "category": "tv",
+          "source": "What to Watch",
+          "score": 13,
+          "slug": "14986de6-tv-spy-mistletoe-murders-only-murders-in-london-and-all-the-"
+        },
+        {
+          "title": "‘Trinity’ Review: Richard Madden and Gugu Mbatha-Raw Deliver a Tense Conspiracy Thriller",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "f52e70c5-trinity-review-richard-madden-and-gugu-mbatha-raw-deliver-a-"
+        },
+        {
+          "title": "Matt Johnson hasn't seen The Odyssey but knows it's probably \"cold and dead\"",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "slug": "73f35df2-matt-johnson-hasnt-seen-the-odyssey-but-knows-its-probably-c"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-01T08:01:04.660Z",
       "status": "success",
@@ -2189,17 +2221,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-19T23:20:50.694Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 277,
-      "totalCandidates": 32,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-01T08:01:04.660Z"
+  "lastUpdated": "2026-12-01T10:00:59.214Z"
 }
