@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2860,
+  "totalArticles": 2863,
   "runs": [
+    {
+      "timestamp": "2026-12-01T08:01:04.660Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 243,
+      "totalCandidates": 30,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "50b0fb17-avengers-doomsday-starts-with-the-highest-stakes-you-could-p"
+        },
+        {
+          "title": "Are We Ignoring That Ryan Gosling Grabs His Junk in Disney’s ‘Star Wars: Starfighter’ Trailer?",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "slug": "cee59ff2-are-we-ignoring-that-ryan-gosling-grabs-his-junk-in-disneys-"
+        },
+        {
+          "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "8cf499f2-bob-iger-book-revelations-his-marvel-movie-critiques-david-l"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-01T04:37:22.578Z",
       "status": "quota",
@@ -2167,39 +2199,7 @@
       "totalCandidates": 32,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-19T19:10:35.574Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 277,
-      "totalCandidates": 105,
-      "written": [
-        {
-          "title": "Call of Duty: Modern Warfare 4 debuts as top-selling game in US for October 2026",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 17,
-          "slug": "f5aaaf43-call-of-duty-modern-warfare-4-debuts-as-top-selling-game-in-"
-        },
-        {
-          "title": "Assassin's Creed Maker Ubisoft Confirms Further Layoffs, With 166 Jobs Lost From 2 Major Studios",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 17,
-          "slug": "4c08ad08-assassins-creed-maker-ubisoft-confirms-further-layoffs-with-"
-        },
-        {
-          "title": " Peter Moore, who famously announced GTA 4 with a tattoo, posts fake GTA 6 tattoo pic and says he hopes it will give the industry 'a shot in the arm' ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 15,
-          "slug": "4bd1036b-peter-moore-who-famously-announced-gta-4-with-a-tattoo-posts"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-01T04:37:22.578Z"
+  "lastUpdated": "2026-12-01T08:01:04.660Z"
 }
