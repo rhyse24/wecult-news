@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2866,
+  "totalArticles": 2869,
   "runs": [
+    {
+      "timestamp": "2026-12-01T13:54:55.138Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 258,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "Denis Villeneuve Reveals Some of Dune: Part Three’s Biggest Changes From Dune Messiah",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 19,
+          "slug": "39e89273-denis-villeneuve-reveals-some-of-dune-part-threes-biggest-ch"
+        },
+        {
+          "title": "Avengers: Doomsday Director Says the Movie “Dabbles” in a Major X-Men Story",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 15,
+          "slug": "bfb4a579-avengers-doomsday-director-says-the-movie-dabbles-in-a-major"
+        },
+        {
+          "title": "Channing Tatum Doesn’t Think He’ll Play Gambit in New X-Men Film",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 10,
+          "slug": "9383f748-channing-tatum-doesnt-think-hell-play-gambit-in-new-x-men-fi"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "The 5 iconic noirs that inspired Kevin Jagernauth’s debut novel",
+          "category": "books",
+          "source": "CrimeReads",
+          "score": 11,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-01T10:00:59.214Z",
       "status": "success",
@@ -2189,39 +2229,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-20T03:11:59.341Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 276,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "‘Madden’: Why Christian Bale Ranks Raiders Owner Al Davis as One of His Favorite Characters and the Jewelry He Took Home From Set",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "3e09c1d3-madden-why-christian-bale-ranks-raiders-owner-al-davis-as-on"
-        },
-        {
-          "title": "Avengers: Doomsday Posters Are Hinting at Marvel’s Worst Romantic Pairing",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "slug": "74cb7970-avengers-doomsday-posters-are-hinting-at-marvels-worst-roman"
-        },
-        {
-          "title": "How ‘Hunger Games’ Stars Jennifer Lawrence, Josh Hutcherson and Woody Harrelson Return for ‘Sunrise on the Reaping’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "cb94dfa2-how-hunger-games-stars-jennifer-lawrence-josh-hutcherson-and"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-01T10:00:59.214Z"
+  "lastUpdated": "2026-12-01T13:54:55.138Z"
 }
