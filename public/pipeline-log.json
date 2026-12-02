@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2880,
+  "totalArticles": 2883,
   "runs": [
+    {
+      "timestamp": "2026-12-02T13:55:50.131Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 273,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "‘Star Wars: Starfighter’ Trailer Becomes Most Viewed Lucasfilm Trailer of All Time (Exclusive)",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 15,
+          "slug": "78b97cb3-star-wars-starfighter-trailer-becomes-most-viewed-lucasfilm-"
+        },
+        {
+          "title": "Home Entertainment Guide November 2026: The Odyssey, Blue Heron, The Invite, More",
+          "category": "film",
+          "source": "RogerEbert",
+          "score": 11,
+          "slug": "7f5b6582-home-entertainment-guide-november-2026-the-odyssey-blue-hero"
+        },
+        {
+          "title": "Arnold Schwarzenegger Says ‘The Terminator’ Predicted Our Biggest AI Fear 42 Years Ago",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "slug": "c648b58c-arnold-schwarzenegger-says-the-terminator-predicted-our-bigg"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-02T10:00:46.523Z",
       "status": "success",
@@ -2092,39 +2124,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-21T14:54:21.719Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 265,
-      "totalCandidates": 29,
-      "written": [
-        {
-          "title": "“The Secrecy Was Insane:” The Making of ‘The Hunger Games: Sunrise on the Reaping,’ From Locked Safes to Original Cast’s Return",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "slug": "b78a0fad-the-secrecy-was-insane-the-making-of-the-hunger-games-sunris"
-        },
-        {
-          "title": "‘Project Hail Mary’ Almost Had a Completely Different Ending for Rocky",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 10,
-          "slug": "096ee2f8-project-hail-mary-almost-had-a-completely-different-ending-f"
-        },
-        {
-          "title": "The Only Recap You Need Before Avengers: Doomsday",
-          "category": "film",
-          "source": "Looper",
-          "score": 10,
-          "slug": "3a444762-the-only-recap-you-need-before-avengers-doomsday"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-02T10:00:46.523Z"
+  "lastUpdated": "2026-12-02T13:55:50.131Z"
 }
