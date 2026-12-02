@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2883,
+  "totalArticles": 2886,
   "runs": [
+    {
+      "timestamp": "2026-12-02T17:50:23.204Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 281,
+      "totalCandidates": 47,
+      "written": [
+        {
+          "title": "The Body Renewed For Season 2 At Netflix",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 13,
+          "slug": "9b4ed498-the-body-renewed-for-season-2-at-netflix"
+        },
+        {
+          "title": "‘In a Holidaze’ Director Tiffany Paulsen Talks Adaptation Changes, Maddie Ziegler’s Stunts & More",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "slug": "b867f9f7-in-a-holidaze-director-tiffany-paulsen-talks-adaptation-chan"
+        },
+        {
+          "title": "‘Hunting Wives’ Season 3 Casts Felicity Huffman",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 9,
+          "slug": "64d018d1-hunting-wives-season-3-casts-felicity-huffman"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-02T13:55:50.131Z",
       "status": "success",
@@ -2092,39 +2124,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-21T18:47:29.233Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 250,
-      "totalCandidates": 50,
-      "written": [
-        {
-          "title": "Actor Awards Predictions: Andrew Garfield, Inde Navarrette and ‘The Odyssey’ Lead an Unsettled Film Race as ‘Widow’s Bay’ and HBO Max Could Rule TV",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "38af993e-actor-awards-predictions-andrew-garfield-inde-navarrette-and"
-        },
-        {
-          "title": "How VisionQuest Left Room For a Fascinating MCU Prequel Spinoff",
-          "category": "tv",
-          "source": "Den of Geek TV",
-          "score": 14,
-          "slug": "d6d5bbf3-how-visionquest-left-room-for-a-fascinating-mcu-prequel-spin"
-        },
-        {
-          "title": "15 TV Shows Like MobLand",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "f65f0ab9-15-tv-shows-like-mobland"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-02T13:55:50.131Z"
+  "lastUpdated": "2026-12-02T17:50:23.204Z"
 }
