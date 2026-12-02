@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2874,
+  "totalArticles": 2877,
   "runs": [
+    {
+      "timestamp": "2026-12-02T08:01:00.850Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 268,
+      "totalCandidates": 79,
+      "written": [
+        {
+          "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 11,
+          "slug": "c4578618-invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-sta"
+        },
+        {
+          "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 11,
+          "slug": "5ca1676d-gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-"
+        },
+        {
+          "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 11,
+          "slug": "8db993ec-rappers-who-play-gta-6s-real-dimez-throw-party-dedicated-to-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-02T06:00:48.722Z",
       "status": "quota",
@@ -2103,25 +2135,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-21T06:31:33.684Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 274,
-      "totalCandidates": 94,
-      "written": [
-        {
-          "title": "'Overrated Game': GTA 6 PS5 Review Bombing Has Started After Record-Breaking Release",
-          "category": "games",
-          "source": "Push Square",
-          "score": 14,
-          "slug": "7df425a2-overrated-game-gta-6-ps5-review-bombing-has-started-after-re"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-02T06:00:48.722Z"
+  "lastUpdated": "2026-12-02T08:01:00.850Z"
 }
