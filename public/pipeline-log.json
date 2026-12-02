@@ -2,6 +2,16 @@
   "totalArticles": 2871,
   "runs": [
     {
+      "timestamp": "2026-12-02T02:00:50.108Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 270,
+      "totalCandidates": 49,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-02T00:20:39.917Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2139,54 +2149,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-20T18:42:49.636Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 266,
-      "totalCandidates": 96,
-      "written": [
-        {
-          "title": "‘GTA 6’ Officially Defeats Christopher Nolan’s ‘The Odyssey’ in Just 1 Day",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 17,
-          "slug": "e7a2ed0c-gta-6-officially-defeats-christopher-nolans-the-odyssey-in-j"
-        },
-        {
-          "title": "New Official Fallout-Inspired Game Announced, And It's Unlike Anything We'd Ever Expected",
-          "category": "games",
-          "source": "Pure Xbox",
-          "score": 15,
-          "slug": "bc3f7b67-new-official-fallout-inspired-game-announced-and-its-unlike-"
-        },
-        {
-          "title": "GTA 6: 10 Things You MUST Do First",
-          "category": "games",
-          "source": "WhatCulture Games",
-          "score": 15,
-          "slug": "9ff4932f-gta-6-10-things-you-must-do-first"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "GTA 6 Doesn't Officially Have First-Person, but You Can Force It to — Here's How to Do It",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 15,
-          "reason": "hallucination_guard"
-        },
-        {
-          "title": "You Can Find the 'Bikini Girl' From the GTA 6 Trailer In-Game, With a Nod to All the Fan Theories",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-02T00:20:39.917Z"
+  "lastUpdated": "2026-12-02T02:00:50.108Z"
 }
