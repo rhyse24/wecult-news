@@ -1,6 +1,31 @@
 {
-  "totalArticles": 2886,
+  "totalArticles": 2888,
   "runs": [
+    {
+      "timestamp": "2026-12-02T21:44:10.473Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 276,
+      "totalCandidates": 80,
+      "written": [
+        {
+          "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "46a5cf6b-gta-6-is-the-best-selling-physical-game-of-2026-in-the-unite"
+        },
+        {
+          "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "7388cda2-ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-lo"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-02T17:50:23.204Z",
       "status": "success",
@@ -2092,39 +2117,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-21T22:59:55.081Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 245,
-      "totalCandidates": 97,
-      "written": [
-        {
-          "title": "7 Things You Should Do First in Grand Theft Auto 6",
-          "category": "games",
-          "source": "Den of Geek Games",
-          "score": 14,
-          "slug": "3d68b871-7-things-you-should-do-first-in-grand-theft-auto-6"
-        },
-        {
-          "title": "Neuralink Participant Showcases What It's Like to Play GTA 6 With His Mind",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "263f55e3-neuralink-participant-showcases-what-its-like-to-play-gta-6-"
-        },
-        {
-          "title": " Comcast: 'At peak, GTA 6 accounted for nearly a quarter of all internet traffic' ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "7641aed6-comcast-at-peak-gta-6-accounted-for-nearly-a-quarter-of-all-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-02T17:50:23.204Z"
+  "lastUpdated": "2026-12-02T21:44:10.473Z"
 }
