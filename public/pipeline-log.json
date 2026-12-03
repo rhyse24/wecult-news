@@ -1,6 +1,60 @@
 {
-  "totalArticles": 2889,
+  "totalArticles": 2892,
   "runs": [
+    {
+      "timestamp": "2026-12-03T09:09:56.631Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 267,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "fb8bce9d-pride-and-prejudice-review-netflixs-jane-austen-adaptation-i"
+        },
+        {
+          "title": "Being trapped In A Holidaze's time loop would ruin anyone's Christmas",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "slug": "da2cb343-being-trapped-in-a-holidazes-time-loop-would-ruin-anyones-ch"
+        },
+        {
+          "title": "Lisa Bonet Makes Rare Appearance With Kids & Ex Jason Momoa at ‘Dune 3’ Premiere",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "slug": "f920c519-lisa-bonet-makes-rare-appearance-with-kids-ex-jason-momoa-at"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Every Netflix Show Renewed for 2027 and Beyond: 123 Series Confirmed to Return",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Abbott Elementary Makes Wishes Come True In Disneyland-Set Episode 100 — Read Recap",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Bad Monkey Stars Vince Vaughn And Natalie Martinez Explain Yancy And Rosa's Rocky Relationship Status — Plus, Grade The Premiere!",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-03T05:19:32.127Z",
       "status": "quota",
@@ -2034,39 +2088,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-22T12:18:23.276Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 211,
-      "totalCandidates": 9,
-      "written": [
-        {
-          "title": "The Hunger Games: Sunrise on the Reaping Cares a Little Too Much About Heroes",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 16,
-          "slug": "b8909260-the-hunger-games-sunrise-on-the-reaping-cares-a-little-too-m"
-        },
-        {
-          "title": "Book Review: ‘Aristocracy, American Style,’ by Nancy Isenberg",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 7,
-          "slug": "7a1f3977-book-review-aristocracy-american-style-by-nancy-isenberg"
-        },
-        {
-          "title": "Light in the dark: 20 long books for short winter days",
-          "category": "books",
-          "source": "The Guardian Books",
-          "score": 7,
-          "slug": "ebf79012-light-in-the-dark-20-long-books-for-short-winter-days"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-03T05:19:32.127Z"
+  "lastUpdated": "2026-12-03T09:09:56.631Z"
 }
