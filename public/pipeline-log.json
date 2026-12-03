@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2898,
+  "totalArticles": 2900,
   "runs": [
+    {
+      "timestamp": "2026-12-03T20:25:43.105Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 276,
+      "totalCandidates": 85,
+      "written": [
+        {
+          "title": "Halo's New Developer Announced by Activision",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 15,
+          "slug": "1e214fc2-halos-new-developer-announced-by-activision"
+        },
+        {
+          "title": "Arc Raiders Shadow-Drops on Xbox Game Pass",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "67f2cfc7-arc-raiders-shadow-drops-on-xbox-game-pass"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "The Witcher 4 Reveal Teased for The Game Awards 2026",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-03T16:36:33.439Z",
       "status": "success",
@@ -2078,17 +2118,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-23T01:16:21.295Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 155,
-      "totalCandidates": 37,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-03T16:36:33.439Z"
+  "lastUpdated": "2026-12-03T20:25:43.105Z"
 }
