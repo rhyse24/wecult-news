@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2892,
+  "totalArticles": 2895,
   "runs": [
+    {
+      "timestamp": "2026-12-03T12:54:27.279Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 274,
+      "totalCandidates": 37,
+      "written": [
+        {
+          "title": "Spider-Man: Brand New Day Is Coming to Netflix, Not Disney+, Later This Month",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 17,
+          "slug": "4e3ef137-spider-man-brand-new-day-is-coming-to-netflix-not-disney-lat"
+        },
+        {
+          "title": "Countdown Holiday Romance Anthologies",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 15,
+          "slug": "6148bba5-countdown-holiday-romance-anthologies"
+        },
+        {
+          "title": "Over 100,000,000 Copies Sold of The Hunger Games and More YA Book News for December",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 11,
+          "slug": "bd0df6f2-over-100000000-copies-sold-of-the-hunger-games-and-more-ya-b"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-03T09:09:56.631Z",
       "status": "success",
@@ -2056,39 +2088,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-22T16:49:49.859Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 186,
-      "totalCandidates": 20,
-      "written": [
-        {
-          "title": "Box Office: ‘Sunrise on the Reaping’ Reignites ‘Hunger Games’ Franchise With $120 Million Debut",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "29313936-box-office-sunrise-on-the-reaping-reignites-hunger-games-fra"
-        },
-        {
-          "title": "9 Essential Movies to Watch Before 'The Further Mis-Adventures of Cliff Booth'",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 13,
-          "slug": "b37482ed-9-essential-movies-to-watch-before-the-further-mis-adventure"
-        },
-        {
-          "title": "5 Dystopian Shows Better Than The Hunger Games",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "slug": "c8284bbb-5-dystopian-shows-better-than-the-hunger-games"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-03T09:09:56.631Z"
+  "lastUpdated": "2026-12-03T12:54:27.279Z"
 }
