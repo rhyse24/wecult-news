@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2888,
+  "totalArticles": 2889,
   "runs": [
+    {
+      "timestamp": "2026-12-03T01:42:26.662Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 271,
+      "totalCandidates": 40,
+      "written": [
+        {
+          "title": "Avengers: Doomsday - Doctor Doom's Latveria Explained",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "slug": "b86cfe73-avengers-doomsday---doctor-dooms-latveria-explained"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-02T21:44:10.473Z",
       "status": "quota",
@@ -2070,54 +2088,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-22T03:23:32.289Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 242,
-      "totalCandidates": 20,
-      "written": [
-        {
-          "title": "10 Artists Who Should Perform The Next James Bond Theme",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "slug": "2daa7851-10-artists-who-should-perform-the-next-james-bond-theme"
-        },
-        {
-          "title": "Luca Guadagnino Says His ‘American Psycho’ Movie Not Moving Forward",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 8,
-          "slug": "700d6bf9-luca-guadagnino-says-his-american-psycho-movie-not-moving-fo"
-        },
-        {
-          "title": "New to Streaming: The Odyssey, Gentle Monster, When a Witness Recants, Tony & More",
-          "category": "film",
-          "source": "The Film Stage",
-          "score": 8,
-          "slug": "11ce8f97-new-to-streaming-the-odyssey-gentle-monster-when-a-witness-r"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Hunger Games: Sunrise on the Reaping’ Feasting With $120M+ in Franchise’s Box Office Comeback",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "The Hunger Games: Sunrise On The Reaping Ending Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-02T21:44:10.473Z"
+  "lastUpdated": "2026-12-03T01:42:26.662Z"
 }
