@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2903,
+  "totalArticles": 2906,
   "runs": [
+    {
+      "timestamp": "2026-12-04T08:00:40.128Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 272,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 14,
+          "slug": "8d5807e5-avengers-doomsday-robert-downey-jr-and-cast-amp-up-crowd-wit"
+        },
+        {
+          "title": "Marvel Studios Promotes Stephen Broussard, Jonathan Schwartz to Co-Heads of Feature Film (Exclusive)",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "slug": "b4ba496d-marvel-studios-promotes-stephen-broussard-jonathan-schwartz-"
+        },
+        {
+          "title": "Who Is Alia Atreides? Anya Taylor-Joy's Dune: Part Three Character Explained",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "slug": "21022ab6-who-is-alia-atreides-anya-taylor-joys-dune-part-three-charac"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-04T04:03:53.290Z",
       "status": "success",
@@ -2046,50 +2078,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-23T13:21:21.404Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 193,
-      "totalCandidates": 78,
-      "written": [
-        {
-          "title": "Resident Evil Creator Wishes AI Would ‘Vanish Entirely,’ Fearing Mass Job Losses",
-          "category": "games",
-          "source": "Kotaku",
-          "score": 14,
-          "slug": "159c050f-resident-evil-creator-wishes-ai-would-vanish-entirely-fearin"
-        },
-        {
-          "title": "Naughty Dog Dev: GTA 6 Appears to Him ‘as a Bugatti Veyron Would to a Nervous Victorian Child’",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "77d75d4e-naughty-dog-dev-gta-6-appears-to-him-as-a-bugatti-veyron-wou"
-        },
-        {
-          "title": " GTA's treatment of women 'has not been good', says Rockstar vet delighted by 'long overdue' female protagonist in GTA 6 ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "e16042f1-gtas-treatment-of-women-has-not-been-good-says-rockstar-vet-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Over half of console players in the US played GTA 6 on launch day, according to Circana",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 14,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 15 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-04T04:03:53.290Z"
+  "lastUpdated": "2026-12-04T08:00:40.128Z"
 }
