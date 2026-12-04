@@ -2,6 +2,16 @@
   "totalArticles": 2900,
   "runs": [
     {
+      "timestamp": "2026-12-04T00:27:09.737Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 275,
+      "totalCandidates": 49,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-03T20:25:43.105Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2086,39 +2096,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-23T05:00:15.986Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 154,
-      "totalCandidates": 37,
-      "written": [
-        {
-          "title": "11 Best-Rated TV Episodes in the Marvel Cinematic Universe",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 13,
-          "slug": "3512befc-11-best-rated-tv-episodes-in-the-marvel-cinematic-universe"
-        },
-        {
-          "title": "Marshals Revisits Kayce And Monica's Most Tragic Yellowstone Storyline In Season 2",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "8bcbd9e2-marshals-revisits-kayce-and-monicas-most-tragic-yellowstone-"
-        },
-        {
-          "title": "William Shatner's Twilight Zone-Style Children's Anthology Series Is Streaming For Free",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "afa4e16d-william-shatners-twilight-zone-style-childrens-anthology-ser"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-03T20:25:43.105Z"
+  "lastUpdated": "2026-12-04T00:27:09.737Z"
 }
