@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2906,
+  "totalArticles": 2909,
   "runs": [
+    {
+      "timestamp": "2026-12-04T11:47:49.738Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 269,
+      "totalCandidates": 88,
+      "written": [
+        {
+          "title": " Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 15,
+          "slug": "f886fc24-resident-evil-requiem-producer-confirms-that-development-is-"
+        },
+        {
+          "title": "Rockstar reveals popular GTA 6 storyline was almost cut before launch",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 14,
+          "slug": "f15ae870-rockstar-reveals-popular-gta-6-storyline-was-almost-cut-befo"
+        },
+        {
+          "title": "Dispatch Season 2 Confirmed by AdHoc Studio in New Teaser Video",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "4ea59d5b-dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-vi"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-04T08:00:40.128Z",
       "status": "success",
@@ -2046,39 +2078,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-23T17:43:07.849Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 232,
-      "totalCandidates": 46,
-      "written": [
-        {
-          "title": "‘God of War’ Live-Action Series: Deborah Ann Woll to Reprise Faye Role From Video Games",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "a836903e-god-of-war-live-action-series-deborah-ann-woll-to-reprise-fa"
-        },
-        {
-          "title": "Harry Potter HBO TV Series Posters Spotlight Dumbledore, McGonagall, Snape And Hagrid",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "slug": "c30b0ad0-harry-potter-hbo-tv-series-posters-spotlight-dumbledore-mcgo"
-        },
-        {
-          "title": "‘The Grand Tour’ Renewed for Season 2 With Hosts Francis Bourgeois, Thomas Holland and James Engelsman",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 9,
-          "slug": "7eada6a3-the-grand-tour-renewed-for-season-2-with-hosts-francis-bourg"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-04T08:00:40.128Z"
+  "lastUpdated": "2026-12-04T11:47:49.738Z"
 }
