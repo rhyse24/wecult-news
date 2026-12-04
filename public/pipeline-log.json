@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2900,
+  "totalArticles": 2903,
   "runs": [
+    {
+      "timestamp": "2026-12-04T04:03:53.290Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 275,
+      "totalCandidates": 47,
+      "written": [
+        {
+          "title": "Troy Aikman to Exit ESPN at Season’s End, Breaking Up With Joe Buck",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "3410b7c0-troy-aikman-to-exit-espn-at-seasons-end-breaking-up-with-joe"
+        },
+        {
+          "title": "Tony Stark takes Chicago in new trailer for Marvel's Iron Man",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "slug": "ad03ac2d-tony-stark-takes-chicago-in-new-trailer-for-marvels-iron-man"
+        },
+        {
+          "title": "Streaming Ratings: ‘The Body’ Doubles (Almost) in Second Week on Netflix",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 11,
+          "slug": "547eea0c-streaming-ratings-the-body-doubles-almost-in-second-week-on-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Pride and Prejudice’ Review: Dolly Alderton’s Lush Adaptation Ushers in the Romance for Gen Z",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-04T00:27:09.737Z",
       "status": "quota",
@@ -2049,54 +2089,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-23T09:06:08.830Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 159,
-      "totalCandidates": 13,
-      "written": [
-        {
-          "title": "Hailee Steinfeld Confirms ‘Avengers: Doomsday’ Return as Kate Bishop",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "54a8a2b8-hailee-steinfeld-confirms-avengers-doomsday-return-as-kate-b"
-        },
-        {
-          "title": "AI Films From Kerala to the Andaman Islands Set for WIF India x Google Flow Filmathon, Screen at IFFI Goa (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "8e48648f-ai-films-from-kerala-to-the-andaman-islands-set-for-wif-indi"
-        },
-        {
-          "title": "‘You Can See Everything’ Crosses $100M Globally, Becomes First Doc to Hit 1M Letterboxd Watches",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 8,
-          "slug": "1d53b96e-you-can-see-everything-crosses-100m-globally-becomes-first-d"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Why Another ‘Hunger Games’ Movie Isn’t Coming Anytime Soon",
-          "category": "film",
-          "source": "Variety",
-          "score": 10,
-          "reason": "hallucination_guard"
-        },
-        {
-          "title": "‘Hunger Games: Sunrise on the Reaping’ Slays $120M at Box Office as Franchise Heats Back Up",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-04T00:27:09.737Z"
+  "lastUpdated": "2026-12-04T04:03:53.290Z"
 }
