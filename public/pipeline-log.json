@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2909,
+  "totalArticles": 2912,
   "runs": [
+    {
+      "timestamp": "2026-12-04T15:40:52.666Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 264,
+      "totalCandidates": 50,
+      "written": [
+        {
+          "title": "Rosalyn Durant’s New ESPN Role Aims to Weave Sports Throughout Disney",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "60069768-rosalyn-durants-new-espn-role-aims-to-weave-sports-throughou"
+        },
+        {
+          "title": "DC Needs To Remember This Crucial Part of Its Legacy",
+          "category": "tv",
+          "source": "Den of Geek TV",
+          "score": 12,
+          "slug": "2955fa7a-dc-needs-to-remember-this-crucial-part-of-its-legacy"
+        },
+        {
+          "title": "’14th’ Review: Ava DuVernay’s Netflix Sequel to ’13th’ Is Undone by Distracting AI",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 11,
+          "slug": "273c2f95-14th-review-ava-duvernays-netflix-sequel-to-13th-is-undone-b"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Netflix UK Adds 47 New Movies, Dolly Alderton’s ‘Pride & Prejudice’ and ‘Furiosa’ This Week",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-04T11:47:49.738Z",
       "status": "success",
@@ -2046,39 +2086,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-23T23:49:20.115Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 238,
-      "totalCandidates": 25,
-      "written": [
-        {
-          "title": "Marvel’s ‘Avengers: Doomsday’ Won’t Screen for BAFTA, Golden Globes and Other Early Awards Groups to Guard Its Spoilers (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "03ec5267-marvels-avengers-doomsday-wont-screen-for-bafta-golden-globe"
-        },
-        {
-          "title": "‘The Odyssey’ Leads Critics Choice Awards Below-The-Line Shortlists",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 18,
-          "slug": "de338c51-the-odyssey-leads-critics-choice-awards-below-the-line-short"
-        },
-        {
-          "title": "Avengers: Doomsday Trailer Gives Cyclops His Long Overdue Fan Moment",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 17,
-          "slug": "a1beaf2c-avengers-doomsday-trailer-gives-cyclops-his-long-overdue-fan"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-04T11:47:49.738Z"
+  "lastUpdated": "2026-12-04T15:40:52.666Z"
 }
