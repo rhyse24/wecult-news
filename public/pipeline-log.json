@@ -1,6 +1,42 @@
 {
-  "totalArticles": 2915,
+  "totalArticles": 2917,
   "runs": [
+    {
+      "timestamp": "2026-12-04T23:29:13.585Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 277,
+      "totalCandidates": 46,
+      "written": [
+        {
+          "title": "5 Biggest Changes Netflix’s ‘Pride and Prejudice’ Makes to Jane Austen’s Novel",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 16,
+          "slug": "b09c350f-5-biggest-changes-netflixs-pride-and-prejudice-makes-to-jane"
+        },
+        {
+          "title": "Marcel Ruiz Dives Into Filming ‘The Body’s Iconic Pool Fight Scene",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 15,
+          "slug": "da51e6e5-marcel-ruiz-dives-into-filming-the-bodys-iconic-pool-fight-s"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-04T19:35:04.022Z",
       "status": "success",
@@ -2039,32 +2075,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-24T07:45:48.732Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 241,
-      "totalCandidates": 84,
-      "written": [
-        {
-          "title": "God of War Laufey Star Will Reprise Role for Live-Action TV Show",
-          "category": "games",
-          "source": "Push Square",
-          "score": 14,
-          "slug": "2ff1592d-god-of-war-laufey-star-will-reprise-role-for-live-action-tv-"
-        },
-        {
-          "title": "GTA 6 Was Biggest Launch in PlayStation History",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "3ffd5a1a-gta-6-was-biggest-launch-in-playstation-history"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-04T19:35:04.022Z"
+  "lastUpdated": "2026-12-04T23:29:13.585Z"
 }
