@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2921,
+  "totalArticles": 2924,
   "runs": [
+    {
+      "timestamp": "2026-12-05T14:42:08.416Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 265,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "How Robert Downey Jr.'s Iron Man Inspired A Pivotal Young Sheldon Scene",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "be511978-how-robert-downey-jrs-iron-man-inspired-a-pivotal-young-shel"
+        },
+        {
+          "title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 16,
+          "slug": "62c1e66c-critics-choice-awards-2027-nominations-the-odyssey-breaks-al"
+        },
+        {
+          "title": "How Matlock Crafted An In-Canon Episode Where ALF Was A Guest Star",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "4378bb63-how-matlock-crafted-an-in-canon-episode-where-alf-was-a-gues"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-05T10:50:40.768Z",
       "status": "success",
@@ -2021,25 +2053,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-25T00:00:47.122Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 252,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "Golden Globes: ‘Spider-Man: Brand New Day’ Goes Comedy, ‘Dune 3’ Skips Box Office Achievement Category and More (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "c453c4f5-golden-globes-spider-man-brand-new-day-goes-comedy-dune-3-sk"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-05T10:50:40.768Z"
+  "lastUpdated": "2026-12-05T14:42:08.416Z"
 }
