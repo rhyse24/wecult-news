@@ -2,6 +2,16 @@
   "totalArticles": 2918,
   "runs": [
     {
+      "timestamp": "2026-12-05T06:55:00.143Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 276,
+      "totalCandidates": 38,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-05T03:18:45.267Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2029,39 +2039,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-24T15:53:18.390Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 243,
-      "totalCandidates": 41,
-      "written": [
-        {
-          "title": "The Best TV Show Easter Eggs In GTA 6 (So Far)",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "75b64b3c-the-best-tv-show-easter-eggs-in-gta-6-so-far"
-        },
-        {
-          "title": "Line Of Fire Reveals Major Family Secrets In Tell-All Thanksgiving Episode — EP Joshua Safran Teases The Fallout",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "d0a19b7b-line-of-fire-reveals-major-family-secrets-in-tell-all-thanks"
-        },
-        {
-          "title": "David Fincher Says He Turned Down ‘The Rings of Power,’ Calls DC Studios “Dysfunctional”",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 11,
-          "slug": "de21420c-david-fincher-says-he-turned-down-the-rings-of-power-calls-d"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-05T03:18:45.267Z"
+  "lastUpdated": "2026-12-05T06:55:00.143Z"
 }
