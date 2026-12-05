@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2918,
+  "totalArticles": 2921,
   "runs": [
+    {
+      "timestamp": "2026-12-05T10:50:40.768Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 274,
+      "totalCandidates": 36,
+      "written": [
+        {
+          "title": "29 Best Movies New to Streaming in December: ‘Cliff Booth,’ ‘La Bola Negra,’ ‘Practical Magic 2’ and Does ‘Spider-Man: Brand New Day’ Finally Hit Netflix?",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "slug": "473cd822-29-best-movies-new-to-streaming-in-december-cliff-booth-la-b"
+        },
+        {
+          "title": "The Odyssey Breaks Records with Critics Choice Awards Nominations",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 14,
+          "slug": "ae562e54-the-odyssey-breaks-records-with-critics-choice-awards-nomina"
+        },
+        {
+          "title": "David Harbour Talks ‘Violent Night 2’ and the Day Real Thieves Robbed a Fake Jewelry Store on Set",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "slug": "9f811aa6-david-harbour-talks-violent-night-2-and-the-day-real-thieves"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-05T06:55:00.143Z",
       "status": "quota",
@@ -2007,39 +2039,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-24T20:02:38.043Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 265,
-      "totalCandidates": 37,
-      "written": [
-        {
-          "title": "Hexed Just Made Me Want to Watch Wildwood Again",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 18,
-          "slug": "9998867a-hexed-just-made-me-want-to-watch-wildwood-again"
-        },
-        {
-          "title": "The Biggest Characters Still Missing From the Final Avengers: Doomsday Trailer",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 17,
-          "slug": "dce20446-the-biggest-characters-still-missing-from-the-final-avengers"
-        },
-        {
-          "title": "The Rings of Power Is Officially Coming Back for a Fourth Season",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 15,
-          "slug": "893d78f4-the-rings-of-power-is-officially-coming-back-for-a-fourth-se"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-05T06:55:00.143Z"
+  "lastUpdated": "2026-12-05T10:50:40.768Z"
 }
