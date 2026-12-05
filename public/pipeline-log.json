@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2917,
+  "totalArticles": 2918,
   "runs": [
+    {
+      "timestamp": "2026-12-05T03:18:45.267Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 277,
+      "totalCandidates": 95,
+      "written": [
+        {
+          "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 16,
+          "slug": "b5115ed8-theres-a-fortune-teller-in-gta-6-who-knows-all-your-secrets"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-04T23:29:13.585Z",
       "status": "quota",
@@ -2043,39 +2061,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-24T11:48:31.093Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 242,
-      "totalCandidates": 21,
-      "written": [
-        {
-          "title": "‘The Hunger Games: Sunrise on the Reaping’ Dominates U.K., Ireland Box Office as ‘Ramayana’ Sets All-Time Indian Record",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "82971914-the-hunger-games-sunrise-on-the-reaping-dominates-uk-ireland"
-        },
-        {
-          "title": "Dune: Part Three Conquers the Den of Geek Magazine December Issue",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 14,
-          "slug": "d0f198fc-dune-part-three-conquers-the-den-of-geek-magazine-december-i"
-        },
-        {
-          "title": "Adam Driver Teases His ‘X-Men’ Villain Mister Sinister to Seth Meyers",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "d286fc02-adam-driver-teases-his-x-men-villain-mister-sinister-to-seth"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-04T23:29:13.585Z"
+  "lastUpdated": "2026-12-05T03:18:45.267Z"
 }
