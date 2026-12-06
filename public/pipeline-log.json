@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2937,
+  "totalArticles": 2940,
   "runs": [
+    {
+      "timestamp": "2026-12-06T19:03:40.357Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 184,
+      "totalCandidates": 67,
+      "written": [
+        {
+          "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "15053806-power-rangers-battle-for-the-grid-suddenly-delisting-across-"
+        },
+        {
+          "title": " Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 13,
+          "slug": "11cc03d3-modder-breaks-into-gta-6s-zombie-minigame-as-jason-lucia-to-"
+        },
+        {
+          "title": " Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers' ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 13,
+          "slug": "3f2e110f-andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-alm"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-06T15:27:28.545Z",
       "status": "success",
@@ -1956,39 +1988,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-26T08:00:51.101Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 266,
-      "totalCandidates": 95,
-      "written": [
-        {
-          "title": "Sony Confirms PlayStation Plus Monthly Games for December 2026",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 15,
-          "slug": "e1827fc1-sony-confirms-playstation-plus-monthly-games-for-december-20"
-        },
-        {
-          "title": "Spotify Reveals Massive Spike in Streams for Music Featured in GTA 6",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "04083519-spotify-reveals-massive-spike-in-streams-for-music-featured-"
-        },
-        {
-          "title": "GTA 6 Animation Director Reveals Rockstar Made 3 Animations for Each Item Interaction",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "fb9a4fe8-gta-6-animation-director-reveals-rockstar-made-3-animations-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-06T15:27:28.545Z"
+  "lastUpdated": "2026-12-06T19:03:40.357Z"
 }
