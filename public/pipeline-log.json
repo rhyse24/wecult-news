@@ -1,6 +1,53 @@
 {
-  "totalArticles": 2931,
+  "totalArticles": 2934,
   "runs": [
+    {
+      "timestamp": "2026-12-06T12:01:05.576Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 214,
+      "totalCandidates": 33,
+      "written": [
+        {
+          "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 13,
+          "slug": "d7386084-vought-rising-trailer-the-boys-prequel-sets-amazon-release-d"
+        },
+        {
+          "title": "Mckenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix’s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 11,
+          "slug": "1c53057f-mckenna-grace-was-told-she-was-too-old-to-play-daphne-in-net"
+        },
+        {
+          "title": "Why Linda Purl Left The Original Matlock After The First Season",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 7,
+          "slug": "a4cee7ff-why-linda-purl-left-the-original-matlock-after-the-first-sea"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "It turns out Santa's cool with all the AI-powered murder in Fortnite",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 9,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-06T08:26:49.350Z",
       "status": "success",
@@ -1934,47 +1981,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-26T00:00:46.307Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 256,
-      "totalCandidates": 26,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Eyes $270M Opening as ‘Dune: Part Three’ Also Heads for Big Start",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "slug": "e253791e-avengers-doomsday-eyes-270m-opening-as-dune-part-three-also-"
-        },
-        {
-          "title": "‘Twilight’ Director Reveals Robert Pattinson Inspired James Bond Line in 2008 Film: “We Were Seeing the Future”",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "slug": "b0f81db1-twilight-director-reveals-robert-pattinson-inspired-james-bo"
-        },
-        {
-          "title": "‘Focker In-Law’ Director on Casting Ariana Grande, Why Barbra Streisand and Dustin Hoffman Didn’t Return and What the Ending Means for Another Sequel",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "7aa6cef1-focker-in-law-director-on-casting-ariana-grande-why-barbra-s"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The Russo Bros.’ Avengers: Doomsday Inspiration Supports a Long-Standing Fan Theory",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-06T08:26:49.350Z"
+  "lastUpdated": "2026-12-06T12:01:05.576Z"
 }
