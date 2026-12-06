@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2934,
+  "totalArticles": 2937,
   "runs": [
+    {
+      "timestamp": "2026-12-06T15:27:28.545Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 200,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Rain Scene Took Three Hours to Get Right",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 10,
+          "slug": "59107b9d-robert-pattinsons-primetime-rain-scene-took-three-hours-to-g"
+        },
+        {
+          "title": "'Violent Night 2' Cast and Crew Have Big Plans For the Franchise's Future",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "slug": "d2ce8db2-violent-night-2-cast-and-crew-have-big-plans-for-the-franchi"
+        },
+        {
+          "title": "Spider-Man: Brand New Day Re-Release Deleted Scenes Explained",
+          "category": "film",
+          "source": "Looper",
+          "score": 10,
+          "slug": "309d1724-spider-man-brand-new-day-re-release-deleted-scenes-explained"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Violent Night 2’ Eyes Third Place at Box Office as ‘Spider-Man: Brand New Day’ Returns in Sleepy Weekend",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-06T12:01:05.576Z",
       "status": "success",
@@ -1948,40 +1988,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-26T04:11:14.346Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 267,
-      "totalCandidates": 38,
-      "written": [
-        {
-          "title": "‘The Mosquito Bowl’ Review: Ray Nicholson Steals Peter Berg’s Brutal WWII Football Drama That Runs Out of Things to Say",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 13,
-          "slug": "0162ad4f-the-mosquito-bowl-review-ray-nicholson-steals-peter-bergs-br"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘South Park’ Season 29 Finale: ‘GTA 6’ Inspires Stan, Kyle and Cartman to Get to the Bottom of South America’s Power Outages",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Blade Runner 2099 Has A Major Problem That Goes Back To The Original 1982 Movie",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-06T12:01:05.576Z"
+  "lastUpdated": "2026-12-06T15:27:28.545Z"
 }
