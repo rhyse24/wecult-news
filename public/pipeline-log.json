@@ -1,6 +1,31 @@
 {
-  "totalArticles": 2941,
+  "totalArticles": 2943,
   "runs": [
+    {
+      "timestamp": "2026-12-07T05:11:48.544Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 174,
+      "totalCandidates": 20,
+      "written": [
+        {
+          "title": "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "slug": "713a0790-hunger-games-hits-500m-globally-as-violent-night-2-unwraps-t"
+        },
+        {
+          "title": "California On Location Awards: ‘Fallout,’ ‘Further Mis-Adventures of Cliff Booth’ Take Top Honors",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "464b54c3-california-on-location-awards-fallout-further-mis-adventures"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-07T02:01:08.947Z",
       "status": "quota",
@@ -1901,25 +1926,7 @@
       "totalCandidates": 21,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-26T22:17:58.784Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 252,
-      "totalCandidates": 27,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Hunger Games: Sunrise on the Reaping’ Devouring $85M Over Thanksgiving Weekend as ‘Focker-in-Law,’ ‘Hexed’ Launch",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 18,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-07T02:01:08.947Z"
+  "lastUpdated": "2026-12-07T05:11:48.544Z"
 }
