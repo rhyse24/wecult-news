@@ -2,6 +2,16 @@
   "totalArticles": 2941,
   "runs": [
     {
+      "timestamp": "2026-12-07T02:01:08.947Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 170,
+      "totalCandidates": 17,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-07T00:01:12.547Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -1909,39 +1919,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-26T18:25:06.914Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 258,
-      "totalCandidates": 21,
-      "written": [
-        {
-          "title": "The Marvel Comics That May Help Explain Avengers: Doomsday’s Latverian Witches",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 14,
-          "slug": "1ffeee83-the-marvel-comics-that-may-help-explain-avengers-doomsdays-l"
-        },
-        {
-          "title": "Movies From This Past Year to Watch Over Thanksgiving",
-          "category": "books",
-          "source": "CrimeReads",
-          "score": 10,
-          "slug": "ef304707-movies-from-this-past-year-to-watch-over-thanksgiving"
-        },
-        {
-          "title": "The Rings of Power Season 3 Finale Is a Set Up to Something Much Bigger",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 10,
-          "slug": "1d266768-the-rings-of-power-season-3-finale-is-a-set-up-to-something-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-07T00:01:12.547Z"
+  "lastUpdated": "2026-12-07T02:01:08.947Z"
 }
