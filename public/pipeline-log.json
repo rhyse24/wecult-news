@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2946,
+  "totalArticles": 2949,
   "runs": [
+    {
+      "timestamp": "2026-12-07T12:10:38.318Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 195,
+      "totalCandidates": 72,
+      "written": [
+        {
+          "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
+          "category": "games",
+          "source": "GamesIndustry.biz",
+          "score": 14,
+          "slug": "26cec56a-rockstar-donates-unique-body-of-gta-6-development-archive-to"
+        },
+        {
+          "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+          "category": "games",
+          "source": "Eurogamer",
+          "score": 14,
+          "slug": "392c791c-no-the-next-mortal-kombat-game-isnt-another-reboot-confirms-"
+        },
+        {
+          "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 14,
+          "slug": "ba5cbe67-gta-6-actor-reveals-rockstar-had-him-record-15000-lines-of-d"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-07T08:25:05.839Z",
       "status": "success",
@@ -1922,33 +1954,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-27T03:59:13.913Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 248,
-      "totalCandidates": 22,
-      "written": [
-        {
-          "title": "The Harry Potter Books Answer These 10 Questions That the Movies Don’t",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 13,
-          "slug": "7b4265a7-the-harry-potter-books-answer-these-10-questions-that-the-mo"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Jesse Plemons on the ‘Honor’ of Playing Plutarch in ‘The Hunger Games’ After Philip Seymour Hoffman and Debating Director Francis Lawrence Over the Character’s Motivations",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-07T08:25:05.839Z"
+  "lastUpdated": "2026-12-07T12:10:38.318Z"
 }
