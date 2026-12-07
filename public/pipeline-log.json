@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2940,
+  "totalArticles": 2941,
   "runs": [
+    {
+      "timestamp": "2026-12-07T00:01:12.547Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 162,
+      "totalCandidates": 31,
+      "written": [
+        {
+          "title": "Why Marshals Star Mo Brings Plenty Uses His Real Name In The Yellowstone Universe",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "61695e4d-why-marshals-star-mo-brings-plenty-uses-his-real-name-in-the"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-06T22:27:05.276Z",
       "status": "quota",
@@ -1923,32 +1941,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-26T14:17:43.595Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 261,
-      "totalCandidates": 40,
-      "written": [
-        {
-          "title": "‘Fool Night’ Review: A Cyberpunk Anime Full of Heartbreak and Intrigue",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "slug": "d79994c2-fool-night-review-a-cyberpunk-anime-full-of-heartbreak-and-i"
-        },
-        {
-          "title": "What’s Coming to Netflix in December 2026",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 13,
-          "slug": "da7e0f19-whats-coming-to-netflix-in-december-2026"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-06T22:27:05.276Z"
+  "lastUpdated": "2026-12-07T00:01:12.547Z"
 }
