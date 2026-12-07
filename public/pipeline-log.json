@@ -2,6 +2,16 @@
   "totalArticles": 2952,
   "runs": [
     {
+      "timestamp": "2026-12-07T19:43:39.769Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 244,
+      "totalCandidates": 43,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-07T15:56:35.182Z",
       "status": "success",
       "articlesWritten": 3,
@@ -1944,39 +1954,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-27T11:11:17.521Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 229,
-      "totalCandidates": 40,
-      "written": [
-        {
-          "title": "‘The Hunchback, Soul of Paris’ Review: Netflix’s Victor Hugo Reimagining Is a Cathedral of Tedium",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "slug": "50347a5d-the-hunchback-soul-of-paris-review-netflixs-victor-hugo-reim"
-        },
-        {
-          "title": "‘Good Sex’ Natalie Portman Rom-Com: Netflix Confirms Spring 2027 Release Window",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 12,
-          "slug": "ac485fcc-good-sex-natalie-portman-rom-com-netflix-confirms-spring-202"
-        },
-        {
-          "title": "Robert Pattinson's First Television Role Was In A TV Movie With Alicia Witt And Julian Sands",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "slug": "22440bdc-robert-pattinsons-first-television-role-was-in-a-tv-movie-wi"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-07T15:56:35.182Z"
+  "lastUpdated": "2026-12-07T19:43:39.769Z"
 }
