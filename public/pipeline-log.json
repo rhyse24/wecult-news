@@ -1,6 +1,31 @@
 {
-  "totalArticles": 2966,
+  "totalArticles": 2968,
   "runs": [
+    {
+      "timestamp": "2026-12-08T21:32:02.452Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 278,
+      "totalCandidates": 85,
+      "written": [
+        {
+          "title": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 15,
+          "slug": "7ca220a3-first-trailer-for-fallout-reality-show-has-30-people-competi"
+        },
+        {
+          "title": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "3861994e-gta-6-now-playable-without-a-console-via-samsung-smart-tvs-a"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-08T17:54:53.337Z",
       "status": "success",
@@ -1959,57 +1984,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-28T08:46:19.327Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 211,
-      "totalCandidates": 46,
-      "written": [
-        {
-          "title": "All the ‘GTA 6’ Celebrity Cameos: Jeremy Irons, Janelle James, John Leguizamo, Chloe Fineman and More Vice City Residents",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 11,
-          "slug": "710c7247-all-the-gta-6-celebrity-cameos-jeremy-irons-janelle-james-jo"
-        },
-        {
-          "title": "Denis Villeneuve isn't pleased about Marvel's Dunesday release date shenanigans",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 11,
-          "slug": "6201b9d6-denis-villeneuve-isnt-pleased-about-marvels-dunesday-release"
-        },
-        {
-          "title": "The Hunting Wives Creator Explains Finale Time Jump, What It Means For Season 3: 'There's More Story To Tell' (Grade It!)",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "slug": "90a45668-the-hunting-wives-creator-explains-finale-time-jump-what-it-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Spider-Man: Brand New Day’ Hits No. 1 on Netflix in Nearly 40 Countries; No US Release Yet",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Webtoon-Based Live-Action Series Portraits of Delusion Sets January 6 Premiere on Disney+",
-          "category": "tv",
-          "source": "Anime News Network",
-          "score": 13,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 17 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-08T17:54:53.337Z"
+  "lastUpdated": "2026-12-08T21:32:02.452Z"
 }
