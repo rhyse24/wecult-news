@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2962,
+  "totalArticles": 2963,
   "runs": [
+    {
+      "timestamp": "2026-12-08T16:01:26.580Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 259,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "TrueShort, an AI Streaming Startup Backed by Hollywood Veterans, Unveils Children’s Platform Goodwatch, Billing It the AI ‘Disney or Netflix’ (EXCLUSIVE)",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "a96fe113-trueshort-an-ai-streaming-startup-backed-by-hollywood-vetera"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-08T12:12:25.737Z",
       "status": "success",
@@ -1977,25 +1995,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-28T04:24:54.482Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 213,
-      "totalCandidates": 47,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Spider-Man: Brand New Day’ Hits No. 1 on Netflix in Nearly 40 Countries; No US Release Yet",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-08T12:12:25.737Z"
+  "lastUpdated": "2026-12-08T16:01:26.580Z"
 }
