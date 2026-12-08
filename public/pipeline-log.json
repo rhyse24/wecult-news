@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2963,
+  "totalArticles": 2966,
   "runs": [
+    {
+      "timestamp": "2026-12-08T17:54:53.337Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 271,
+      "totalCandidates": 30,
+      "written": [
+        {
+          "title": "‘Godzilla x Kong: Supernova’ Trailer: Godzilla Fights SpaceGodzilla as King Kong Turns Evil From Infection",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "slug": "c583b8a1-godzilla-x-kong-supernova-trailer-godzilla-fights-spacegodzi"
+        },
+        {
+          "title": "Dune: Part Three – Our Exclusive Deep Dive into Denis Villeneuve’s Final Vision",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 19,
+          "slug": "06d5aa76-dune-part-three-our-exclusive-deep-dive-into-denis-villeneuv"
+        },
+        {
+          "title": "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
+          "category": "film",
+          "source": "Variety",
+          "score": 16,
+          "slug": "2d467861-frank-miller-dies-at-69-comic-book-icon-was-behind-dark-knig"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-08T16:01:26.580Z",
       "status": "quota",
@@ -1977,25 +2009,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-28T06:01:11.497Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 213,
-      "totalCandidates": 47,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Spider-Man: Brand New Day’ Hits No. 1 on Netflix in Nearly 40 Countries; No US Release Yet",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-08T16:01:26.580Z"
+  "lastUpdated": "2026-12-08T17:54:53.337Z"
 }
