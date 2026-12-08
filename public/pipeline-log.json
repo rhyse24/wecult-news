@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2955,
+  "totalArticles": 2956,
   "runs": [
+    {
+      "timestamp": "2026-12-08T04:20:57.029Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 245,
+      "totalCandidates": 24,
+      "written": [
+        {
+          "title": "Beyond the Spider-Verse Writers Say the Trilogy’s Final Movie Hasn’t Changed Much Despite the Delay",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 11,
+          "slug": "fd0be788-beyond-the-spider-verse-writers-say-the-trilogys-final-movie"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-08T00:56:59.343Z",
       "status": "success",
@@ -1955,17 +1973,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-27T20:01:13.391Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 223,
-      "totalCandidates": 90,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-08T00:56:59.343Z"
+  "lastUpdated": "2026-12-08T04:20:57.029Z"
 }
