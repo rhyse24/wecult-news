@@ -1,6 +1,49 @@
 {
-  "totalArticles": 2952,
+  "totalArticles": 2955,
   "runs": [
+    {
+      "timestamp": "2026-12-08T00:56:59.343Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 247,
+      "totalCandidates": 44,
+      "written": [
+        {
+          "title": "The White Lotus Eyes A Final Season With Returning All-Stars — Who Would You Bring Back?",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "10b1d0bb-the-white-lotus-eyes-a-final-season-with-returning-all-stars"
+        },
+        {
+          "title": "Dolly Parton and Prince posthumously sentenced to HBO's Azkaban",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 10,
+          "slug": "7ff08b92-dolly-parton-and-prince-posthumously-sentenced-to-hbos-azkab"
+        },
+        {
+          "title": "New pilot-blinding scary space mirror named after—what else—Lord Of The Rings character",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 10,
+          "slug": "fa02a7ad-new-pilot-blinding-scary-space-mirror-named-afterwhat-elselo"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-07T19:43:39.769Z",
       "status": "quota",
@@ -1922,39 +1965,7 @@
       "totalCandidates": 90,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-27T14:44:35.984Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 235,
-      "totalCandidates": 29,
-      "written": [
-        {
-          "title": "‘Hunger Games: Sunrise on the Reaping’ Devouring $85M Over Thanksgiving Weekend as ‘Focker-in-Law,’ ‘Hexed’ Launch",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 15,
-          "slug": "7b0b5d9c-hunger-games-sunrise-on-the-reaping-devouring-85m-over-thank"
-        },
-        {
-          "title": "New to Streaming: You Can See Everything, The Samurai and the Prisoner, Wicker, Fjord & More",
-          "category": "film",
-          "source": "The Film Stage",
-          "score": 15,
-          "slug": "b83504d1-new-to-streaming-you-can-see-everything-the-samurai-and-the-"
-        },
-        {
-          "title": "Luc Besson Jokes That He Could Make the Next ‘Terminator,’ but Only if the Terminator ‘Sat Down and Said He Missed His Mom’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "957d060a-luc-besson-jokes-that-he-could-make-the-next-terminator-but-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-07T19:43:39.769Z"
+  "lastUpdated": "2026-12-08T00:56:59.343Z"
 }
