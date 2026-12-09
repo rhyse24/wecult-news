@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2970,
+  "totalArticles": 2973,
   "runs": [
+    {
+      "timestamp": "2026-12-09T08:00:59.544Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 276,
+      "totalCandidates": 50,
+      "written": [
+        {
+          "title": "Godzilla rescues Earth from a Kong gone wrong in Godzilla X Kong: Supernova trailer",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 14,
+          "slug": "48fb3ec6-godzilla-rescues-earth-from-a-kong-gone-wrong-in-godzilla-x-"
+        },
+        {
+          "title": "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "744cbf5e-raven-symon-says-she-finds-overtly-gay-representation-on-tv-"
+        },
+        {
+          "title": "Harry Potter World commercial suggesting the libs just get over it goes viral",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "slug": "c2b03ff2-harry-potter-world-commercial-suggesting-the-libs-just-get-o"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-09T04:29:54.303Z",
       "status": "quota",
@@ -1916,39 +1948,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-28T16:01:17.041Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 196,
-      "totalCandidates": 76,
-      "written": [
-        {
-          "title": " The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 15,
-          "slug": "b7f0ea5f-the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-"
-        },
-        {
-          "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "cee2d6f3-gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-"
-        },
-        {
-          "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "772113d4-concern-for-rumored-the-simpsons-hit-run-remake-amid-radical"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-09T04:29:54.303Z"
+  "lastUpdated": "2026-12-09T08:00:59.544Z"
 }
