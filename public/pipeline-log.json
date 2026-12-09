@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2973,
+  "totalArticles": 2976,
   "runs": [
+    {
+      "timestamp": "2026-12-09T12:01:02.049Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 272,
+      "totalCandidates": 82,
+      "written": [
+        {
+          "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+          "category": "games",
+          "source": "Eurogamer",
+          "score": 14,
+          "slug": "a65b9965-new-report-seemingly-reveals-nintendo-has-been-using-ndsr-on"
+        },
+        {
+          "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+          "category": "games",
+          "source": "Eurogamer",
+          "score": 12,
+          "slug": "71514f0d-its-now-possible-to-play-gta-6-on-samsung-tvs-without-owning"
+        },
+        {
+          "title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
+          "category": "games",
+          "source": "Rock Paper Shotgun",
+          "score": 12,
+          "slug": "b678c21e-ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-a"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-09T08:00:59.544Z",
       "status": "success",
@@ -1930,25 +1962,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-28T19:32:55.911Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 196,
-      "totalCandidates": 21,
-      "written": [
-        {
-          "title": "Scout Willis, Will Peltz and Kurt Deimer to Star in Indie Thriller ‘The Prostitute’ (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "1d79d212-scout-willis-will-peltz-and-kurt-deimer-to-star-in-indie-thr"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-09T08:00:59.544Z"
+  "lastUpdated": "2026-12-09T12:01:02.049Z"
 }
