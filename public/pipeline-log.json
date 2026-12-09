@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2968,
+  "totalArticles": 2969,
   "runs": [
+    {
+      "timestamp": "2026-12-09T01:01:10.881Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 277,
+      "totalCandidates": 51,
+      "written": [
+        {
+          "title": "Star Wars, Magic: The Gathering Strike Multiyear Partnership, First Crossover Set to Release in 2027",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "slug": "bc04c115-star-wars-magic-the-gathering-strike-multiyear-partnership-f"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-08T21:32:02.452Z",
       "status": "quota",
@@ -1944,47 +1962,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-28T12:01:17.165Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 210,
-      "totalCandidates": 17,
-      "written": [
-        {
-          "title": "‘The Hunchback, Soul of Paris’ Review: Quasimodo Gets an Origin Story, for Some Reason",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "92c99e88-the-hunchback-soul-of-paris-review-quasimodo-gets-an-origin-"
-        },
-        {
-          "title": "Gerald R. Molen, Oscar-Winning Producer on ‘Schindler’s List,’ Dies at 91",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 9,
-          "slug": "ea652a83-gerald-r-molen-oscar-winning-producer-on-schindlers-list-die"
-        },
-        {
-          "title": "Alexandra Daddario Reveals Why She Hasn’t Been Watching the New ‘Percy Jackson’ Series",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 9,
-          "slug": "21b5185d-alexandra-daddario-reveals-why-she-hasnt-been-watching-the-n"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Mckenna Grace Details the Scene She Wishes 'The Hunger Games: Sunrise on the Reaping' Hadn’t Cut",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-08T21:32:02.452Z"
+  "lastUpdated": "2026-12-09T01:01:10.881Z"
 }
