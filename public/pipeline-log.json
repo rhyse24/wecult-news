@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2979,
+  "totalArticles": 2982,
   "runs": [
+    {
+      "timestamp": "2026-12-09T17:50:48.094Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 267,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "Harry Potter's Peeves Explained: Everything You Need To Know About The Hogwarts Poltergeist",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "561768bb-harry-potters-peeves-explained-everything-you-need-to-know-a"
+        },
+        {
+          "title": "Thor's pivotal Avengers: Doomsday speech was written at the last minute",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 14,
+          "slug": "2fd59f87-thors-pivotal-avengers-doomsday-speech-was-written-at-the-la"
+        },
+        {
+          "title": "5 Best Classic A Christmas Carol Animated TV Specials",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "bfc58f02-5-best-classic-a-christmas-carol-animated-tv-specials"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Hasbro Reveals Its First Line of Harry Potter Toys and Collectibles, Coming in 2027",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 19,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-09T14:01:08.197Z",
       "status": "success",
@@ -1937,32 +1977,7 @@
       "totalCandidates": 22,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-29T02:19:07.377Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 202,
-      "totalCandidates": 6,
-      "written": [
-        {
-          "title": "Fear is the Mind Killer: Comics for DUNE Fans",
-          "category": "books",
-          "source": "Book Riot",
-          "score": 8,
-          "slug": "5921d255-fear-is-the-mind-killer-comics-for-dune-fans"
-        },
-        {
-          "title": "Where Fiona Shaw Finds ‘Unmatchable and Seemingly Simple Joy’",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 4,
-          "slug": "aff1a358-where-fiona-shaw-finds-unmatchable-and-seemingly-simple-joy"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-09T14:01:08.197Z"
+  "lastUpdated": "2026-12-09T17:50:48.094Z"
 }
