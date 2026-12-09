@@ -1,6 +1,38 @@
 {
-  "totalArticles": 2976,
+  "totalArticles": 2979,
   "runs": [
+    {
+      "timestamp": "2026-12-09T14:01:08.197Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 259,
+      "totalCandidates": 35,
+      "written": [
+        {
+          "title": "Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "1f93e8e3-russo-brothers-publish-letter-asking-marvel-fans-not-to-spoi"
+        },
+        {
+          "title": "The Ten Best Films of 2026",
+          "category": "film",
+          "source": "RogerEbert",
+          "score": 14,
+          "slug": "419f9472-the-ten-best-films-of-2026"
+        },
+        {
+          "title": "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "13e2ddb8-the-avengers-9-to-5-and-finding-nemo-among-25-movies-added-t"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-09T12:01:02.049Z",
       "status": "success",
@@ -1930,39 +1962,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-28T22:52:21.539Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 202,
-      "totalCandidates": 35,
-      "written": [
-        {
-          "title": "Webtoon-Based Live-Action Series Portraits of Delusion Sets January 6 Premiere on Disney+",
-          "category": "tv",
-          "source": "Anime News Network",
-          "score": 10,
-          "slug": "fde6c62d-webtoon-based-live-action-series-portraits-of-delusion-sets-"
-        },
-        {
-          "title": "High Potential Star Kaitlin Olson Was In An Animated Series With Matthew McConaughey As Elvis",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 9,
-          "slug": "a3969dbe-high-potential-star-kaitlin-olson-was-in-an-animated-series-"
-        },
-        {
-          "title": "‘The Further Mis-Adventures of Cliff Booth’ Ending Explained and Our Burning Questions",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 8,
-          "slug": "6ff56411-the-further-mis-adventures-of-cliff-booth-ending-explained-a"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-09T12:01:02.049Z"
+  "lastUpdated": "2026-12-09T14:01:08.197Z"
 }
