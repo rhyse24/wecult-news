@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2982,
+  "totalArticles": 2983,
   "runs": [
+    {
+      "timestamp": "2026-12-09T21:51:16.121Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 278,
+      "totalCandidates": 37,
+      "written": [
+        {
+          "title": "Joe Russo Explains Why Avengers: Doomsday Is Risking Captain America’s Happy Ending",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 18,
+          "slug": "dc26d615-joe-russo-explains-why-avengers-doomsday-is-risking-captain-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-09T17:50:48.094Z",
       "status": "success",
@@ -1967,17 +1985,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-29T06:01:00.459Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 197,
-      "totalCandidates": 22,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-09T17:50:48.094Z"
+  "lastUpdated": "2026-12-09T21:51:16.121Z"
 }
