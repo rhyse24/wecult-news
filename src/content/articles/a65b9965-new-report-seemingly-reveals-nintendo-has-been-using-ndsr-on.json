@@ -1,0 +1,35 @@
+{
+  "id": "a65b9965-new-report-seemingly-reveals-nintendo-has-been-using-ndsr-on",
+  "slug": "a65b9965-new-report-seemingly-reveals-nintendo-has-been-using-ndsr-on",
+  "category": "games",
+  "author": "WeCult Editorial",
+  "source_name": "Eurogamer",
+  "source_url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+  "original_title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+  "published_at": "2026-12-09T12:03:55.286Z",
+  "source_published_at": "2026-12-09T10:54:00.000Z",
+  "fetched_at": "2026-12-09T12:03:55.286Z",
+  "summary_en": "A new report suggests Nintendo has developed its own neural network-based upscaling technology, dubbed NDSR, for the upcoming Switch 2. This in-house solution aims to enhance game visuals, potentially setting it apart from industry standards like NVIDIA's DLSS.",
+  "ai_analysis": "Nintendo's move into custom AI upscaling with NDSR on Switch 2 could offer a unique visual signature, but its effectiveness compared to established technologies like DLSS will be key for players.",
+  "story_type": "analysis",
+  "article_type": "analysis",
+  "translations": {
+    "en": {
+      "title": "Nintendo's Switch 2 May Feature 'NDSR,' an AI Upscaler Unlike DLSS",
+      "summary": "A new report suggests Nintendo has developed its own neural network-based upscaling technology, dubbed NDSR, for the upcoming Switch 2. This in-house solution aims to enhance game visuals, potentially setting it apart from industry standards like NVIDIA's DLSS.",
+      "body": "The next generation of Nintendo hardware, widely expected to be the **Switch 2**, might be packing some serious graphical horsepower under the hood, and not just from NVIDIA. Recent investigations suggest Nintendo has been developing its own proprietary upscaling technology, codenamed **NDSR**, which is reportedly being used selectively in first-party titles.\n\nThis **NDSR** technology is described as a \"neural network-based spatial upscaler.\" Unlike more advanced solutions like **NVIDIA DLSS** or modern **AMD FSR** versions, **NDSR** appears to process only a single frame at a time and does not rely on motion vectors or previous frames. This approach, while innovative for Nintendo, means its image quality might be closer to earlier iterations of **FSR** rather than the cutting-edge fidelity offered by **DLSS**. The system reportedly utilizes separate neural networks tailored for specific scaling factors, ranging from 1.2x up to 3.0x, and its implementation can vary significantly from game to game.\n\n> \"Nintendo’s own neural-network spatial upscaler for Switch 2, used selectively in first-party games despite the console’s support for DLSS.\"\n\nWhile the **Switch 2** will also support **NVIDIA DLSS**, allowing games to render at lower resolutions and upscale to impressive resolutions like 4K, the existence of **NDSR** provides Nintendo with an in-house alternative. This could allow for greater control over the visual output and potentially a more consistent aesthetic across its own game library. However, early assessments suggest that the effectiveness of **NDSR** is still a subject of debate, with some questioning whether it can match the visual clarity and performance gains offered by **DLSS**.\n\n## A Smarter Switch for Gamers?\n\nFor fans, the implications of **NDSR** are significant. The potential for improved visuals on the **Switch 2** is always exciting, especially for demanding titles or remakes of beloved classics, like the rumored **The Legend of Zelda: Ocarina of Time** remake or **Donkey Kong Bananza**. The question remains: will **NDSR** offer a noticeable leap in image quality and performance that feels distinctively 'Nintendo,' or will it be overshadowed by the more established **DLSS**? The choice of which upscaling technology to prioritize in future games could heavily influence the visual experience players have on the new console.\n\n## What's Next for Visuals\n\nDetails on **NDSR**'s full capabilities and its widespread adoption on the **Switch 2** are still emerging. As Nintendo prepares for the next generation, the balance between their proprietary **NDSR** and **NVIDIA DLSS** will be a key factor in how games look and perform. We'll be keeping a close eye on official announcements and early game impressions to see how this new upscaling tech truly stacks up."
+    },
+    "tr": null,
+    "es": null
+  },
+  "content_raw": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better. According to a new report from software developer and Nintendo dataminer 'OatmealDome', the as-yet-unannounced tech is a \"neural network-based spatial upscaler\" that has been purpose-built for Switch 2, and is part of the reason games like The Legend of Zelda: Ocarina of Time remake and Donkey Kong Bananza look and perform so well. Read more",
+  "tags": [
+    "games",
+    "nintendo",
+    "switch",
+    "playstation",
+    "zelda"
+  ],
+  "image_url": "/article-images/a65b9965.avif",
+  "trending_score": 14
+}
