@@ -1,6 +1,42 @@
 {
-  "totalArticles": 2994,
+  "totalArticles": 2995,
   "runs": [
+    {
+      "timestamp": "2026-12-10T21:26:01.692Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 263,
+      "totalCandidates": 43,
+      "written": [
+        {
+          "title": "5 Hunger Games Characters Whose Stories Deserve A TV Series",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "bf3aca3b-5-hunger-games-characters-whose-stories-deserve-a-tv-series"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Gwyneth Paltrow on Goop Podcasting and Possible ‘Avengers: Doomsday’ Appearance: ‘I Don’t Think So, but I’m Not 100% Sure’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "A Knight Of The Seven Kingdoms' Dunk And Egg Begin A New Adventure In First Season 2 Trailer — Get Premiere Date",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 14,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-10T17:24:33.064Z",
       "status": "success",
@@ -1954,39 +1990,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-30T09:20:48.908Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 161,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "Denis Villeneuve promises traditional James Bond movie",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "slug": "e9be8509-denis-villeneuve-promises-traditional-james-bond-movie"
-        },
-        {
-          "title": "‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 7,
-          "slug": "f33b8976-the-gilded-age-stars-carrie-coon-and-morgan-spector-break-do"
-        },
-        {
-          "title": "8 Most Infuriating TV Character Deaths of the Year",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 7,
-          "slug": "dfe38806-8-most-infuriating-tv-character-deaths-of-the-year"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-10T17:24:33.064Z"
+  "lastUpdated": "2026-12-10T21:26:01.692Z"
 }
