@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2983,
+  "totalArticles": 2984,
   "runs": [
+    {
+      "timestamp": "2026-12-10T02:02:54.637Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 277,
+      "totalCandidates": 33,
+      "written": [
+        {
+          "title": "‘Dune: Part Three’ Review: Colossal Spectacle Enthralls in Denis Villeneuve’s Trilogy Closer, Even When the Story Ices Us Out",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "slug": "e3de515b-dune-part-three-review-colossal-spectacle-enthralls-in-denis"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-09T21:51:16.121Z",
       "status": "quota",
@@ -1945,47 +1963,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-29T09:26:25.214Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 197,
-      "totalCandidates": 22,
-      "written": [
-        {
-          "title": "‘Hunger Games: Sunrise on the Reaping’ Carts Away $22.5M at Black Friday Box Office as ‘Hexed’ Fizzles",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 15,
-          "slug": "d128751a-hunger-games-sunrise-on-the-reaping-carts-away-225m-at-black"
-        },
-        {
-          "title": "Reza Rahadian’s Gambar Gerak Unveils His Sophomore Directorial Feature ‘Casparina,’ ‘Jangan Lupa Maghrib’ and Prison Island Doc (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "11cf3b8d-reza-rahadians-gambar-gerak-unveils-his-sophomore-directoria"
-        },
-        {
-          "title": "Yosep Anggi Noen’s ‘Tiket Satu Arah,’ Anggita Puri’s ‘Satu per Satu’ Are First Films for Indonesia’s Sinerona",
-          "category": "film",
-          "source": "Variety",
-          "score": 7,
-          "slug": "d5e05979-yosep-anggi-noens-tiket-satu-arah-anggita-puris-satu-per-sat"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "8 Movies You're Not Allowed To Watch",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 9,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-09T21:51:16.121Z"
+  "lastUpdated": "2026-12-10T02:02:54.637Z"
 }
