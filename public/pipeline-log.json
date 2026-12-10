@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2991,
+  "totalArticles": 2994,
   "runs": [
+    {
+      "timestamp": "2026-12-10T17:24:33.064Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 264,
+      "totalCandidates": 83,
+      "written": [
+        {
+          "title": " Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 15,
+          "slug": "dba0c7f8-leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-"
+        },
+        {
+          "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+          "category": "games",
+          "source": "GamesIndustry.biz",
+          "score": 14,
+          "slug": "42de45bb-ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-tw"
+        },
+        {
+          "title": "Xbox’s New Doombox Console Is Dressed Better Than You Are",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "slug": "d5a636c0-xboxs-new-doombox-console-is-dressed-better-than-you-are"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 15,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-10T13:31:03.227Z",
       "status": "success",
@@ -1946,32 +1986,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-30T05:02:52.030Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 168,
-      "totalCandidates": 75,
-      "written": [
-        {
-          "title": "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "c8b83ae0-im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts"
-        },
-        {
-          "title": " As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build' ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "f28a140f-as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-t"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-10T13:31:03.227Z"
+  "lastUpdated": "2026-12-10T17:24:33.064Z"
 }
