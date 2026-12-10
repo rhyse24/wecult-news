@@ -1,6 +1,46 @@
 {
-  "totalArticles": 2988,
+  "totalArticles": 2991,
   "runs": [
+    {
+      "timestamp": "2026-12-10T13:31:03.227Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 269,
+      "totalCandidates": 30,
+      "written": [
+        {
+          "title": "Godzilla x Kong: Supernova Trailer Teases Godzilla’s Greatest Enemy",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 14,
+          "slug": "aa60a6f1-godzilla-x-kong-supernova-trailer-teases-godzillas-greatest-"
+        },
+        {
+          "title": "Disney Reveals Major ‘Frozen 3,’ ‘Zootopia 3,’ and ‘Hexed’ Secrets in Massive Animation Update",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 13,
+          "slug": "6f7b8c0e-disney-reveals-major-frozen-3-zootopia-3-and-hexed-secrets-i"
+        },
+        {
+          "title": "Embracer Boss on ‘Lord of the Rings’ Theme Park Discussions and How Sophie Turner’s ‘Tomb Raider’ Shows Lara Croft at ‘Her Strongest and Sassiest’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "638192b0-embracer-boss-on-lord-of-the-rings-theme-park-discussions-an"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-10T09:37:27.005Z",
       "status": "success",
@@ -1931,17 +1971,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-30T01:11:04.354Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 158,
-      "totalCandidates": 73,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-10T09:37:27.005Z"
+  "lastUpdated": "2026-12-10T13:31:03.227Z"
 }
