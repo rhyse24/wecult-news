@@ -1,6 +1,24 @@
 {
-  "totalArticles": 2984,
+  "totalArticles": 2985,
   "runs": [
+    {
+      "timestamp": "2026-12-10T06:01:02.643Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 277,
+      "totalCandidates": 78,
+      "written": [
+        {
+          "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "081d9a90-twin-peaks-game-officially-announced-with-first-look-at-game"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-10T04:01:02.286Z",
       "status": "quota",
@@ -1931,39 +1949,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-29T17:11:47.880Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 172,
-      "totalCandidates": 39,
-      "written": [
-        {
-          "title": "5 Things You Might’ve Missed on Netflix in November 2026",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "slug": "f3aa31c8-5-things-you-mightve-missed-on-netflix-in-november-2026"
-        },
-        {
-          "title": "Why Elias From Blade Runner 2099 Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 14,
-          "slug": "8a1ce917-why-elias-from-blade-runner-2099-looks-so-familiar"
-        },
-        {
-          "title": "Horror had an absolutely crazy 2026, which feels about right",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "slug": "a3f794f2-horror-had-an-absolutely-crazy-2026-which-feels-about-right"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-10T04:01:02.286Z"
+  "lastUpdated": "2026-12-10T06:01:02.643Z"
 }
