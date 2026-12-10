@@ -2,6 +2,38 @@
   "totalArticles": 2984,
   "runs": [
     {
+      "timestamp": "2026-12-10T04:01:02.286Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 278,
+      "totalCandidates": 81,
+      "written": [],
+      "rejected": [
+        {
+          "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
+          "category": "games",
+          "source": "Pure Xbox",
+          "score": 13,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-10T02:02:54.637Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -1931,39 +1963,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-11-29T13:22:14.332Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 181,
-      "totalCandidates": 83,
-      "written": [
-        {
-          "title": "Zelda: Ocarina Of Time Vets Love The Remake, But What About A First Timer?",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "70eb606d-zelda-ocarina-of-time-vets-love-the-remake-but-what-about-a-"
-        },
-        {
-          "title": "5 Games That Rival 'GTA 6'",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 13,
-          "slug": "3488456f-5-games-that-rival-gta-6"
-        },
-        {
-          "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 12,
-          "slug": "276236b9-the-sony-playstation-dualsense-edge-controller-drops-to-152-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-10T02:02:54.637Z"
+  "lastUpdated": "2026-12-10T04:01:02.286Z"
 }
