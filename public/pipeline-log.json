@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3001,
+  "totalArticles": 3004,
   "runs": [
+    {
+      "timestamp": "2026-12-11T10:01:02.810Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 262,
+      "totalCandidates": 35,
+      "written": [
+        {
+          "title": "Dune: Part Three Review – A Grand Finale to Sci-Fi’s Darkest Trilogy",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 13,
+          "slug": "facfb84c-dune-part-three-review-a-grand-finale-to-sci-fis-darkest-tri"
+        },
+        {
+          "title": "Sonic The Hedgehog 4's First Trailer Has Everyone Saying The Same Thing",
+          "category": "film",
+          "source": "Looper",
+          "score": 13,
+          "slug": "22cfb0ff-sonic-the-hedgehog-4s-first-trailer-has-everyone-saying-the-"
+        },
+        {
+          "title": "Avengers: Doomsday Is Bringing Back Iman Vellani’s Ms. Marvel and it’s About Time",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 12,
+          "slug": "6721a087-avengers-doomsday-is-bringing-back-iman-vellanis-ms-marvel-a"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-11T08:01:02.686Z",
       "status": "success",
@@ -1970,17 +2002,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-01T04:37:22.578Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 242,
-      "totalCandidates": 28,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-11T08:01:02.686Z"
+  "lastUpdated": "2026-12-11T10:01:02.810Z"
 }
