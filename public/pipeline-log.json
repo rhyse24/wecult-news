@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3004,
+  "totalArticles": 3007,
   "runs": [
+    {
+      "timestamp": "2026-12-11T14:01:08.470Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 267,
+      "totalCandidates": 42,
+      "written": [
+        {
+          "title": "Most-Watched Anime on Netflix November 2026: ‘Cyberpunk’ Holds Top Spot as Ghibli Takes Over the Film Chart",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "slug": "eef9f272-most-watched-anime-on-netflix-november-2026-cyberpunk-holds-"
+        },
+        {
+          "title": "Resident Evil Requiem Game DLC 'Echoes of Spencer' Revealed for Release on March 19",
+          "category": "tv",
+          "source": "Anime News Network",
+          "score": 11,
+          "slug": "30b48920-resident-evil-requiem-game-dlc-echoes-of-spencer-revealed-fo"
+        },
+        {
+          "title": "What To Watch Friday: Percy Jackson And The Olympians Finale, Dexter Hunts Five Borough Killer, And More",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "slug": "da1f10c0-what-to-watch-friday-percy-jackson-and-the-olympians-finale-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Anthony Mackie and Simu Liu call out epidemic of \"fake butts\" on Avengers: Doomsday set",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-11T10:01:02.810Z",
       "status": "success",
@@ -1970,39 +2010,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-01T08:01:04.660Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 243,
-      "totalCandidates": 30,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "50b0fb17-avengers-doomsday-starts-with-the-highest-stakes-you-could-p"
-        },
-        {
-          "title": "Are We Ignoring That Ryan Gosling Grabs His Junk in Disney’s ‘Star Wars: Starfighter’ Trailer?",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "slug": "cee59ff2-are-we-ignoring-that-ryan-gosling-grabs-his-junk-in-disneys-"
-        },
-        {
-          "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "8cf499f2-bob-iger-book-revelations-his-marvel-movie-critiques-david-l"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-11T10:01:02.810Z"
+  "lastUpdated": "2026-12-11T14:01:08.470Z"
 }
