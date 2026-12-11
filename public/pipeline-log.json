@@ -1,6 +1,49 @@
 {
-  "totalArticles": 2998,
+  "totalArticles": 3001,
   "runs": [
+    {
+      "timestamp": "2026-12-11T08:01:02.686Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 268,
+      "totalCandidates": 64,
+      "written": [
+        {
+          "title": " The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 15,
+          "slug": "e8a161f6-the-games-featured-in-secret-level-season-2-have-been-announ"
+        },
+        {
+          "title": "Crossfire‘s Director Is Happy GTA 6 Shows That People Like Building A Relationship With An NPC",
+          "category": "games",
+          "source": "Kotaku",
+          "score": 14,
+          "slug": "e7d1e291-crossfires-director-is-happy-gta-6-shows-that-people-like-bu"
+        },
+        {
+          "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "82d3799e-people-still-want-great-single-player-experiences-says-rocks"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 17,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-11T04:23:37.976Z",
       "status": "quota",
@@ -1937,39 +1980,7 @@
       "totalCandidates": 28,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-01T01:17:40.269Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 244,
-      "totalCandidates": 88,
-      "written": [
-        {
-          "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 14,
-          "slug": "cc94797e-gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-se"
-        },
-        {
-          "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "29703a7a-rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-f"
-        },
-        {
-          "title": "Dogs Mourn Their Dead Owners if Players Kill Them in GTA 6, and Fans Are Divided",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "af71c636-dogs-mourn-their-dead-owners-if-players-kill-them-in-gta-6-a"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-11T04:23:37.976Z"
+  "lastUpdated": "2026-12-11T08:01:02.686Z"
 }
