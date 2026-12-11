@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3009,
+  "totalArticles": 3012,
   "runs": [
+    {
+      "timestamp": "2026-12-11T20:01:04.510Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 264,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "'Wildwood' Author Colin Meloy Reveals the Biggest Challenge of Seeing His Book on the Big Screen [Exclusive]",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "slug": "d33d53cc-wildwood-author-colin-meloy-reveals-the-biggest-challenge-of"
+        },
+        {
+          "title": "Bob Odenkirk Sees Movies as an Antidote to a Divided America",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "slug": "c7260529-bob-odenkirk-sees-movies-as-an-antidote-to-a-divided-america"
+        },
+        {
+          "title": "Ludwig Göransson Built ‘The Odyssey’ Score With 35 Bronze Gongs and an Ancient Flute",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "slug": "a6b30590-ludwig-gransson-built-the-odyssey-score-with-35-bronze-gongs"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Dune: Part Three Review - A Triumphant But Uneven Spectacle",
+          "category": "film",
+          "source": "Looper",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-11T16:01:11.345Z",
       "status": "quota",
@@ -1974,47 +2014,7 @@
       "totalCandidates": 35,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-01T13:54:55.138Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 258,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "Denis Villeneuve Reveals Some of Dune: Part Three’s Biggest Changes From Dune Messiah",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 19,
-          "slug": "39e89273-denis-villeneuve-reveals-some-of-dune-part-threes-biggest-ch"
-        },
-        {
-          "title": "Avengers: Doomsday Director Says the Movie “Dabbles” in a Major X-Men Story",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 15,
-          "slug": "bfb4a579-avengers-doomsday-director-says-the-movie-dabbles-in-a-major"
-        },
-        {
-          "title": "Channing Tatum Doesn’t Think He’ll Play Gambit in New X-Men Film",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 10,
-          "slug": "9383f748-channing-tatum-doesnt-think-hell-play-gambit-in-new-x-men-fi"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The 5 iconic noirs that inspired Kevin Jagernauth’s debut novel",
-          "category": "books",
-          "source": "CrimeReads",
-          "score": 11,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-11T16:01:11.345Z"
+  "lastUpdated": "2026-12-11T20:01:04.510Z"
 }
