@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3020,
+  "totalArticles": 3023,
   "runs": [
+    {
+      "timestamp": "2026-12-12T16:09:42.258Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 246,
+      "totalCandidates": 42,
+      "written": [
+        {
+          "title": "‘Proxies’ Netflix Movie Review: Oriol Paulo Returns with a Tense Spanish Thriller",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 16,
+          "slug": "5fc3a81c-proxies-netflix-movie-review-oriol-paulo-returns-with-a-tens"
+        },
+        {
+          "title": "‘Percy Jackson and the Olympians,’ ‘Camp Snoopy,’ ‘Tyson,’ ‘Desi Lydic Foxsplains’ Among PGA Nominees in Sports, Children’s and Short-Form",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "7ca6e291-percy-jackson-and-the-olympians-camp-snoopy-tyson-desi-lydic"
+        },
+        {
+          "title": "5 Best TV Shows Like Hallmark's Mistletoe Murders",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "c84dfc19-5-best-tv-shows-like-hallmarks-mistletoe-murders"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-12T12:05:24.722Z",
       "status": "success",
@@ -2055,25 +2087,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-02T04:00:46.644Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 270,
-      "totalCandidates": 48,
-      "written": [
-        {
-          "title": "‘South Park’ Returns to HBO Max, Will Stream Co-Exclusively With Paramount+",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 10,
-          "slug": "43fc7b2a-south-park-returns-to-hbo-max-will-stream-co-exclusively-wit"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-12T12:05:24.722Z"
+  "lastUpdated": "2026-12-12T16:09:42.258Z"
 }
