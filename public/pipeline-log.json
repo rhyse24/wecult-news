@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3014,
+  "totalArticles": 3017,
   "runs": [
+    {
+      "timestamp": "2026-12-12T08:00:55.904Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 257,
+      "totalCandidates": 30,
+      "written": [
+        {
+          "title": "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "3c1fb642-denis-villeneuve-explains-bold-dune-3-choices-from-aging-up-"
+        },
+        {
+          "title": "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy",
+          "category": "film",
+          "source": "Variety",
+          "score": 10,
+          "slug": "33e24aba-bad-day-review-cameron-diaz-misses-the-mark-in-a-chaotic-net"
+        },
+        {
+          "title": "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 9,
+          "slug": "ae6a6124-john-higgins-quit-snl-and-went-straight-to-his-bad-day-callb"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-12T04:09:06.489Z",
       "status": "quota",
@@ -2019,25 +2051,7 @@
       "totalCandidates": 49,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-02T00:20:39.917Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 271,
-      "totalCandidates": 81,
-      "written": [
-        {
-          "title": "HelloFresh unveils Harry Potter menu with new meals every week of HBO series",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 15,
-          "slug": "8c18719c-hellofresh-unveils-harry-potter-menu-with-new-meals-every-we"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-12T04:09:06.489Z"
+  "lastUpdated": "2026-12-12T08:00:55.904Z"
 }
