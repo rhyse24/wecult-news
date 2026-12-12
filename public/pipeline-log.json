@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3023,
+  "totalArticles": 3026,
   "runs": [
+    {
+      "timestamp": "2026-12-12T20:13:46.706Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 241,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "69b9b70a-box-office-zero-ad-the-birth-of-christ-lands-at-no-1-with-62"
+        },
+        {
+          "title": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "5c7c70ea-john-leguizamo-and-jaafar-jackson-break-down-the-most-grueli"
+        },
+        {
+          "title": "The Year ‘Alien’ Made Oscar Horror History",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "slug": "9174742e-the-year-alien-made-oscar-horror-history"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Denis Villeneuve Officially Confirms ‘Dune 3’ Has Deleted Scenes That Fans Will Never See",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-12T16:09:42.258Z",
       "status": "success",
@@ -2054,40 +2094,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-02T06:00:48.722Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 269,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "Why Disney's Hexed Bombed At The Box Office",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "slug": "39278de0-why-disneys-hexed-bombed-at-the-box-office"
-        },
-        {
-          "title": "Matt Johnson Thinks Christopher Nolan Movies, Including ‘The Odyssey,’ Are “Cold and Dead”",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "slug": "85d0ed36-matt-johnson-thinks-christopher-nolan-movies-including-the-o"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Star Wars: Starfighter’ Trailer Becomes Most Viewed Lucasfilm Trailer of All Time (Exclusive)",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-12T16:09:42.258Z"
+  "lastUpdated": "2026-12-12T20:13:46.706Z"
 }
