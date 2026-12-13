@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3026,
+  "totalArticles": 3029,
   "runs": [
+    {
+      "timestamp": "2026-12-13T08:03:45.758Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 225,
+      "totalCandidates": 35,
+      "written": [
+        {
+          "title": "Before Doomsday, Marvel's Scariest Doctor Doom Was In A Canceled Avengers Cartoon",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "slug": "2c21ff26-before-doomsday-marvels-scariest-doctor-doom-was-in-a-cancel"
+        },
+        {
+          "title": "‘Percy Jackson’ Season 3 Finale: Ming-Na Wen’s Hera Plays Politics on Olympus",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 9,
+          "slug": "f9fa2af7-percy-jackson-season-3-finale-ming-na-wens-hera-plays-politi"
+        },
+        {
+          "title": "9 Best Time Loop Movies and Series to Watch on Netflix After ‘In a Holidaze’",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 9,
+          "slug": "931d01f7-9-best-time-loop-movies-and-series-to-watch-on-netflix-after"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 15,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-13T04:20:20.983Z",
       "status": "quota",
@@ -2018,39 +2058,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-02T13:55:50.131Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 273,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "‘Star Wars: Starfighter’ Trailer Becomes Most Viewed Lucasfilm Trailer of All Time (Exclusive)",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 15,
-          "slug": "78b97cb3-star-wars-starfighter-trailer-becomes-most-viewed-lucasfilm-"
-        },
-        {
-          "title": "Home Entertainment Guide November 2026: The Odyssey, Blue Heron, The Invite, More",
-          "category": "film",
-          "source": "RogerEbert",
-          "score": 11,
-          "slug": "7f5b6582-home-entertainment-guide-november-2026-the-odyssey-blue-hero"
-        },
-        {
-          "title": "Arnold Schwarzenegger Says ‘The Terminator’ Predicted Our Biggest AI Fear 42 Years Ago",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 10,
-          "slug": "c648b58c-arnold-schwarzenegger-says-the-terminator-predicted-our-bigg"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-13T04:20:20.983Z"
+  "lastUpdated": "2026-12-13T08:03:45.758Z"
 }
