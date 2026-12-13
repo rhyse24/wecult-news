@@ -2,6 +2,16 @@
   "totalArticles": 3026,
   "runs": [
     {
+      "timestamp": "2026-12-13T04:20:20.983Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 223,
+      "totalCandidates": 34,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-13T00:13:16.374Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2040,39 +2050,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-02T10:00:46.523Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 268,
-      "totalCandidates": 47,
-      "written": [
-        {
-          "title": "What To Watch Wednesday: Abbott Elementary And Scrubs Hit Milestones, All's Fair Finale, And More",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "876804ad-what-to-watch-wednesday-abbott-elementary-and-scrubs-hit-mil"
-        },
-        {
-          "title": "‘Bad Monkey’ Season 2 Premiere Recap: Vince Vaughn & Bill Lawrence Break Down Why Yancy Can’t Leave Well Enough Alone",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 10,
-          "slug": "eda34574-bad-monkey-season-2-premiere-recap-vince-vaughn-bill-lawrenc"
-        },
-        {
-          "title": "What’s Leaving Netflix in January 2027",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 10,
-          "slug": "1aa790fb-whats-leaving-netflix-in-january-2027"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-13T00:13:16.374Z"
+  "lastUpdated": "2026-12-13T04:20:20.983Z"
 }
