@@ -4,6 +4,12 @@
   "framework": null,
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/tr", "destination": "/", "permanent": true },
+    { "source": "/tr/:path*", "destination": "/:path*", "permanent": true },
+    { "source": "/es", "destination": "/", "permanent": true },
+    { "source": "/es/:path*", "destination": "/:path*", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/api/(.*)",

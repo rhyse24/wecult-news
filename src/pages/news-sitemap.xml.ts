@@ -58,40 +58,6 @@ export const GET: APIRoute = () => {
   </url>`)
       }
 
-      // TR entry — only when translation exists
-      const trTitle = escapeXml(translations?.tr?.title || '')
-      if (trTitle.trim()) {
-        entries.push(`  <url>
-    <loc>${base}/tr/article/${a.slug}</loc>
-    <lastmod>${pubDate}</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>WeCult News</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>${pubDate}</news:publication_date>
-      <news:title>${trTitle}</news:title>
-    </news:news>${imageTag}
-  </url>`)
-      }
-
-      // ES entry — only when translation exists
-      const esTitle = escapeXml(translations?.es?.title || '')
-      if (esTitle.trim()) {
-        entries.push(`  <url>
-    <loc>${base}/es/article/${a.slug}</loc>
-    <lastmod>${pubDate}</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>WeCult News</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>${pubDate}</news:publication_date>
-      <news:title>${esTitle}</news:title>
-    </news:news>${imageTag}
-  </url>`)
-      }
-
       return entries
     }).join('\n')
 

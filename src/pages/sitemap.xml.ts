@@ -10,19 +10,7 @@ const STATIC_PAGES = [
   { loc: `${BASE}/film`,       priority: '0.9', changefreq: 'hourly'  },
   { loc: `${BASE}/tv`,         priority: '0.9', changefreq: 'hourly'  },
   { loc: `${BASE}/books`,      priority: '0.9', changefreq: 'hourly'  },
-  { loc: `${BASE}/tr`,         priority: '0.8', changefreq: 'hourly'  },
-  { loc: `${BASE}/tr/games`,   priority: '0.7', changefreq: 'hourly'  },
-  { loc: `${BASE}/tr/film`,    priority: '0.7', changefreq: 'hourly'  },
-  { loc: `${BASE}/tr/tv`,      priority: '0.7', changefreq: 'hourly'  },
-  { loc: `${BASE}/tr/books`,   priority: '0.7', changefreq: 'hourly'  },
-  { loc: `${BASE}/es`,         priority: '0.8', changefreq: 'hourly'  },
-  { loc: `${BASE}/es/games`,   priority: '0.7', changefreq: 'hourly'  },
-  { loc: `${BASE}/es/film`,    priority: '0.7', changefreq: 'hourly'  },
-  { loc: `${BASE}/es/tv`,      priority: '0.7', changefreq: 'hourly'  },
-  { loc: `${BASE}/es/books`,   priority: '0.7', changefreq: 'hourly'  },
   { loc: `${BASE}/search`,     priority: '0.6', changefreq: 'daily'   },
-  { loc: `${BASE}/tr/search`,  priority: '0.5', changefreq: 'daily'   },
-  { loc: `${BASE}/es/search`,  priority: '0.5', changefreq: 'daily'   },
   { loc: `${BASE}/about`,               priority: '0.5', changefreq: 'monthly' },
   { loc: `${BASE}/contact`,             priority: '0.5', changefreq: 'monthly' },
   { loc: `${BASE}/editorial-standards`, priority: '0.4', changefreq: 'monthly' },
@@ -53,18 +41,6 @@ export const GET: APIRoute = () => {
     <lastmod>${lastmod}</lastmod>
     <changefreq>never</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>${BASE}/tr/article/${a.slug}</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>${BASE}/es/article/${a.slug}</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
   </url>`
   }).join('\n')
 

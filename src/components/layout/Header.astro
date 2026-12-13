@@ -72,28 +72,6 @@ const categories = [
           </svg>
         </button>
 
-        <div class="lang-picker" id="lang-picker">
-          <button class="lang-current" id="lang-btn" aria-haspopup="listbox" aria-expanded="false">
-            <span class="lang-flag">{langMeta[lang].flag}</span>
-            <span class="lang-code">{lang.toUpperCase()}</span>
-            <svg class="lang-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none">
-              <path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="lang-dropdown" id="lang-dropdown" role="listbox">
-            {SUPPORTED_LANGS.map(l => (
-              <a href={getLocalizedPath(l, '/')} class={`lang-option ${l === lang ? 'is-active' : ''}`} role="option" aria-selected={l === lang} data-lang={l}>
-                <span class="lang-option-flag">{langMeta[l].flag}</span>
-                <span class="lang-option-label">{langMeta[l].label}</span>
-                {l === lang && (
-                  <svg class="lang-check" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <path d="M2 6l3 3 5-5" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                )}
-              </a>
-            ))}
-          </div>
-        </div>
       </div>
 
       <!-- Mobile right: search + hamburger -->
@@ -154,19 +132,6 @@ const categories = [
     </button>
   </div>
 
-  <div class="drawer-divider"></div>
-
-  <div class="drawer-langs">
-    <p class="drawer-langs-label">Language</p>
-    <div class="drawer-langs-grid">
-      {SUPPORTED_LANGS.map(l => (
-        <a href={getLocalizedPath(l, '/')} class={`drawer-lang-item ${l === lang ? 'is-active' : ''}`} data-lang={l}>
-          <span>{langMeta[l].flag}</span>
-          <span>{langMeta[l].label}</span>
-        </a>
-      ))}
-    </div>
-  </div>
 </div>
 <div class="drawer-backdrop" id="drawer-backdrop"></div>
 
@@ -201,29 +166,6 @@ const categories = [
   }
   document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme)
   document.getElementById('drawer-theme-btn')?.addEventListener('click', toggleTheme)
-
-  // ── Lang cookie helper — middleware'in cookie'yi okuyabilmesi için
-  function setLangCookie(lang: string) {
-    document.cookie = `wcn_lang=${lang}; path=/; max-age=2592000; samesite=lax`
-  }
-  document.querySelectorAll<HTMLAnchorElement>('[data-lang]').forEach(link => {
-    link.addEventListener('click', () => setLangCookie(link.dataset.lang!))
-  })
-
-  // ── Lang dropdown ─────────────────────────────────
-  const langBtn = document.getElementById('lang-btn')!
-  const langPicker = document.getElementById('lang-picker')!
-  langBtn?.addEventListener('click', (e) => {
-    e.stopPropagation()
-    const open = langPicker.classList.toggle('is-open')
-    langBtn.setAttribute('aria-expanded', String(open))
-  })
-  document.addEventListener('click', (e) => {
-    if (!langPicker?.contains(e.target as Node)) {
-      langPicker?.classList.remove('is-open')
-      langBtn?.setAttribute('aria-expanded', 'false')
-    }
-  })
 
   // ── Hamburger / drawer ────────────────────────────
   const hamBtn = document.getElementById('hamburger-btn')!
@@ -271,13 +213,12 @@ const categories = [
   searchInput?.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
       const q = searchInput.value.trim()
-      const lang = searchOverlay?.getAttribute('data-lang') ?? 'en'
-      const path = lang === 'tr' ? '/tr/search' : '/search'
+      const path = '/search'
       window.location.href = q ? `${path}?q=${encodeURIComponent(q)}` : path
     }
   })
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { closeSearch(); closeDrawer(); langPicker?.classList.remove('is-open') }
+    if (e.key === 'Escape') { closeSearch(); closeDrawer() }
     if (e.key === '/' && document.activeElement?.tagName !== 'INPUT') { e.preventDefault(); openSearch() }
   })
 

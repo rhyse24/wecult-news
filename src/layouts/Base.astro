@@ -54,12 +54,6 @@ const preloadSizes = "(max-width: 640px) 100vw, (max-width: 1024px) 65vw, 900px"
       <link rel="preload" as="image" href={preloadImage} fetchpriority="high" imagesrcset={preloadImageSrcset} imagesizes={preloadImageSrcset ? preloadSizes : undefined} />
     )}
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
-    {hreflang && <>
-      <link rel="alternate" hreflang="en" href={hreflang.en} />
-      <link rel="alternate" hreflang="tr" href={hreflang.tr} />
-      {hreflang.es && <link rel="alternate" hreflang="es" href={hreflang.es} />}
-      <link rel="alternate" hreflang="x-default" href={hreflang.en} />
-    </>}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
@@ -89,7 +83,7 @@ const preloadSizes = "(max-width: 640px) 100vw, (max-width: 1024px) 65vw, 900px"
       ethicsPolicy: 'https://wecultdaily.com/editorial-standards',
       masthead: 'https://wecultdaily.com/about',
       isAccessibleForFree: true,
-      inLanguage: ['en', 'tr', 'es'],
+      inLanguage: 'en',
     })} />
     <script type="application/ld+json" set:html={JSON.stringify({
       '@context': 'https://schema.org',
@@ -119,8 +113,6 @@ const preloadSizes = "(max-width: 640px) 100vw, (max-width: 1024px) 65vw, 900px"
     <link rel="dns-prefetch" href="https://images.igdb.com" />
     <link rel="dns-prefetch" href="https://wsrv.nl" />
     <link rel="alternate" type="application/rss+xml" title="WeCult News RSS" href="https://wecultdaily.com/feed.xml" />
-    <link rel="alternate" type="application/rss+xml" title="WeCult News RSS (Türkçe)" href="https://wecultdaily.com/tr/feed.xml" />
-    <link rel="alternate" type="application/rss+xml" title="WeCult News RSS (Español)" href="https://wecultdaily.com/es/feed.xml" />
     <title>{title} — WeCult News</title>
     <!-- Restore theme before paint to avoid flash -->
     <script is:inline>

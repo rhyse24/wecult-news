@@ -53,8 +53,6 @@ const timeAgo = (() => {
 
 const siteBase = 'https://wecultdaily.com'
 const pageUrl = `${siteBase}/article/${article.slug}`
-const trPageUrl = `${siteBase}/tr/article/${article.slug}`
-const esPageUrl = `${siteBase}/es/article/${article.slug}`
 const shareTitle = encodeURIComponent(tr?.title ?? '')
 const shareUrl = encodeURIComponent(pageUrl)
 
@@ -188,7 +186,6 @@ const listItems = isListMode ? bodyBlocks.filter(b => b.type === 'listitem') : [
   ogImage={article.cover_image ?? undefined}
   preloadImage={article.cover_image ?? undefined}
   canonicalUrl={pageUrl}
-  hreflang={{ en: pageUrl, tr: trPageUrl, es: article.translations.es?.title ? esPageUrl : undefined }}
   schema={itemListSchema ? [breadcrumbSchema, articleSchema, itemListSchema] : [breadcrumbSchema, articleSchema]}
 >
 
@@ -470,4 +467,4 @@ const listItems = isListMode ? bodyBlocks.filter(b => b.type === 'listitem') : [
 </script>
 
 <ArticleStyles />
-
+

@@ -27,13 +27,6 @@ const popularTags = ['Rockstar Games', 'HBO', 'Neil Gaiman', 'Denis Villeneuve',
           <span class="footer-logo">WeCult<span class="footer-logo-accent">News</span></span>
         </div>
         <p class="footer-tagline">{t(lang, 'footer.tagline')}</p>
-        <div class="footer-langs">
-          {(['en','tr','es'] as const).map(l => (
-            <a href={getLocalizedPath(l, '/')} class={`footer-lang${l === lang ? ' is-active' : ''}`}>
-              {l.toUpperCase()}
-            </a>
-          ))}
-        </div>
       </div>
 
       <!-- Categories col -->
