@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3038,
+  "totalArticles": 3039,
   "runs": [
+    {
+      "timestamp": "2026-12-13T16:00:42.833Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 184,
+      "totalCandidates": 6,
+      "written": [
+        {
+          "title": "Can we afford to stop growing?",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 6,
+          "slug": "4aa49258-can-we-afford-to-stop-growing"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-13T15:44:21.828Z",
       "status": "success",
@@ -2092,17 +2110,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-03T05:19:32.127Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 268,
-      "totalCandidates": 49,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-13T15:44:21.828Z"
+  "lastUpdated": "2026-12-13T16:00:42.833Z"
 }
