@@ -2,6 +2,24 @@
   "totalArticles": 3039,
   "runs": [
     {
+      "timestamp": "2026-12-13T18:00:45.814Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 179,
+      "totalCandidates": 15,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-13T16:00:42.833Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2056,61 +2074,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-03T09:09:56.631Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 267,
-      "totalCandidates": 48,
-      "written": [
-        {
-          "title": "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "fb8bce9d-pride-and-prejudice-review-netflixs-jane-austen-adaptation-i"
-        },
-        {
-          "title": "Being trapped In A Holidaze's time loop would ruin anyone's Christmas",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 12,
-          "slug": "da2cb343-being-trapped-in-a-holidazes-time-loop-would-ruin-anyones-ch"
-        },
-        {
-          "title": "Lisa Bonet Makes Rare Appearance With Kids & Ex Jason Momoa at ‘Dune 3’ Premiere",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 10,
-          "slug": "f920c519-lisa-bonet-makes-rare-appearance-with-kids-ex-jason-momoa-at"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Every Netflix Show Renewed for 2027 and Beyond: 123 Series Confirmed to Return",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Abbott Elementary Makes Wishes Come True In Disneyland-Set Episode 100 — Read Recap",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Bad Monkey Stars Vince Vaughn And Natalie Martinez Explain Yancy And Rosa's Rocky Relationship Status — Plus, Grade The Premiere!",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-13T16:00:42.833Z"
+  "lastUpdated": "2026-12-13T18:00:45.814Z"
 }
