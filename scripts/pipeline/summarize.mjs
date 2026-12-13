@@ -381,16 +381,20 @@ Return ONLY this JSON — no markdown wrapper, no text before or after:
     }
   }
 
-  // ── Step 2: Turkish translation (Groq) ───────────────────────────────
-  if (!groqKey) await sleep(15000); // Gemini RPM limit — Groq doesn't need this
-  let trData = await translateToTurkish(enData, groqKey || apiKey, article.category, !!groqKey);
-
-  // ── Step 3: Spanish translation (Groq) ───────────────────────────────
-  await sleep(65000); // wait >1 min so Groq TPM window resets between TR and ES
-  let esData = await translateToSpanish(enData, groqKey || apiKey, article.category, !!groqKey);
+  // ── Translations disabled (Dec 2026): site is English-only ──────────
+  // TR/ES used to be generated here via Groq; set TRANSLATIONS_ENABLED=1 to bring them back.
+  const translationsEnabled = process.env.TRANSLATIONS_ENABLED === '1';
+  let trData = null;
+  let esData = null;
+  if (translationsEnabled) {
+    if (!groqKey) await sleep(15000); // Gemini RPM limit — Groq doesn't need this
+    trData = await translateToTurkish(enData, groqKey || apiKey, article.category, !!groqKey);
+    await sleep(65000); // wait >1 min so Groq TPM window resets between TR and ES
+    esData = await translateToSpanish(enData, groqKey || apiKey, article.category, !!groqKey);
+  }
 
   // If TR failed but ES succeeded, TPM window has partially reset — retry TR once
-  if (!trData && esData) {
+  if (translationsEnabled && !trData && esData) {
     console.warn('  [groq-tr] initial attempt failed but ES succeeded — retrying TR after 65s');
     await sleep(65000);
     trData = await translateToTurkish(enData, groqKey || apiKey, article.category, !!groqKey);
@@ -399,7 +403,7 @@ Return ONLY this JSON — no markdown wrapper, no text before or after:
   }
 
   // If ES failed but TR succeeded, retry ES once
-  if (!esData && trData) {
+  if (translationsEnabled && !esData && trData) {
     console.warn('  [groq-es] initial attempt failed but TR succeeded — retrying ES after 65s');
     await sleep(65000);
     esData = await translateToSpanish(enData, groqKey || apiKey, article.category, !!groqKey);

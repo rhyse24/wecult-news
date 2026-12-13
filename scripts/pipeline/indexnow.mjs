@@ -18,13 +18,10 @@ if (!latest?.written?.length) {
   process.exit(0);
 }
 
-const urls = latest.written.flatMap(a => [
-  `https://${HOST}/article/${a.slug}`,
-  `https://${HOST}/tr/article/${a.slug}`,
-  `https://${HOST}/es/article/${a.slug}`,
-]);
+// English-only since Dec 2026 (no TR/ES translations are generated anymore).
+const urls = latest.written.map(a => `https://${HOST}/article/${a.slug}`);
 
-console.log(`[indexnow] Submitting ${urls.length} URLs (${latest.written.length} articles × 3 langs) to Bing/Yandex...`);
+console.log(`[indexnow] Submitting ${urls.length} URLs (EN only) to Bing/Yandex...`);
 
 try {
   const res = await fetch('https://api.indexnow.org/indexnow', {

@@ -236,7 +236,8 @@ async function main() {
 
     // 4) Translations (reuse proven news translators; fail-open — EN still ships)
     let tr = null, es = null;
-    if (!DRY_RUN) {
+    // Translations disabled (Dec 2026): English-only. TRANSLATIONS_ENABLED=1 brings them back.
+    if (!DRY_RUN && process.env.TRANSLATIONS_ENABLED === '1') {
       try { tr = await translateToTurkish(en, GROQ_API_KEY, picked.category, true, GROQ_TRANSLATE_MODEL); } catch (e) { log('TR failed:', e.message); }
       try { es = await translateToSpanish(en, GROQ_API_KEY, picked.category, true, GROQ_TRANSLATE_MODEL); } catch (e) { log('ES failed:', e.message); }
     }
