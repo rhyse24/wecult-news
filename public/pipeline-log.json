@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3029,
+  "totalArticles": 3032,
   "runs": [
+    {
+      "timestamp": "2026-12-13T12:00:39.950Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 206,
+      "totalCandidates": 81,
+      "written": [
+        {
+          "title": "Resident Evil Officially Confirms 3 New Releases for 2027",
+          "category": "games",
+          "source": "Collider Games",
+          "score": 13,
+          "slug": "fcb2ed48-resident-evil-officially-confirms-3-new-releases-for-2027"
+        },
+        {
+          "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 10,
+          "slug": "0fd55b9d-gta-6-is-nothing-like-gta-5-and-i-love-it-for-that"
+        },
+        {
+          "title": "The Best PS5 Games Of 2026 According To Metacritic",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 10,
+          "slug": "08e16de1-the-best-ps5-games-of-2026-according-to-metacritic"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+          "category": "games",
+          "source": "Eurogamer",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-13T08:03:45.758Z",
       "status": "success",
@@ -2026,39 +2066,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-02T17:50:23.204Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 281,
-      "totalCandidates": 47,
-      "written": [
-        {
-          "title": "The Body Renewed For Season 2 At Netflix",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 13,
-          "slug": "9b4ed498-the-body-renewed-for-season-2-at-netflix"
-        },
-        {
-          "title": "‘In a Holidaze’ Director Tiffany Paulsen Talks Adaptation Changes, Maddie Ziegler’s Stunts & More",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 10,
-          "slug": "b867f9f7-in-a-holidaze-director-tiffany-paulsen-talks-adaptation-chan"
-        },
-        {
-          "title": "‘Hunting Wives’ Season 3 Casts Felicity Huffman",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 9,
-          "slug": "64d018d1-hunting-wives-season-3-casts-felicity-huffman"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-13T08:03:45.758Z"
+  "lastUpdated": "2026-12-13T12:00:39.950Z"
 }
