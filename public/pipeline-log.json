@@ -2,6 +2,31 @@
   "totalArticles": 3055,
   "runs": [
     {
+      "timestamp": "2026-12-14T16:00:47.309Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 210,
+      "totalCandidates": 21,
+      "written": [],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "AMC Theatres Hits $100 Million In “Dunesday” Advance Sales As Box Office Hype Builds",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-14T14:00:44.364Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2044,17 +2069,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-05T06:55:00.143Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 276,
-      "totalCandidates": 38,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-14T14:00:44.364Z"
+  "lastUpdated": "2026-12-14T16:00:47.309Z"
 }
