@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3043,
+  "totalArticles": 3046,
   "runs": [
+    {
+      "timestamp": "2026-12-14T08:00:40.396Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 172,
+      "totalCandidates": 35,
+      "written": [
+        {
+          "title": "Happy Days Spawned Three '80s Animated Spin-Offs That Took The Franchise In Wild Directions",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "slug": "3bce3b10-happy-days-spawned-three-80s-animated-spin-offs-that-took-th"
+        },
+        {
+          "title": "Every New Tyler Perry Title Coming to Netflix in 2027 and Beyond",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 10,
+          "slug": "7010d724-every-new-tyler-perry-title-coming-to-netflix-in-2027-and-be"
+        },
+        {
+          "title": "What's on TV this week: Unaccustomed Earth and Frisco King premiere",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 9,
+          "slug": "26972d6f-whats-on-tv-this-week-unaccustomed-earth-and-frisco-king-pre"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "10 Best Detective Shows Streaming On Netflix Right Now",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-14T06:12:32.080Z",
       "status": "quota",
@@ -1981,47 +2021,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-04T15:40:52.666Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 264,
-      "totalCandidates": 50,
-      "written": [
-        {
-          "title": "Rosalyn Durant’s New ESPN Role Aims to Weave Sports Throughout Disney",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "60069768-rosalyn-durants-new-espn-role-aims-to-weave-sports-throughou"
-        },
-        {
-          "title": "DC Needs To Remember This Crucial Part of Its Legacy",
-          "category": "tv",
-          "source": "Den of Geek TV",
-          "score": 12,
-          "slug": "2955fa7a-dc-needs-to-remember-this-crucial-part-of-its-legacy"
-        },
-        {
-          "title": "’14th’ Review: Ava DuVernay’s Netflix Sequel to ’13th’ Is Undone by Distracting AI",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 11,
-          "slug": "273c2f95-14th-review-ava-duvernays-netflix-sequel-to-13th-is-undone-b"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Netflix UK Adds 47 New Movies, Dolly Alderton’s ‘Pride & Prejudice’ and ‘Furiosa’ This Week",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-14T06:12:32.080Z"
+  "lastUpdated": "2026-12-14T08:00:40.396Z"
 }
