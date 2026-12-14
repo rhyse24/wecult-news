@@ -2,6 +2,34 @@
   "totalArticles": 3043,
   "runs": [
     {
+      "timestamp": "2026-12-14T00:00:54.935Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 157,
+      "totalCandidates": 29,
+      "written": [],
+      "rejected": [
+        {
+          "title": "5 Biggest Hogwarts Changes To Expect In HBO's Harry Potter Series",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "Why Gemma Joyce From Only Murders In The Building Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-13T22:00:47.423Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2043,47 +2071,7 @@
       "totalCandidates": 49,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-03T20:25:43.105Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 276,
-      "totalCandidates": 85,
-      "written": [
-        {
-          "title": "Halo's New Developer Announced by Activision",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 15,
-          "slug": "1e214fc2-halos-new-developer-announced-by-activision"
-        },
-        {
-          "title": "Arc Raiders Shadow-Drops on Xbox Game Pass",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "67f2cfc7-arc-raiders-shadow-drops-on-xbox-game-pass"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "The Witcher 4 Reveal Teased for The Game Awards 2026",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-13T22:00:47.423Z"
+  "lastUpdated": "2026-12-14T00:00:54.935Z"
 }
