@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3049,
+  "totalArticles": 3052,
   "runs": [
+    {
+      "timestamp": "2026-12-14T12:00:46.328Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 186,
+      "totalCandidates": 77,
+      "written": [
+        {
+          "title": "The Witcher 4’s Latest Trailer Features In-Game Assets: “This is The Goal We’re Aiming For”",
+          "category": "games",
+          "source": "GamingBolt",
+          "score": 14,
+          "slug": "2d846c4c-the-witcher-4s-latest-trailer-features-in-game-assets-this-i"
+        },
+        {
+          "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "d4f655cb-microsoft-issues-statement-after-ai-moderation-incorrectly-b"
+        },
+        {
+          "title": "‘GTA 6’ Officially Sets a Brand-New Release for March 2027",
+          "category": "games",
+          "source": "Collider Games",
+          "score": 13,
+          "slug": "408f2275-gta-6-officially-sets-a-brand-new-release-for-march-2027"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-14T10:00:48.346Z",
       "status": "success",
@@ -2000,43 +2032,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-04T23:29:13.585Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 277,
-      "totalCandidates": 46,
-      "written": [
-        {
-          "title": "5 Biggest Changes Netflix’s ‘Pride and Prejudice’ Makes to Jane Austen’s Novel",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "slug": "b09c350f-5-biggest-changes-netflixs-pride-and-prejudice-makes-to-jane"
-        },
-        {
-          "title": "Marcel Ruiz Dives Into Filming ‘The Body’s Iconic Pool Fight Scene",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 15,
-          "slug": "da51e6e5-marcel-ruiz-dives-into-filming-the-bodys-iconic-pool-fight-s"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 17,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-14T10:00:48.346Z"
+  "lastUpdated": "2026-12-14T12:00:46.328Z"
 }
