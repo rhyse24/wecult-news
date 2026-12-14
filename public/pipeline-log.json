@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3052,
+  "totalArticles": 3055,
   "runs": [
+    {
+      "timestamp": "2026-12-14T14:00:44.364Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 191,
+      "totalCandidates": 36,
+      "written": [
+        {
+          "title": "Kelsey Grammer Is Defended by Ex-Wife Camille Amid ‘Avengers: Doomsday’ Rumors",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 15,
+          "slug": "828b6cda-kelsey-grammer-is-defended-by-ex-wife-camille-amid-avengers-"
+        },
+        {
+          "title": "Quote Of The Day By 'Grey's Anatomy' Star Eric Dane: 'I'm A Fighter. A Competitor. I Also Have A Secret Power. I've Been Blessed With...'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "1b3256d2-quote-of-the-day-by-greys-anatomy-star-eric-dane-im-a-fighte"
+        },
+        {
+          "title": "15 Major Celebs Who Tried Their Hand at Hosting Game Shows",
+          "category": "tv",
+          "source": "Den of Geek TV",
+          "score": 12,
+          "slug": "25598061-15-major-celebs-who-tried-their-hand-at-hosting-game-shows"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-14T12:00:46.328Z",
       "status": "success",
@@ -2014,25 +2054,7 @@
       "totalCandidates": 38,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-05T03:18:45.267Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 277,
-      "totalCandidates": 95,
-      "written": [
-        {
-          "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 16,
-          "slug": "b5115ed8-theres-a-fortune-teller-in-gta-6-who-knows-all-your-secrets"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-14T12:00:46.328Z"
+  "lastUpdated": "2026-12-14T14:00:44.364Z"
 }
