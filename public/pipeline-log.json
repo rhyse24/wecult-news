@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3055,
+  "totalArticles": 3058,
   "runs": [
+    {
+      "timestamp": "2026-12-14T20:00:42.549Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 243,
+      "totalCandidates": 24,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "6bcc4be0-avengers-doomsday-cast-react-to-kai-cenats-livestream-sebast"
+        },
+        {
+          "title": "Russo Brothers Reveal Steve Rogers Was the Key to Coming Back for Avengers: Doomsday",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "slug": "b7aa139d-russo-brothers-reveal-steve-rogers-was-the-key-to-coming-bac"
+        },
+        {
+          "title": "‘Lord of the Rings: The Hunt for Gollum’ Reveals First Trailer Ahead of 2027 Release",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "slug": "552dad91-lord-of-the-rings-the-hunt-for-gollum-reveals-first-trailer-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-14T18:00:44.590Z",
       "status": "quota",
@@ -2026,39 +2058,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-05T14:42:08.416Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 265,
-      "totalCandidates": 48,
-      "written": [
-        {
-          "title": "How Robert Downey Jr.'s Iron Man Inspired A Pivotal Young Sheldon Scene",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "be511978-how-robert-downey-jrs-iron-man-inspired-a-pivotal-young-shel"
-        },
-        {
-          "title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 16,
-          "slug": "62c1e66c-critics-choice-awards-2027-nominations-the-odyssey-breaks-al"
-        },
-        {
-          "title": "How Matlock Crafted An In-Canon Episode Where ALF Was A Guest Star",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "4378bb63-how-matlock-crafted-an-in-canon-episode-where-alf-was-a-gues"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-14T18:00:44.590Z"
+  "lastUpdated": "2026-12-14T20:00:42.549Z"
 }
