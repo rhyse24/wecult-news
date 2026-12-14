@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3046,
+  "totalArticles": 3049,
   "runs": [
+    {
+      "timestamp": "2026-12-14T10:00:48.346Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 178,
+      "totalCandidates": 17,
+      "written": [
+        {
+          "title": "Toronto Film Critics Association Picks ‘You Can See Everything’ as Best Film of 2026",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "slug": "bd46a7e8-toronto-film-critics-association-picks-you-can-see-everythin"
+        },
+        {
+          "title": "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
+          "category": "film",
+          "source": "Variety",
+          "score": 7,
+          "slug": "2f325223-korea-box-office-mystery-thriller-white-blast-holds-off-cray"
+        },
+        {
+          "title": "China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation",
+          "category": "film",
+          "source": "Variety",
+          "score": 7,
+          "slug": "ad3aa733-china-box-office-karry-wangs-concert-tops-chart-ahead-of-les"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Zero A. D.: The Birth of Christ’ Delivers $14M for Angel’s First Box Office No. 1",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 8,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-14T08:00:40.396Z",
       "status": "success",
@@ -1989,39 +2036,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-04T19:35:04.022Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 268,
-      "totalCandidates": 37,
-      "written": [
-        {
-          "title": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "ffe198f5-spider-man-brand-new-day-adds-new-scenes-ahead-of-doomsday-d"
-        },
-        {
-          "title": "Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "2948a71c-harrison-ford-plays-coy-about-appearing-in-avengers-doomsday"
-        },
-        {
-          "title": "Chris Hemsworth Charged by Crazed Fan on ‘Avengers: Doomsday’ Red Carpet: “Whoa, Whoa!”",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "slug": "cce84632-chris-hemsworth-charged-by-crazed-fan-on-avengers-doomsday-r"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-14T08:00:40.396Z"
+  "lastUpdated": "2026-12-14T10:00:48.346Z"
 }
