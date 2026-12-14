@@ -2,6 +2,24 @@
   "totalArticles": 3043,
   "runs": [
     {
+      "timestamp": "2026-12-14T06:12:32.080Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 169,
+      "totalCandidates": 35,
+      "written": [],
+      "rejected": [
+        {
+          "title": "10 Best Detective Shows Streaming On Netflix Right Now",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-14T06:00:47.830Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2003,39 +2021,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-04T11:47:49.738Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 269,
-      "totalCandidates": 88,
-      "written": [
-        {
-          "title": " Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 15,
-          "slug": "f886fc24-resident-evil-requiem-producer-confirms-that-development-is-"
-        },
-        {
-          "title": "Rockstar reveals popular GTA 6 storyline was almost cut before launch",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 14,
-          "slug": "f15ae870-rockstar-reveals-popular-gta-6-storyline-was-almost-cut-befo"
-        },
-        {
-          "title": "Dispatch Season 2 Confirmed by AdHoc Studio in New Teaser Video",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "4ea59d5b-dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-vi"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-14T06:00:47.830Z"
+  "lastUpdated": "2026-12-14T06:12:32.080Z"
 }
