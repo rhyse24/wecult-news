@@ -2,6 +2,24 @@
   "totalArticles": 3043,
   "runs": [
     {
+      "timestamp": "2026-12-14T06:00:47.830Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 169,
+      "totalCandidates": 35,
+      "written": [],
+      "rejected": [
+        {
+          "title": "10 Best Detective Shows Streaming On Netflix Right Now",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-14T04:00:43.450Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2017,39 +2035,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-04T08:00:40.128Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 272,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 14,
-          "slug": "8d5807e5-avengers-doomsday-robert-downey-jr-and-cast-amp-up-crowd-wit"
-        },
-        {
-          "title": "Marvel Studios Promotes Stephen Broussard, Jonathan Schwartz to Co-Heads of Feature Film (Exclusive)",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "b4ba496d-marvel-studios-promotes-stephen-broussard-jonathan-schwartz-"
-        },
-        {
-          "title": "Who Is Alia Atreides? Anya Taylor-Joy's Dune: Part Three Character Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 11,
-          "slug": "21022ab6-who-is-alia-atreides-anya-taylor-joys-dune-part-three-charac"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-14T04:00:43.450Z"
+  "lastUpdated": "2026-12-14T06:00:47.830Z"
 }
