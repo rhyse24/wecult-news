@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3083,
+  "totalArticles": 3086,
   "runs": [
+    {
+      "timestamp": "2026-12-15T22:01:13.731Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 268,
+      "totalCandidates": 30,
+      "written": [
+        {
+          "title": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "6979bf33-gambling-site-suspends-avengers-doomsday-prop-bets-after-pot"
+        },
+        {
+          "title": "Winston Duke Teases M'Baku's Secret Weapon in 'Avengers: Doomsday'",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 15,
+          "slug": "91eb70d1-winston-duke-teases-mbakus-secret-weapon-in-avengers-doomsda"
+        },
+        {
+          "title": "Avengers: Doomsday Has a Hidden Reference to the Darkest Fantastic Four Story",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 13,
+          "slug": "e8f0a682-avengers-doomsday-has-a-hidden-reference-to-the-darkest-fant"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Oscar Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List)",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "'Avengers: Doomsday' Has a Scene So Powerful, One Star Wants to Reshoot an Entire Marvel Movie",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-15T20:01:13.586Z",
       "status": "quota",
@@ -2127,39 +2174,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-07T12:10:38.318Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 195,
-      "totalCandidates": 72,
-      "written": [
-        {
-          "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 14,
-          "slug": "26cec56a-rockstar-donates-unique-body-of-gta-6-development-archive-to"
-        },
-        {
-          "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 14,
-          "slug": "392c791c-no-the-next-mortal-kombat-game-isnt-another-reboot-confirms-"
-        },
-        {
-          "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 14,
-          "slug": "ba5cbe67-gta-6-actor-reveals-rockstar-had-him-record-15000-lines-of-d"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-15T20:01:13.586Z"
+  "lastUpdated": "2026-12-15T22:01:13.731Z"
 }
