@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3059,
+  "totalArticles": 3062,
   "runs": [
+    {
+      "timestamp": "2026-12-15T02:00:48.518Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 246,
+      "totalCandidates": 83,
+      "written": [
+        {
+          "title": "Former Claire Redfield Actor Alyson Court Faces Backlash Over Shady Tweet Toward Character's New Resident Evil Veronica Performer",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 14,
+          "slug": "f2485fa4-former-claire-redfield-actor-alyson-court-faces-backlash-ove"
+        },
+        {
+          "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "07a3508e-epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-r"
+        },
+        {
+          "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "cba0fb92-elden-ring-is-finally-participating-in-xbox-disc-to-digital-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-15T00:00:42.194Z",
       "status": "quota",
@@ -2018,17 +2050,7 @@
       "totalCandidates": 79,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-06T01:31:07.726Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 244,
-      "totalCandidates": 77,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-15T00:00:42.194Z"
+  "lastUpdated": "2026-12-15T02:00:48.518Z"
 }
