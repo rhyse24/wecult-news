@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3062,
+  "totalArticles": 3063,
   "runs": [
+    {
+      "timestamp": "2026-12-15T04:43:27.387Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 245,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "5b56403c-marvel-shares-heartfelt-patrick-stewart-tribute-during-aveng"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Anya Taylor-Joy Sings in The Lord of the Rings: The Hunt for Gollum Trailer",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-15T04:00:45.810Z",
       "status": "quota",
@@ -2036,39 +2062,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-06T08:26:49.350Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 240,
-      "totalCandidates": 80,
-      "written": [
-        {
-          "title": "All GTA 6 Collectible Cards In Lummox County",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "90b0916f-all-gta-6-collectible-cards-in-lummox-county"
-        },
-        {
-          "title": "Resident Evil Veronica Teased For The Game Awards",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 13,
-          "slug": "d09d7ce4-resident-evil-veronica-teased-for-the-game-awards"
-        },
-        {
-          "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 12,
-          "slug": "82cab211-fortnite-infinite-kicks-off-new-era-with-major-gameplay-chan"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-15T04:00:45.810Z"
+  "lastUpdated": "2026-12-15T04:43:27.387Z"
 }
