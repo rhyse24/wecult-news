@@ -2,6 +2,16 @@
   "totalArticles": 3059,
   "runs": [
     {
+      "timestamp": "2026-12-15T00:00:42.194Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 236,
+      "totalCandidates": 83,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-14T22:00:42.988Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2018,47 +2028,7 @@
       "totalCandidates": 77,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-05T21:57:09.804Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 244,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "Denis Villeneuve Says He ‘Considered’ Moving the ‘Dune 3’ Release Date to Avoid Premiering on the Same Day as ‘Avengers: Doomsday’",
-          "category": "film",
-          "source": "Variety",
-          "score": 21,
-          "slug": "80eec107-denis-villeneuve-says-he-considered-moving-the-dune-3-releas"
-        },
-        {
-          "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "1657ca9f-box-office-hunger-games-sunrise-on-the-reaping-remains-no-1-"
-        },
-        {
-          "title": "Every New Character In Dune: Part Three Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "slug": "2757d595-every-new-character-in-dune-part-three-explained"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-14T22:00:42.988Z"
+  "lastUpdated": "2026-12-15T00:00:42.194Z"
 }
