@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3076,
+  "totalArticles": 3078,
   "runs": [
+    {
+      "timestamp": "2026-12-15T16:01:11.899Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 255,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "Anime Blockbuster ‘Chiikawa the Movie’ Heading to U.S. Theaters (Exclusive)",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "slug": "fe08a1dc-anime-blockbuster-chiikawa-the-movie-heading-to-us-theaters-"
+        },
+        {
+          "title": "The 100 Most-Anticipated Films of 2027: Part Two",
+          "category": "film",
+          "source": "The Film Stage",
+          "score": 12,
+          "slug": "88ed2a3a-the-100-most-anticipated-films-of-2027-part-two"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "3 Best Movies on Netflix This Week (Dec 14-18)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday Has a Hidden Reference to the Darkest Fantastic Four Story",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Anya Taylor-Joy Sings in The Lord of the Rings: The Hunt for Gollum Trailer",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Chris Evans Teases a Meaningful Moment With a Mystery Marvel Character in 'Avengers: Doomsday'",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-15T14:01:17.374Z",
       "status": "success",
@@ -2089,17 +2143,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-07T02:01:08.947Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 170,
-      "totalCandidates": 17,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-15T14:01:17.374Z"
+  "lastUpdated": "2026-12-15T16:01:11.899Z"
 }
