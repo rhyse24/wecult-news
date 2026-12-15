@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3081,
+  "totalArticles": 3083,
   "runs": [
+    {
+      "timestamp": "2026-12-15T20:01:13.586Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 269,
+      "totalCandidates": 52,
+      "written": [
+        {
+          "title": "Netflix Issues Open Casting Call for Gothic YA Drama ‘Sid & Zoey’; Filming to Start in Spring 2027",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "slug": "303f159a-netflix-issues-open-casting-call-for-gothic-ya-drama-sid-zoe"
+        },
+        {
+          "title": "Save The Dates: Red, White & Royal Wedding, Your Friendly Neighborhood Spider-Man Season 2, And More",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "eaa1d27c-save-the-dates-red-white-royal-wedding-your-friendly-neighbo"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "15 Movies We Bet You Haven’t Thought of in Some Time",
+          "category": "tv",
+          "source": "Den of Geek TV",
+          "score": 13,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-15T18:01:12.053Z",
       "status": "success",
@@ -2126,39 +2159,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-07T08:25:05.839Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 160,
-      "totalCandidates": 39,
-      "written": [
-        {
-          "title": "The Gilded Age Star Breaks Down George's 'Challenging' Detox Scenes — Plus, Marian's Secret Is Out!",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "9d3d13ea-the-gilded-age-star-breaks-down-georges-challenging-detox-sc"
-        },
-        {
-          "title": "5 Traps Ryan Murphy's Glee Reboot Has To Avoid",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "edbf50a5-5-traps-ryan-murphys-glee-reboot-has-to-avoid"
-        },
-        {
-          "title": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "42ebbcdd-marlyne-barrett-remembered-as-a-truly-gifted-actor-by-chicag"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-15T18:01:12.053Z"
+  "lastUpdated": "2026-12-15T20:01:13.586Z"
 }
