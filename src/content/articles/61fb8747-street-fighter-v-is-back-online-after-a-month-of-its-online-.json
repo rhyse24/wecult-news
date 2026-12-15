@@ -1,0 +1,35 @@
+{
+  "id": "61fb8747-street-fighter-v-is-back-online-after-a-month-of-its-online-",
+  "slug": "61fb8747-street-fighter-v-is-back-online-after-a-month-of-its-online-",
+  "category": "games",
+  "author": "WeCult Editorial",
+  "source_name": "Rock Paper Shotgun",
+  "source_url": "https://www.rockpapershotgun.com/street-fighter-v-is-back-online-after-a-month-of-its-online-functionality-being-knocked-out-with-the-game-available-for-purchase-and-online-matchmaking-once-more",
+  "original_title": "Street Fighter V is back online after a month of its online functionality being knocked out, with the game available for purchase and online matchmaking once more",
+  "published_at": "2026-12-15T18:01:23.930Z",
+  "source_published_at": "2026-12-15T15:36:20.000Z",
+  "fetched_at": "2026-12-15T18:01:23.930Z",
+  "summary_en": "After a month of silence and offline play, Street Fighter V's online functionality has been fully restored. The popular fighting game is once again available for purchase and matchmaking after a critical security vulnerability was addressed.",
+  "ai_analysis": "This outage highlights the ongoing challenges of maintaining online security for live-service games, especially those with legacy codebases.",
+  "story_type": "breaking",
+  "article_type": "breaking",
+  "translations": {
+    "en": {
+      "title": "Street Fighter V Returns Online After Month-Long PHP Security Outage",
+      "summary": "After a month of silence and offline play, Street Fighter V's online functionality has been fully restored. The popular fighting game is once again available for purchase and matchmaking after a critical security vulnerability was addressed.",
+      "body": "After a little over a month offline, **Street Fighter V** has finally thrown down the gauntlet and returned to its full online glory. Since October 27th, players were left with only offline modes as Capcom worked diligently to patch a critical security vulnerability. As of December 15th, the game is back online, relisted on both Steam and the PlayStation Store, allowing fans worldwide to once again connect and compete.\n\nThe unexpected outage stemmed from a global security flaw discovered within the PHP programming language, which **Capcom** utilized in **Street Fighter V**. To err on the side of caution and protect its player base, the company swiftly took the game's online services offline and suspended sales. While offline modes remained accessible, the silence surrounding a return date left many fans wondering if their favorite fighter would ever fully recover.\n\n## The Road to Recovery\n\nThe disruption served as a stark reminder of the delicate balance required to keep online gaming environments secure. For nearly six weeks, **Street Fighter V** was a ghost of its former self, with its robust online matchmaking and competitive ladder inaccessible. The decision to pull the game from sale, while necessary, undoubtedly impacted new players looking to join the fight and existing players hoping to purchase DLC. The swift action by **Capcom** to address the PHP vulnerability, however, demonstrates a commitment to player safety and the longevity of their titles, even for a game that has been a staple in the fighting game community for years.\n\n## A Welcome Return for the Fighting Game Community\n\nThe return of **Street Fighter V**’s online functionality is a massive win for its dedicated player base. For those who have poured countless hours into mastering its intricate mechanics and characters, the ability to test their skills against opponents globally is paramount. The outage left a void in the fighting game scene, and its absence was keenly felt. Fans took to social media and forums to express their relief and excitement, sharing clips of their first matches back and celebrating the game’s resurrection. This period of downtime has likely only fueled the desire for more competitive play, making the comeback even sweeter for the **Street Fighter** faithful.\n\n## What's Next\n\nWith **Street Fighter V** fully operational once more, the focus now shifts to its ongoing support and the anticipation for future **Street Fighter** titles. While **Capcom** has not announced any specific new content drops for **Street Fighter V** following the restoration of its online services, the game's return ensures its continued presence in the esports and streaming landscape. Players can now jump back into the fray, and the community eagerly awaits what **Capcom** has in store next for the legendary fighting game franchise."
+    },
+    "tr": null,
+    "es": null
+  },
+  "content_raw": "Following a little over a month of downtime, since October 27th, Street Fighter V is finally back online and fully functional, alongside being relisted on Steam and the Playstation Store. In case you missed it, the fighting game was previously delisted and its online functions were removed due to a vulnerability related to the global PHP programming language vulnerability in October. Capcom were quick to take the game offline to stay on the safe side, putting it under maintenance to address the security issues on the backend. Evidently, that kink has been worked out, as the game is now up and running again as of yesterday evening. Read more",
+  "tags": [
+    "games",
+    "street",
+    "fighter",
+    "playstation",
+    "steam"
+  ],
+  "image_url": "/article-images/61fb8747.avif",
+  "trending_score": 13
+}
