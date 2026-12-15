@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3064,
+  "totalArticles": 3067,
   "runs": [
+    {
+      "timestamp": "2026-12-15T08:00:49.566Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 243,
+      "totalCandidates": 27,
+      "written": [
+        {
+          "title": "Venom Makes His Grand Entrance in Your Friendly Neighborhood Spider-Man Season 2 Trailer",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 14,
+          "slug": "161c8f19-venom-makes-his-grand-entrance-in-your-friendly-neighborhood"
+        },
+        {
+          "title": "Readers Pick Their Favorite SFF of 2026",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 12,
+          "slug": "21e0ceaf-readers-pick-their-favorite-sff-of-2026"
+        },
+        {
+          "title": "The 50 Biggest Literary News Stories of 2026",
+          "category": "books",
+          "source": "Literary Hub",
+          "score": 12,
+          "slug": "98304955-the-50-biggest-literary-news-stories-of-2026"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-15T06:00:41.789Z",
       "status": "quota",
@@ -1993,47 +2025,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-06T15:27:28.545Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 200,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "Robert Pattinson’s ‘Primetime’ Rain Scene Took Three Hours to Get Right",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 10,
-          "slug": "59107b9d-robert-pattinsons-primetime-rain-scene-took-three-hours-to-g"
-        },
-        {
-          "title": "'Violent Night 2' Cast and Crew Have Big Plans For the Franchise's Future",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 10,
-          "slug": "d2ce8db2-violent-night-2-cast-and-crew-have-big-plans-for-the-franchi"
-        },
-        {
-          "title": "Spider-Man: Brand New Day Re-Release Deleted Scenes Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 10,
-          "slug": "309d1724-spider-man-brand-new-day-re-release-deleted-scenes-explained"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Violent Night 2’ Eyes Third Place at Box Office as ‘Spider-Man: Brand New Day’ Returns in Sleepy Weekend",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-15T06:00:41.789Z"
+  "lastUpdated": "2026-12-15T08:00:49.566Z"
 }
