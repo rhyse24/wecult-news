@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3063,
+  "totalArticles": 3064,
   "runs": [
+    {
+      "timestamp": "2026-12-15T06:00:41.789Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 244,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "10 Best TV Shows Like Bad Monkey",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "6e29d538-10-best-tv-shows-like-bad-monkey"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-15T04:43:27.387Z",
       "status": "quota",
@@ -2015,54 +2033,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-06T12:01:05.576Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 214,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 13,
-          "slug": "d7386084-vought-rising-trailer-the-boys-prequel-sets-amazon-release-d"
-        },
-        {
-          "title": "Mckenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix’s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 11,
-          "slug": "1c53057f-mckenna-grace-was-told-she-was-too-old-to-play-daphne-in-net"
-        },
-        {
-          "title": "Why Linda Purl Left The Original Matlock After The First Season",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 7,
-          "slug": "a4cee7ff-why-linda-purl-left-the-original-matlock-after-the-first-sea"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "It turns out Santa's cool with all the AI-powered murder in Fortnite",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-15T04:43:27.387Z"
+  "lastUpdated": "2026-12-15T06:00:41.789Z"
 }
