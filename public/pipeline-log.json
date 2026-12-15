@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3078,
+  "totalArticles": 3081,
   "runs": [
+    {
+      "timestamp": "2026-12-15T18:01:12.053Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 257,
+      "totalCandidates": 83,
+      "written": [
+        {
+          "title": "Street Fighter V is back online after a month of its online functionality being knocked out, with the game available for purchase and online matchmaking once more",
+          "category": "games",
+          "source": "Rock Paper Shotgun",
+          "score": 13,
+          "slug": "61fb8747-street-fighter-v-is-back-online-after-a-month-of-its-online-"
+        },
+        {
+          "title": "A New Halo Movie Is On The Way, But It’s Not What You Think",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "slug": "c8a8a85d-a-new-halo-movie-is-on-the-way-but-its-not-what-you-think"
+        },
+        {
+          "title": "The Best Xbox Games Of 2026 According To Metacritic",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "slug": "d2e5ab18-the-best-xbox-games-of-2026-according-to-metacritic"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Magic: The Gathering giving Doctor Doom his own card collection for Avengers: Doomsday",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-15T16:01:11.899Z",
       "status": "quota",
@@ -2118,32 +2158,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-07T05:11:48.544Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 174,
-      "totalCandidates": 20,
-      "written": [
-        {
-          "title": "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "slug": "713a0790-hunger-games-hits-500m-globally-as-violent-night-2-unwraps-t"
-        },
-        {
-          "title": "California On Location Awards: ‘Fallout,’ ‘Further Mis-Adventures of Cliff Booth’ Take Top Honors",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "464b54c3-california-on-location-awards-fallout-further-mis-adventures"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-15T16:01:11.899Z"
+  "lastUpdated": "2026-12-15T18:01:12.053Z"
 }
