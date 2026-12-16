@@ -1,6 +1,35 @@
 {
-  "totalArticles": 3086,
+  "totalArticles": 3087,
   "runs": [
+    {
+      "timestamp": "2026-12-16T00:01:10.649Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 263,
+      "totalCandidates": 51,
+      "written": [
+        {
+          "title": "7 MCU TV Shows to Watch Before ‘Avengers: Doomsday’",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 15,
+          "slug": "ee311516-7-mcu-tv-shows-to-watch-before-avengers-doomsday"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Love Island USA’s Kayda Bosse Confirms Split From Zach Georgiou After Season 8",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 12,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-15T22:01:13.731Z",
       "status": "success",
@@ -2134,47 +2163,7 @@
       "totalCandidates": 43,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-07T15:56:35.182Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 220,
-      "totalCandidates": 22,
-      "written": [
-        {
-          "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "slug": "98d6a954-spider-man-beyond-the-spider-verse-trailer-sees-miles-morale"
-        },
-        {
-          "title": "Marvel Studios Has ‘No Interest in AI’ Acting or Scripts but Might Use It for ‘Creative Tools,’ Says Kevin Feige: ‘We Haven’t Figured That Out’ Yet",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "89563b4b-marvel-studios-has-no-interest-in-ai-acting-or-scripts-but-m"
-        },
-        {
-          "title": "Gina Prince-Bythewood’s ‘Children of Blood and Bone’ to Make World Premiere in Lagos, Nigeria (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "6a620519-gina-prince-bythewoods-children-of-blood-and-bone-to-make-wo"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "10 Greatest R-Rated Action Movies of the Last 50 Years",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-15T22:01:13.731Z"
+  "lastUpdated": "2026-12-16T00:01:10.649Z"
 }
