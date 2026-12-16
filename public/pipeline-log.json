@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3094,
+  "totalArticles": 3097,
   "runs": [
+    {
+      "timestamp": "2026-12-16T12:01:11.483Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 269,
+      "totalCandidates": 31,
+      "written": [
+        {
+          "title": "Karōshi Trailer: Corporate Cyberpunk Corruption… With Samurai",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 14,
+          "slug": "a6403044-karshi-trailer-corporate-cyberpunk-corruption-with-samurai"
+        },
+        {
+          "title": "The Future of Star Trek Is Reportedly in HBO’s Hands",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 12,
+          "slug": "17b9872f-the-future-of-star-trek-is-reportedly-in-hbos-hands"
+        },
+        {
+          "title": "Reading The Wheel of Time: Making the Case for Emotions in Towers of Midnight (Part 19)",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 10,
+          "slug": "648f241e-reading-the-wheel-of-time-making-the-case-for-emotions-in-to"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-16T10:01:11.866Z",
       "status": "success",
@@ -2107,39 +2139,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-08T17:54:53.337Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 271,
-      "totalCandidates": 30,
-      "written": [
-        {
-          "title": "‘Godzilla x Kong: Supernova’ Trailer: Godzilla Fights SpaceGodzilla as King Kong Turns Evil From Infection",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "c583b8a1-godzilla-x-kong-supernova-trailer-godzilla-fights-spacegodzi"
-        },
-        {
-          "title": "Dune: Part Three – Our Exclusive Deep Dive into Denis Villeneuve’s Final Vision",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 19,
-          "slug": "06d5aa76-dune-part-three-our-exclusive-deep-dive-into-denis-villeneuv"
-        },
-        {
-          "title": "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
-          "category": "film",
-          "source": "Variety",
-          "score": 16,
-          "slug": "2d467861-frank-miller-dies-at-69-comic-book-icon-was-behind-dark-knig"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T10:01:11.866Z"
+  "lastUpdated": "2026-12-16T12:01:11.483Z"
 }
