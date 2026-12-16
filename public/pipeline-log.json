@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3091,
+  "totalArticles": 3094,
   "runs": [
+    {
+      "timestamp": "2026-12-16T10:01:11.866Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 270,
+      "totalCandidates": 57,
+      "written": [
+        {
+          "title": "The Odyssey, Dune 3, and something called Digger lead Oscars shortlist",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 14,
+          "slug": "72b52831-the-odyssey-dune-3-and-something-called-digger-lead-oscars-s"
+        },
+        {
+          "title": "Who will save the world from Avengers: Doomsday?",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 13,
+          "slug": "882f5158-who-will-save-the-world-from-avengers-doomsday"
+        },
+        {
+          "title": "HBO’s ‘Harry Potter’ Release Will Include American and British Sign Language Versions",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "a99e1d46-hbos-harry-potter-release-will-include-american-and-british-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-16T08:01:14.591Z",
       "status": "success",
@@ -2107,25 +2139,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-08T16:01:26.580Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 259,
-      "totalCandidates": 48,
-      "written": [
-        {
-          "title": "TrueShort, an AI Streaming Startup Backed by Hollywood Veterans, Unveils Children’s Platform Goodwatch, Billing It the AI ‘Disney or Netflix’ (EXCLUSIVE)",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "a96fe113-trueshort-an-ai-streaming-startup-backed-by-hollywood-vetera"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T08:01:14.591Z"
+  "lastUpdated": "2026-12-16T10:01:11.866Z"
 }
