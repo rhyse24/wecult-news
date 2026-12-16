@@ -2,6 +2,16 @@
   "totalArticles": 3110,
   "runs": [
     {
+      "timestamp": "2026-12-16T22:01:13.386Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 273,
+      "totalCandidates": 52,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-16T20:01:14.488Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2159,39 +2169,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-09T14:01:08.197Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 259,
-      "totalCandidates": 35,
-      "written": [
-        {
-          "title": "Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "1f93e8e3-russo-brothers-publish-letter-asking-marvel-fans-not-to-spoi"
-        },
-        {
-          "title": "The Ten Best Films of 2026",
-          "category": "film",
-          "source": "RogerEbert",
-          "score": 14,
-          "slug": "419f9472-the-ten-best-films-of-2026"
-        },
-        {
-          "title": "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "13e2ddb8-the-avengers-9-to-5-and-finding-nemo-among-25-movies-added-t"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T20:01:14.488Z"
+  "lastUpdated": "2026-12-16T22:01:13.386Z"
 }
