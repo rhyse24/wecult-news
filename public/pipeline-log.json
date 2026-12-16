@@ -2,6 +2,16 @@
   "totalArticles": 3087,
   "runs": [
     {
+      "timestamp": "2026-12-16T02:04:01.284Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 272,
+      "totalCandidates": 91,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-16T02:01:06.784Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2120,50 +2130,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-08T00:56:59.343Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 247,
-      "totalCandidates": 44,
-      "written": [
-        {
-          "title": "The White Lotus Eyes A Final Season With Returning All-Stars — Who Would You Bring Back?",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "10b1d0bb-the-white-lotus-eyes-a-final-season-with-returning-all-stars"
-        },
-        {
-          "title": "Dolly Parton and Prince posthumously sentenced to HBO's Azkaban",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 10,
-          "slug": "7ff08b92-dolly-parton-and-prince-posthumously-sentenced-to-hbos-azkab"
-        },
-        {
-          "title": "New pilot-blinding scary space mirror named after—what else—Lord Of The Rings character",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 10,
-          "slug": "fa02a7ad-new-pilot-blinding-scary-space-mirror-named-afterwhat-elselo"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-16T02:01:06.784Z"
+  "lastUpdated": "2026-12-16T02:04:01.284Z"
 }
