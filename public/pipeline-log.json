@@ -2,6 +2,16 @@
   "totalArticles": 3110,
   "runs": [
     {
+      "timestamp": "2026-12-16T22:57:16.233Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 272,
+      "totalCandidates": 53,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-16T22:01:13.386Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2129,47 +2139,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-09T17:50:48.094Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 267,
-      "totalCandidates": 48,
-      "written": [
-        {
-          "title": "Harry Potter's Peeves Explained: Everything You Need To Know About The Hogwarts Poltergeist",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "561768bb-harry-potters-peeves-explained-everything-you-need-to-know-a"
-        },
-        {
-          "title": "Thor's pivotal Avengers: Doomsday speech was written at the last minute",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 14,
-          "slug": "2fd59f87-thors-pivotal-avengers-doomsday-speech-was-written-at-the-la"
-        },
-        {
-          "title": "5 Best Classic A Christmas Carol Animated TV Specials",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "bfc58f02-5-best-classic-a-christmas-carol-animated-tv-specials"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Hasbro Reveals Its First Line of Harry Potter Toys and Collectibles, Coming in 2027",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 19,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-16T22:01:13.386Z"
+  "lastUpdated": "2026-12-16T22:57:16.233Z"
 }
