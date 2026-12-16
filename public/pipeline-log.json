@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3103,
+  "totalArticles": 3106,
   "runs": [
+    {
+      "timestamp": "2026-12-16T16:01:16.468Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 267,
+      "totalCandidates": 53,
+      "written": [
+        {
+          "title": "Charlie Cox Says ‘Daredevil: Born Again’ Being Canceled Differs From Netflix Axing the Original Series: ‘We Ended on Our Terms’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "e9591fa2-charlie-cox-says-daredevil-born-again-being-canceled-differs"
+        },
+        {
+          "title": "ESPN Gives Disney Treatment to WWE’s ‘Worlds Collide’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "e494a3ec-espn-gives-disney-treatment-to-wwes-worlds-collide"
+        },
+        {
+          "title": "‘Lincoln Lawyer’ Sets Fifth and Final Season Release Date at Netflix",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 11,
+          "slug": "3cbef288-lincoln-lawyer-sets-fifth-and-final-season-release-date-at-n"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+          "category": "tv",
+          "source": "Guardian TV",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-16T15:11:20.315Z",
       "status": "success",
@@ -2157,25 +2197,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-09T04:29:54.303Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 276,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "Avengers: Doomsday Teaser Corrects a Common X-Men Misconception",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "slug": "8af7c48a-avengers-doomsday-teaser-corrects-a-common-x-men-misconcepti"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T15:11:20.315Z"
+  "lastUpdated": "2026-12-16T16:01:16.468Z"
 }
