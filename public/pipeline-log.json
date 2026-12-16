@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3108,
+  "totalArticles": 3110,
   "runs": [
+    {
+      "timestamp": "2026-12-16T20:01:14.488Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 276,
+      "totalCandidates": 83,
+      "written": [
+        {
+          "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+          "category": "games",
+          "source": "GamesIndustry.biz",
+          "score": 14,
+          "slug": "2d3b13cc-epic-games-cco-says-grand-theft-auto-6s-features-are-not-out"
+        },
+        {
+          "title": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "9803eea4-fortnite-gets-uncanny-new-paul-atreides-skin-to-celebrate-du"
+        }
+      ],
+      "rejected": [
+        {
+          "title": " During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out' ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 18,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-16T18:01:31.128Z",
       "status": "quota",
@@ -2158,39 +2191,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-09T12:01:02.049Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 272,
-      "totalCandidates": 82,
-      "written": [
-        {
-          "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 14,
-          "slug": "a65b9965-new-report-seemingly-reveals-nintendo-has-been-using-ndsr-on"
-        },
-        {
-          "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 12,
-          "slug": "71514f0d-its-now-possible-to-play-gta-6-on-samsung-tvs-without-owning"
-        },
-        {
-          "title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
-          "category": "games",
-          "source": "Rock Paper Shotgun",
-          "score": 12,
-          "slug": "b678c21e-ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-a"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T18:01:31.128Z"
+  "lastUpdated": "2026-12-16T20:01:14.488Z"
 }
