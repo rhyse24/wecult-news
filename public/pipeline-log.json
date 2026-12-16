@@ -1,6 +1,31 @@
 {
-  "totalArticles": 3106,
+  "totalArticles": 3108,
   "runs": [
+    {
+      "timestamp": "2026-12-16T18:01:31.128Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 269,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "0c6b4580-avengers-doomsday-negative-reviews-raise-concerns-from-wall-"
+        },
+        {
+          "title": "Ahead of ‘Avengers: Doomsday,’ Pharrell’s Joopiter Is Betting Big on Comics Memorabilia",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "slug": "d3caaaf8-ahead-of-avengers-doomsday-pharrells-joopiter-is-betting-big"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-16T16:01:16.468Z",
       "status": "success",
@@ -2165,39 +2190,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-09T08:00:59.544Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 276,
-      "totalCandidates": 50,
-      "written": [
-        {
-          "title": "Godzilla rescues Earth from a Kong gone wrong in Godzilla X Kong: Supernova trailer",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 14,
-          "slug": "48fb3ec6-godzilla-rescues-earth-from-a-kong-gone-wrong-in-godzilla-x-"
-        },
-        {
-          "title": "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "744cbf5e-raven-symon-says-she-finds-overtly-gay-representation-on-tv-"
-        },
-        {
-          "title": "Harry Potter World commercial suggesting the libs just get over it goes viral",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 12,
-          "slug": "c2b03ff2-harry-potter-world-commercial-suggesting-the-libs-just-get-o"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T16:01:16.468Z"
+  "lastUpdated": "2026-12-16T18:01:31.128Z"
 }
