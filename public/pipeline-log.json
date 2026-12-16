@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3100,
+  "totalArticles": 3103,
   "runs": [
+    {
+      "timestamp": "2026-12-16T15:11:20.315Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 268,
+      "totalCandidates": 87,
+      "written": [
+        {
+          "title": "These Avengers: Doomsday Reviews Are Brutal, And I Can’t Wait To See This Mess For Myself",
+          "category": "games",
+          "source": "Kotaku",
+          "score": 14,
+          "slug": "062e2e40-these-avengers-doomsday-reviews-are-brutal-and-i-cant-wait-t"
+        },
+        {
+          "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "4843b236-rockstar-releases-gta-6s-nsfw-real-dimez-song-with-a-fun-eas"
+        },
+        {
+          "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "6519f825-missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-16T14:01:16.745Z",
       "status": "success",
@@ -2143,25 +2175,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-09T01:01:10.881Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 277,
-      "totalCandidates": 51,
-      "written": [
-        {
-          "title": "Star Wars, Magic: The Gathering Strike Multiyear Partnership, First Crossover Set to Release in 2027",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 17,
-          "slug": "bc04c115-star-wars-magic-the-gathering-strike-multiyear-partnership-f"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T14:01:16.745Z"
+  "lastUpdated": "2026-12-16T15:11:20.315Z"
 }
