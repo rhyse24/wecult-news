@@ -2,6 +2,16 @@
   "totalArticles": 3087,
   "runs": [
     {
+      "timestamp": "2026-12-16T02:01:06.784Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 272,
+      "totalCandidates": 91,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-16T00:01:10.649Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2153,17 +2163,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-07T19:43:39.769Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 244,
-      "totalCandidates": 43,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T00:01:10.649Z"
+  "lastUpdated": "2026-12-16T02:01:06.784Z"
 }
