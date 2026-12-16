@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3087,
+  "totalArticles": 3088,
   "runs": [
+    {
+      "timestamp": "2026-12-16T06:01:15.582Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 274,
+      "totalCandidates": 89,
+      "written": [
+        {
+          "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "9bebdcc9-avenged-sevenfold-frontman-responds-after-slayers-kerry-king"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-16T04:01:15.556Z",
       "status": "quota",
@@ -2090,39 +2108,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-08T08:11:47.678Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 243,
-      "totalCandidates": 26,
-      "written": [
-        {
-          "title": "Thor’s ‘Avengers: Doomsday’ Speech Was Written the ‘Day Before’ Filming, Says Chris Hemsworth: ‘It Was Quite Pivotal’ for ‘My Arc in the Film’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "4b0239af-thors-avengers-doomsday-speech-was-written-the-day-before-fi"
-        },
-        {
-          "title": "How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "slug": "fc2bcecb-how-tom-holland-and-the-spider-man-brand-new-day-crew-came-t"
-        },
-        {
-          "title": "Spider-Man: Brand New Day Bonus Scene Reveals a Major Change for Doctor Strange",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "slug": "4ba93334-spider-man-brand-new-day-bonus-scene-reveals-a-major-change-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T04:01:15.556Z"
+  "lastUpdated": "2026-12-16T06:01:15.582Z"
 }
