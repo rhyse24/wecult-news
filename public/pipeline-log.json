@@ -2,6 +2,16 @@
   "totalArticles": 3139,
   "runs": [
     {
+      "timestamp": "2026-12-17T23:26:46.581Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 260,
+      "totalCandidates": 55,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-17T22:01:15.187Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2098,25 +2108,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-12T00:00:44.827Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 259,
-      "totalCandidates": 76,
-      "written": [
-        {
-          "title": "Injustice 3 Trailer: Every Hero and Villain in the DC Game ",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "33930ad3-injustice-3-trailer-every-hero-and-villain-in-the-dc-game"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-17T22:01:15.187Z"
+  "lastUpdated": "2026-12-17T23:26:46.581Z"
 }
