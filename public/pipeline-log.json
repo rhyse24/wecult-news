@@ -2,6 +2,16 @@
   "totalArticles": 3113,
   "runs": [
     {
+      "timestamp": "2026-12-17T05:14:20.239Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 261,
+      "totalCandidates": 47,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-17T04:01:11.543Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2114,25 +2124,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-10T06:01:02.643Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 277,
-      "totalCandidates": 78,
-      "written": [
-        {
-          "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "081d9a90-twin-peaks-game-officially-announced-with-first-look-at-game"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-17T04:01:11.543Z"
+  "lastUpdated": "2026-12-17T05:14:20.239Z"
 }
