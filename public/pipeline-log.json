@@ -2,6 +2,16 @@
   "totalArticles": 3113,
   "runs": [
     {
+      "timestamp": "2026-12-17T04:01:11.543Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 268,
+      "totalCandidates": 53,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-17T02:01:16.362Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2122,39 +2132,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-10T04:01:02.286Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 278,
-      "totalCandidates": 81,
-      "written": [],
-      "rejected": [
-        {
-          "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "reason": "gemini_fail"
-        },
-        {
-          "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "reason": "gemini_fail"
-        },
-        {
-          "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
-          "category": "games",
-          "source": "Pure Xbox",
-          "score": 13,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T02:01:16.362Z"
+  "lastUpdated": "2026-12-17T04:01:11.543Z"
 }
