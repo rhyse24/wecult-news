@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3111,
+  "totalArticles": 3113,
   "runs": [
+    {
+      "timestamp": "2026-12-17T02:01:16.362Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 261,
+      "totalCandidates": 33,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "553f3148-avengers-doomsday-sinks-to-mcus-lowest-rotten-tomatoes-score"
+        },
+        {
+          "title": "Dune: Part Three Editor Joe Walker on Editing for IMAX, Denis Villeneuve’s Fearlessness, and Seeking Clarity",
+          "category": "film",
+          "source": "The Film Stage",
+          "score": 15,
+          "slug": "a3886504-dune-part-three-editor-joe-walker-on-editing-for-imax-denis-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "7 Most Exciting Upcoming Sci-Fi Movies Based on Books",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 18,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-17T00:01:10.376Z",
       "status": "quota",
@@ -2121,25 +2154,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-10T02:02:54.637Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 277,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "‘Dune: Part Three’ Review: Colossal Spectacle Enthralls in Denis Villeneuve’s Trilogy Closer, Even When the Story Ices Us Out",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "e3de515b-dune-part-three-review-colossal-spectacle-enthralls-in-denis"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-17T00:01:10.376Z"
+  "lastUpdated": "2026-12-17T02:01:16.362Z"
 }
