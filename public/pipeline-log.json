@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3110,
+  "totalArticles": 3111,
   "runs": [
+    {
+      "timestamp": "2026-12-17T00:01:10.376Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 263,
+      "totalCandidates": 45,
+      "written": [
+        {
+          "title": "5 Biggest Reveals In Your Friendly Neighborhood Spider-Man's Season 2 Trailer",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 19,
+          "slug": "9165b99e-5-biggest-reveals-in-your-friendly-neighborhood-spider-mans-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-16T22:57:16.233Z",
       "status": "quota",
@@ -2121,25 +2139,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-09T21:51:16.121Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 278,
-      "totalCandidates": 37,
-      "written": [
-        {
-          "title": "Joe Russo Explains Why Avengers: Doomsday Is Risking Captain America’s Happy Ending",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 18,
-          "slug": "dc26d615-joe-russo-explains-why-avengers-doomsday-is-risking-captain-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-16T22:57:16.233Z"
+  "lastUpdated": "2026-12-17T00:01:10.376Z"
 }
