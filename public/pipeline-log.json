@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3133,
+  "totalArticles": 3136,
   "runs": [
+    {
+      "timestamp": "2026-12-17T18:52:40.815Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 256,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "0902b9d9-avengers-doomsday-stars-and-russo-brothers-on-honoring-patri"
+        },
+        {
+          "title": "The Best Movies Now Playing in Theaters",
+          "category": "film",
+          "source": "The Film Stage",
+          "score": 12,
+          "slug": "b92b0d91-the-best-movies-now-playing-in-theaters"
+        },
+        {
+          "title": "Frank Herbert Wrote a Sci-Fi Saga That Deserves the Same Treatment As Dune",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 12,
+          "slug": "51a1b435-frank-herbert-wrote-a-sci-fi-saga-that-deserves-the-same-tre"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "'Avengers: Doomsday' Officially Marks a Major Turning Point for the MCU’s Black Panther",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 18,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "The DLC-ification of Blockbusters Like Avengers: Doomsday Needs to Stop",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Denis Villeneuve and Lance Oppenheim on ‘Dune 3,’ Elizabeth Holmes and How Nathan Fielder Would Make a ‘Terrifying Bond Villain’ for Robert Pattinson",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-17T18:01:13.362Z",
       "status": "quota",
@@ -2096,47 +2150,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-11T14:01:08.470Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 267,
-      "totalCandidates": 42,
-      "written": [
-        {
-          "title": "Most-Watched Anime on Netflix November 2026: ‘Cyberpunk’ Holds Top Spot as Ghibli Takes Over the Film Chart",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 13,
-          "slug": "eef9f272-most-watched-anime-on-netflix-november-2026-cyberpunk-holds-"
-        },
-        {
-          "title": "Resident Evil Requiem Game DLC 'Echoes of Spencer' Revealed for Release on March 19",
-          "category": "tv",
-          "source": "Anime News Network",
-          "score": 11,
-          "slug": "30b48920-resident-evil-requiem-game-dlc-echoes-of-spencer-revealed-fo"
-        },
-        {
-          "title": "What To Watch Friday: Percy Jackson And The Olympians Finale, Dexter Hunts Five Borough Killer, And More",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "slug": "da1f10c0-what-to-watch-friday-percy-jackson-and-the-olympians-finale-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Anthony Mackie and Simu Liu call out epidemic of \"fake butts\" on Avengers: Doomsday set",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T18:01:13.362Z"
+  "lastUpdated": "2026-12-17T18:52:40.815Z"
 }
