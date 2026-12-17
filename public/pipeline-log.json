@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3113,
+  "totalArticles": 3114,
   "runs": [
+    {
+      "timestamp": "2026-12-17T06:01:13.475Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 269,
+      "totalCandidates": 53,
+      "written": [
+        {
+          "title": "You'll have to shell out for Infinity Vision to see Avengers: Doomsday's post-credits scene",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 15,
+          "slug": "d3ec6dd3-youll-have-to-shell-out-for-infinity-vision-to-see-avengers-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+          "category": "tv",
+          "source": "Guardian TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-17T05:14:20.239Z",
       "status": "quota",
@@ -2092,39 +2118,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-10T09:37:27.005Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 271,
-      "totalCandidates": 45,
-      "written": [
-        {
-          "title": "Dune: Part Three devolves into stunning, hollow, all-out spice war",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 15,
-          "slug": "54962c0d-dune-part-three-devolves-into-stunning-hollow-all-out-spice-"
-        },
-        {
-          "title": "Gwyneth Paltrow reveals Robert Downey Jr. was not a fan of Iron Man's original dialogue",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 12,
-          "slug": "80074538-gwyneth-paltrow-reveals-robert-downey-jr-was-not-a-fan-of-ir"
-        },
-        {
-          "title": "Yogurt is absolutely shredded in new Spaceballs: The New One trailer",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 11,
-          "slug": "6e248504-yogurt-is-absolutely-shredded-in-new-spaceballs-the-new-one-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-17T05:14:20.239Z"
+  "lastUpdated": "2026-12-17T06:01:13.475Z"
 }
