@@ -2,6 +2,16 @@
   "totalArticles": 3136,
   "runs": [
     {
+      "timestamp": "2026-12-17T20:01:16.590Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 257,
+      "totalCandidates": 91,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-17T18:52:40.815Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2114,43 +2124,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-11T16:01:11.345Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 272,
-      "totalCandidates": 36,
-      "written": [
-        {
-          "title": "Planeswalker, Netflix’s Magic: The Gathering Series, Is Coming in 2027",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 15,
-          "slug": "69760e0b-planeswalker-netflixs-magic-the-gathering-series-is-coming-i"
-        },
-        {
-          "title": "What to Watch and Read This Weekend: Surely We’re Not the Only Ones Who Remember PaRappa the Rapper",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 15,
-          "slug": "e6b49dfd-what-to-watch-and-read-this-weekend-surely-were-not-the-only"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "A Knight of the Seven Kingdoms Season 2 Trailer Teases The Sworn Sword Adaptation Ahead of February Premiere",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 14,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 15 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T18:52:40.815Z"
+  "lastUpdated": "2026-12-17T20:01:16.590Z"
 }
