@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3114,
+  "totalArticles": 3117,
   "runs": [
+    {
+      "timestamp": "2026-12-17T08:01:23.650Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 267,
+      "totalCandidates": 80,
+      "written": [
+        {
+          "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 15,
+          "slug": "17568b15-mega-man-dual-override-gets-april-23-2027-release-date"
+        },
+        {
+          "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 11,
+          "slug": "d4072bde-halo-studios-boss-pierre-hintze-exits-developer-amid-franchi"
+        },
+        {
+          "title": "The Real Reason Out-Of-Touch Corporate Leaders Think AI Can Make GTA 6 ",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 11,
+          "slug": "8e6a8d01-the-real-reason-out-of-touch-corporate-leaders-think-ai-can-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-17T06:01:13.475Z",
       "status": "quota",
@@ -2078,47 +2110,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-10T13:31:03.227Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 269,
-      "totalCandidates": 30,
-      "written": [
-        {
-          "title": "Godzilla x Kong: Supernova Trailer Teases Godzilla’s Greatest Enemy",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 14,
-          "slug": "aa60a6f1-godzilla-x-kong-supernova-trailer-teases-godzillas-greatest-"
-        },
-        {
-          "title": "Disney Reveals Major ‘Frozen 3,’ ‘Zootopia 3,’ and ‘Hexed’ Secrets in Massive Animation Update",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 13,
-          "slug": "6f7b8c0e-disney-reveals-major-frozen-3-zootopia-3-and-hexed-secrets-i"
-        },
-        {
-          "title": "Embracer Boss on ‘Lord of the Rings’ Theme Park Discussions and How Sophie Turner’s ‘Tomb Raider’ Shows Lara Croft at ‘Her Strongest and Sassiest’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "638192b0-embracer-boss-on-lord-of-the-rings-theme-park-discussions-an"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T06:01:13.475Z"
+  "lastUpdated": "2026-12-17T08:01:23.650Z"
 }
