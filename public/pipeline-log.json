@@ -1,6 +1,49 @@
 {
-  "totalArticles": 3129,
+  "totalArticles": 3132,
   "runs": [
+    {
+      "timestamp": "2026-12-17T16:01:09.490Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 252,
+      "totalCandidates": 86,
+      "written": [
+        {
+          "title": "GTA 6 US Sales Performance Revealed, PS5 and Xbox Series X and S Boost Confirmed",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "64bab63e-gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-an"
+        },
+        {
+          "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "ff289177-sit-tight-for-the-official-pc-version-nexus-mods-calls-for-p"
+        },
+        {
+          "title": "Sony Has A Surprisingly Disgusting Way Of Making Sure PS5 Consoles Work",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "slug": "87deaba5-sony-has-a-surprisingly-disgusting-way-of-making-sure-ps5-co"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Fortnite leak reveals Lord of the Rings crossover with Sauron boss & One Ring weapon",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 14,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 16 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-17T14:01:13.781Z",
       "status": "success",
@@ -2099,50 +2142,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-11T08:01:02.686Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 268,
-      "totalCandidates": 64,
-      "written": [
-        {
-          "title": " The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 15,
-          "slug": "e8a161f6-the-games-featured-in-secret-level-season-2-have-been-announ"
-        },
-        {
-          "title": "Crossfire‘s Director Is Happy GTA 6 Shows That People Like Building A Relationship With An NPC",
-          "category": "games",
-          "source": "Kotaku",
-          "score": 14,
-          "slug": "e7d1e291-crossfires-director-is-happy-gta-6-shows-that-people-like-bu"
-        },
-        {
-          "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "82d3799e-people-still-want-great-single-player-experiences-says-rocks"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 17,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T14:01:13.781Z"
+  "lastUpdated": "2026-12-17T16:01:09.490Z"
 }
