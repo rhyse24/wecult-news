@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3136,
+  "totalArticles": 3139,
   "runs": [
+    {
+      "timestamp": "2026-12-17T22:01:15.187Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 262,
+      "totalCandidates": 90,
+      "written": [
+        {
+          "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 18,
+          "slug": "5bd77601-after-resident-evils-huge-success-its-producers-next-gaming-"
+        },
+        {
+          "title": "An Outlast film is in the works with Resident Evil producer joining the project",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 18,
+          "slug": "59b7ce3b-an-outlast-film-is-in-the-works-with-resident-evil-producer-"
+        },
+        {
+          "title": "The 11 biggest games industry stories of 2026 | Year in Review",
+          "category": "games",
+          "source": "GamesIndustry.biz",
+          "score": 15,
+          "slug": "fbb49999-the-11-biggest-games-industry-stories-of-2026-year-in-review"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-17T20:01:16.590Z",
       "status": "quota",
@@ -2084,47 +2116,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-11T20:01:04.510Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 264,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "'Wildwood' Author Colin Meloy Reveals the Biggest Challenge of Seeing His Book on the Big Screen [Exclusive]",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 12,
-          "slug": "d33d53cc-wildwood-author-colin-meloy-reveals-the-biggest-challenge-of"
-        },
-        {
-          "title": "Bob Odenkirk Sees Movies as an Antidote to a Divided America",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "c7260529-bob-odenkirk-sees-movies-as-an-antidote-to-a-divided-america"
-        },
-        {
-          "title": "Ludwig Göransson Built ‘The Odyssey’ Score With 35 Bronze Gongs and an Ancient Flute",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "a6b30590-ludwig-gransson-built-the-odyssey-score-with-35-bronze-gongs"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Dune: Part Three Review - A Triumphant But Uneven Spectacle",
-          "category": "film",
-          "source": "Looper",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T20:01:16.590Z"
+  "lastUpdated": "2026-12-17T22:01:15.187Z"
 }
