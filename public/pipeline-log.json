@@ -1,6 +1,31 @@
 {
-  "totalArticles": 3161,
+  "totalArticles": 3163,
   "runs": [
+    {
+      "timestamp": "2026-12-18T16:01:15.400Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 263,
+      "totalCandidates": 44,
+      "written": [
+        {
+          "title": "Brad Bird’s Sci-Fi Epic ‘Ray Gunn’ Leads 57 New Titles on Netflix UK",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 16,
+          "slug": "2c4a4dd1-brad-birds-sci-fi-epic-ray-gunn-leads-57-new-titles-on-netfl"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Post-Credits Scene Explained & What It Means for ‘Secret Wars’",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 15,
+          "slug": "c1fdbeef-avengers-doomsday-post-credits-scene-explained-what-it-means"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-18T14:01:15.001Z",
       "status": "success",
@@ -2134,54 +2159,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-13T15:44:21.828Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 190,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 10,
-          "slug": "8be2f7b9-lee-majors-six-million-dollar-man-star-dies-at-87"
-        },
-        {
-          "title": "‘The Murder of JonBenét Ramsey’ Creator on Wanting to Speak With the Family, That Final Scene and Editing Out the Burke Ramsey Theory",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 9,
-          "slug": "3d457c74-the-murder-of-jonbent-ramsey-creator-on-wanting-to-speak-wit"
-        },
-        {
-          "title": "J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff”",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 9,
-          "slug": "94a7f1ee-jk-rowling-says-shes-not-attending-harry-potter-hbo-premiere"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "5 Best TV Shows Like Sweetpea",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T14:01:15.001Z"
+  "lastUpdated": "2026-12-18T16:01:15.400Z"
 }
