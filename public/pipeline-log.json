@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3152,
+  "totalArticles": 3155,
   "runs": [
+    {
+      "timestamp": "2026-12-18T12:01:29.294Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 246,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "A Brief History of Avengers: Doomsday Actors Not Understanding What Happens in Avengers: Doomsday",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 14,
+          "slug": "86e9566a-a-brief-history-of-avengers-doomsday-actors-not-understandin"
+        },
+        {
+          "title": "Kevin Feige Admits Marvel Studios Helped Create the MCU’s Homework Problem",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 10,
+          "slug": "5389f500-kevin-feige-admits-marvel-studios-helped-create-the-mcus-hom"
+        },
+        {
+          "title": "The Most Read Books on Goodreads This Week",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 10,
+          "slug": "c586dc4e-the-most-read-books-on-goodreads-this-week"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-18T10:01:19.885Z",
       "status": "success",
@@ -2120,47 +2152,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-13T08:03:45.758Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 225,
-      "totalCandidates": 35,
-      "written": [
-        {
-          "title": "Before Doomsday, Marvel's Scariest Doctor Doom Was In A Canceled Avengers Cartoon",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "slug": "2c21ff26-before-doomsday-marvels-scariest-doctor-doom-was-in-a-cancel"
-        },
-        {
-          "title": "‘Percy Jackson’ Season 3 Finale: Ming-Na Wen’s Hera Plays Politics on Olympus",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 9,
-          "slug": "f9fa2af7-percy-jackson-season-3-finale-ming-na-wens-hera-plays-politi"
-        },
-        {
-          "title": "9 Best Time Loop Movies and Series to Watch on Netflix After ‘In a Holidaze’",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 9,
-          "slug": "931d01f7-9-best-time-loop-movies-and-series-to-watch-on-netflix-after"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 15,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T10:01:19.885Z"
+  "lastUpdated": "2026-12-18T12:01:29.294Z"
 }
