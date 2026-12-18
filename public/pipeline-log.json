@@ -2,6 +2,38 @@
   "totalArticles": 3171,
   "runs": [
     {
+      "timestamp": "2026-12-18T22:01:33.842Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 248,
+      "totalCandidates": 30,
+      "written": [],
+      "rejected": [
+        {
+          "title": "China Cancels ‘Dune: Part Three’ Screenings After Costume Designer Cites Dalai Lama as Inspiration (Exclusive)",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 18,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-18T20:01:36.401Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2190,40 +2222,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-13T22:00:47.423Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 167,
-      "totalCandidates": 70,
-      "written": [
-        {
-          "title": " GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "d3b77998-gta-6s-star-studded-album-has-topped-the-charts-but-its-orig"
-        },
-        {
-          "title": "Don’t worry, people, Geralt won’t get The Last of Us 2 treatment in Witcher 4",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 13,
-          "slug": "ed93e9cf-dont-worry-people-geralt-wont-get-the-last-of-us-2-treatment"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The Best Nintendo Switch Games Of 2026 According to Metacritic",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T20:01:36.401Z"
+  "lastUpdated": "2026-12-18T22:01:33.842Z"
 }
