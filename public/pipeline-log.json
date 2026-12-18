@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3169,
+  "totalArticles": 3171,
   "runs": [
+    {
+      "timestamp": "2026-12-18T20:01:36.401Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 264,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "Samuel L. Jackson Brings the Heat and the Funk to ‘Frisco King’",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 11,
+          "slug": "f2b259b4-samuel-l-jackson-brings-the-heat-and-the-funk-to-frisco-king"
+        },
+        {
+          "title": "Star Trek: Ranking Every Jeffrey Combs Character",
+          "category": "tv",
+          "source": "Den of Geek TV",
+          "score": 10,
+          "slug": "cfbf3e28-star-trek-ranking-every-jeffrey-combs-character"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Brad Bird on ‘Ray Gunn’: Why the Movie Cut a Character, and Why He Thinks We Were Cheated of the Future",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "One Of Godzilla's Worst Movies Was Redeemed By Its '90s Cartoon Show Sequel",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "hallucination_guard"
+        },
+        {
+          "title": "Every Netflix Movie on the 2027 Oscar Shortlists: ‘La Bola Negra’ Leads 14 Mentions",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Japanese Crime Thriller ‘DONOR’ Sets February 2027 Netflix Release Date",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T18:41:58.765Z",
       "status": "success",
@@ -2169,47 +2223,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-13T20:00:43.611Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 175,
-      "totalCandidates": 17,
-      "written": [
-        {
-          "title": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "c57e79c1-universal-crosses-2-billion-at-the-domestic-box-office-becom"
-        },
-        {
-          "title": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "69522e69-theaters-brace-for-dunesday-box-office-chaos-weve-never-seen"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T18:41:58.765Z"
+  "lastUpdated": "2026-12-18T20:01:36.401Z"
 }
