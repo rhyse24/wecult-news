@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3158,
+  "totalArticles": 3161,
   "runs": [
+    {
+      "timestamp": "2026-12-18T14:01:15.001Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 254,
+      "totalCandidates": 90,
+      "written": [
+        {
+          "title": " Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people' ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 13,
+          "slug": "5495db4b-epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-g"
+        },
+        {
+          "title": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 13,
+          "slug": "129f6950-atlus-confirms-persona-3-reload-has-now-surpassed-4-million-"
+        },
+        {
+          "title": "‘I’m at Home in Video Games’ – Liam McIntyre Unpacks the Big Twists of Marvel’s Wolverine",
+          "category": "games",
+          "source": "Den of Geek Games",
+          "score": 13,
+          "slug": "b282e2d7-im-at-home-in-video-games-liam-mcintyre-unpacks-the-big-twis"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T12:16:31.065Z",
       "status": "success",
@@ -2141,39 +2181,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-13T14:00:42.213Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 197,
-      "totalCandidates": 21,
-      "written": [
-        {
-          "title": "Denis Villeneuve Officially Confirms ‘Dune 3’ Has Deleted Scenes That Fans Will Never See",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 10,
-          "slug": "2f884fc7-denis-villeneuve-officially-confirms-dune-3-has-deleted-scen"
-        },
-        {
-          "title": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
-          "category": "film",
-          "source": "Variety",
-          "score": 8,
-          "slug": "074d899a-quentin-tarantino-says-its-hard-to-find-real-men-in-hollywoo"
-        },
-        {
-          "title": "Netflix’s New Award-Winning Epic Is Breaking One of the Film Industry’s Unwritten Rules",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 8,
-          "slug": "8ffb3f83-netflixs-new-award-winning-epic-is-breaking-one-of-the-film-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-18T12:16:31.065Z"
+  "lastUpdated": "2026-12-18T14:01:15.001Z"
 }
