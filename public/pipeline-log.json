@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3145,
+  "totalArticles": 3146,
   "runs": [
+    {
+      "timestamp": "2026-12-18T06:01:28.700Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 249,
+      "totalCandidates": 89,
+      "written": [
+        {
+          "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 11,
+          "slug": "defd54d7-rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "The 6 Longest Video Games To Beat",
+          "category": "games",
+          "source": "Collider Games",
+          "score": 14,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T04:41:17.868Z",
       "status": "quota",
@@ -2053,47 +2079,7 @@
       "totalCandidates": 40,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-12T20:13:46.706Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 241,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "69b9b70a-box-office-zero-ad-the-birth-of-christ-lands-at-no-1-with-62"
-        },
-        {
-          "title": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "5c7c70ea-john-leguizamo-and-jaafar-jackson-break-down-the-most-grueli"
-        },
-        {
-          "title": "The Year ‘Alien’ Made Oscar Horror History",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "9174742e-the-year-alien-made-oscar-horror-history"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Denis Villeneuve Officially Confirms ‘Dune 3’ Has Deleted Scenes That Fans Will Never See",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T04:41:17.868Z"
+  "lastUpdated": "2026-12-18T06:01:28.700Z"
 }
