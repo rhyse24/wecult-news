@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3139,
+  "totalArticles": 3140,
   "runs": [
+    {
+      "timestamp": "2026-12-18T00:01:16.555Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 253,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "Marshals First Look: Jefferson White's Jimmy Arrives — EP Explains What To Expect From The Yellowstone Favorite",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "69e8978b-marshals-first-look-jefferson-whites-jimmy-arrives-ep-explai"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-17T23:26:46.581Z",
       "status": "quota",
@@ -2075,40 +2093,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-12T04:09:06.489Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 266,
-      "totalCandidates": 47,
-      "written": [
-        {
-          "title": "9 Best New Movies on Netflix in December 2026",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 13,
-          "slug": "78c9757c-9-best-new-movies-on-netflix-in-december-2026"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Percy Jackson and the Olympians,’ ‘Camp Snoopy,’ ‘Tyson,’ ‘Desi Lydic Foxsplains’ Among PGA Nominees in Sports, Children’s and Short-Form",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Percy Jackson’ Season 3 Finale: Ming-Na Wen’s Hera Plays Politics on Olympus",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T23:26:46.581Z"
+  "lastUpdated": "2026-12-18T00:01:16.555Z"
 }
