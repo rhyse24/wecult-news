@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3163,
+  "totalArticles": 3166,
   "runs": [
+    {
+      "timestamp": "2026-12-18T18:01:16.980Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 258,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "d9fbbed2-avengers-doomsday-breaks-box-office-record-with-75-million-i"
+        },
+        {
+          "title": "‘Digger,’ ‘Avengers: Doomsday’ Score Costume Designers Guild Awards Nominations",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "slug": "2d96f593-digger-avengers-doomsday-score-costume-designers-guild-award"
+        },
+        {
+          "title": "Avengers: Doomsday's Biggest Unanswered Questions",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "slug": "51e49c6d-avengers-doomsdays-biggest-unanswered-questions"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "3 Best Movies on Netflix This Weekend (Dec 19-20)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T16:01:15.400Z",
       "status": "quota",
@@ -2141,25 +2195,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-13T16:00:42.833Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 184,
-      "totalCandidates": 6,
-      "written": [
-        {
-          "title": "Can we afford to stop growing?",
-          "category": "books",
-          "source": "The Guardian Books",
-          "score": 6,
-          "slug": "4aa49258-can-we-afford-to-stop-growing"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-18T16:01:15.400Z"
+  "lastUpdated": "2026-12-18T18:01:16.980Z"
 }
