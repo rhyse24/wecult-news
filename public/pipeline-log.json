@@ -1,6 +1,67 @@
 {
-  "totalArticles": 3155,
+  "totalArticles": 3158,
   "runs": [
+    {
+      "timestamp": "2026-12-18T12:16:31.065Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 246,
+      "totalCandidates": 29,
+      "written": [
+        {
+          "title": "Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in ‘Dog Person’ (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "10428011-imelda-staunton-joins-tanya-reynolds-james-norton-and-hugh-b"
+        },
+        {
+          "title": "Avengers: Doomsday Post-Credits Scene Explained",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 12,
+          "slug": "47d2e85a-avengers-doomsday-post-credits-scene-explained"
+        },
+        {
+          "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "slug": "0bcda200-global-gloomsday-critics-worldwide-give-new-avengers-movie-f"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "3 Best Movies on Netflix This Weekend (Dec 19-20)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Dune: Part Three's Most Confusing Moments Explained",
+          "category": "film",
+          "source": "Looper",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T12:01:29.294Z",
       "status": "success",
@@ -2112,47 +2173,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-13T12:00:39.950Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 206,
-      "totalCandidates": 81,
-      "written": [
-        {
-          "title": "Resident Evil Officially Confirms 3 New Releases for 2027",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 13,
-          "slug": "fcb2ed48-resident-evil-officially-confirms-3-new-releases-for-2027"
-        },
-        {
-          "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 10,
-          "slug": "0fd55b9d-gta-6-is-nothing-like-gta-5-and-i-love-it-for-that"
-        },
-        {
-          "title": "The Best PS5 Games Of 2026 According To Metacritic",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 10,
-          "slug": "08e16de1-the-best-ps5-games-of-2026-according-to-metacritic"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T12:01:29.294Z"
+  "lastUpdated": "2026-12-18T12:16:31.065Z"
 }
