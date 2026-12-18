@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3142,
+  "totalArticles": 3145,
   "runs": [
+    {
+      "timestamp": "2026-12-18T04:01:13.513Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 259,
+      "totalCandidates": 50,
+      "written": [
+        {
+          "title": "Before Gilligan's Island, Russell Johnson Played A Live-Action Superman Villain",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "4eb12ac6-before-gilligans-island-russell-johnson-played-a-live-action"
+        },
+        {
+          "title": "Ted: The Animated Series Bosses Weigh In On Potential Family Guy Crossover — And Why The Baby Doesn't Talk",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "3bcc7b2b-ted-the-animated-series-bosses-weigh-in-on-potential-family-"
+        },
+        {
+          "title": "‘Saturn Return’ to Close Sundance As Movie Sets February 2027 Netflix Release",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 11,
+          "slug": "0ef91e5d-saturn-return-to-close-sundance-as-movie-sets-february-2027-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-18T02:01:31.386Z",
       "status": "quota",
@@ -2083,39 +2115,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-12T12:05:24.722Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 261,
-      "totalCandidates": 80,
-      "written": [
-        {
-          "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 10,
-          "slug": "c54ad7fd-lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behi"
-        },
-        {
-          "title": "Cyberpunk 2077’s Patch 2.51 – Here Are the Biggest Updates You Need to Know",
-          "category": "games",
-          "source": "GamingBolt",
-          "score": 10,
-          "slug": "0916efad-cyberpunk-2077s-patch-251-here-are-the-biggest-updates-you-n"
-        },
-        {
-          "title": "Injustice 3 DLC: Why Everyone Is Expecting A Marvel Crossover",
-          "category": "games",
-          "source": "TheGamer",
-          "score": 10,
-          "slug": "2fc25c26-injustice-3-dlc-why-everyone-is-expecting-a-marvel-crossover"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-18T02:01:31.386Z"
+  "lastUpdated": "2026-12-18T04:01:13.513Z"
 }
