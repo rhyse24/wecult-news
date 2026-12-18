@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3149,
+  "totalArticles": 3152,
   "runs": [
+    {
+      "timestamp": "2026-12-18T10:01:19.885Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 251,
+      "totalCandidates": 49,
+      "written": [
+        {
+          "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 10,
+          "slug": "d9e68f05-eddie-murphy-drama-series-the-chairman-ordered-at-peacock-gu"
+        },
+        {
+          "title": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 9,
+          "slug": "61d4d25e-how-netflixs-unaccustomed-earth-puts-jhumpa-lahiris-characte"
+        },
+        {
+          "title": "Netflix Is Testing Instantly Playable Mini-Games on Mobile",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 8,
+          "slug": "5795037e-netflix-is-testing-instantly-playable-mini-games-on-mobile"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Ted: The Animated Series Bosses Talk Bringing Matty And Susan Into The Present Day — And Whether We'll See Lori Or Blaire",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Black Doves’ Season 3 Eyes Spring 2027 Filming Start, Pushing Netflix Release to 2028",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T08:01:07.374Z",
       "status": "success",
@@ -2113,17 +2160,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-13T04:20:20.983Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 223,
-      "totalCandidates": 34,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-18T08:01:07.374Z"
+  "lastUpdated": "2026-12-18T10:01:19.885Z"
 }
