@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3146,
+  "totalArticles": 3149,
   "runs": [
+    {
+      "timestamp": "2026-12-18T08:01:07.374Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 256,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "'Avengers: Doomsday' Officially Marks a Major Turning Point for the MCU’s Black Panther",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 15,
+          "slug": "b076d122-avengers-doomsday-officially-marks-a-major-turning-point-for"
+        },
+        {
+          "title": "Zendaya's Dune: Part Three Best Actress Awards Campaign Is Category Fraud",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "slug": "0ad43cb0-zendayas-dune-part-three-best-actress-awards-campaign-is-cat"
+        },
+        {
+          "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "71eb16ba-golden-eve-moves-to-bigger-room-as-al-pacino-carol-burnett-a"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday Post-Credits Scene Explained",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T06:01:28.700Z",
       "status": "quota",
@@ -2069,17 +2123,7 @@
       "totalCandidates": 34,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-13T00:13:16.374Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 236,
-      "totalCandidates": 40,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-18T06:01:28.700Z"
+  "lastUpdated": "2026-12-18T08:01:07.374Z"
 }
