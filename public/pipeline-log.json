@@ -1,6 +1,81 @@
 {
-  "totalArticles": 3171,
+  "totalArticles": 3174,
   "runs": [
+    {
+      "timestamp": "2026-12-18T23:27:15.790Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 257,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "e1a0de08-kate-oflynn-on-the-terror-of-getting-a-mike-leigh-phone-call"
+        },
+        {
+          "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "4e6915b8-scarlett-johansson-on-why-singing-for-netflixs-ray-gunn-was-"
+        },
+        {
+          "title": "New to Streaming: The Devils, Paper Tiger, The Samurai and the Prisoner, Mouse & More",
+          "category": "film",
+          "source": "The Film Stage",
+          "score": 10,
+          "slug": "fce02bf6-new-to-streaming-the-devils-paper-tiger-the-samurai-and-the-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "China Cancels ‘Dune: Part Three’ Screenings After Costume Designer Cites Dalai Lama as Inspiration (Exclusive)",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "The DLC-ification of Blockbusters Like Avengers: Doomsday Needs to Stop",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday's Rotten Tomatoes Score Is A Disaster For Marvel",
+          "category": "film",
+          "source": "Looper",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T22:01:33.842Z",
       "status": "quota",
@@ -2194,35 +2269,7 @@
       "totalCandidates": 36,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-14T00:00:54.935Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 157,
-      "totalCandidates": 29,
-      "written": [],
-      "rejected": [
-        {
-          "title": "5 Biggest Hogwarts Changes To Expect In HBO's Harry Potter Series",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "gemini_fail"
-        },
-        {
-          "title": "Why Gemma Joyce From Only Murders In The Building Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T22:01:33.842Z"
+  "lastUpdated": "2026-12-18T23:27:15.790Z"
 }
