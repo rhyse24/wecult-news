@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3166,
+  "totalArticles": 3169,
   "runs": [
+    {
+      "timestamp": "2026-12-18T18:41:58.765Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 261,
+      "totalCandidates": 81,
+      "written": [
+        {
+          "title": "Avengers: Doomsday review – A fun, deeply flawed, incomplete mess with mandatory homework",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 16,
+          "slug": "e5ef3ee6-avengers-doomsday-review-a-fun-deeply-flawed-incomplete-mess"
+        },
+        {
+          "title": "'It Could Be Cool' — IO Interactive CEO Isn't Ruling Out a Crossover Between Lara Croft and James Bond",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "d80c6730-it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crosso"
+        },
+        {
+          "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "slug": "298c5ac6-gta-6-players-are-getting-very-serious-about-their-mafia-rol"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-18T18:01:16.980Z",
       "status": "success",
@@ -2177,25 +2209,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-13T18:00:45.814Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 179,
-      "totalCandidates": 15,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-18T18:01:16.980Z"
+  "lastUpdated": "2026-12-18T18:41:58.765Z"
 }
