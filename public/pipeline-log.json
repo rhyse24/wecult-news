@@ -2,6 +2,24 @@
   "totalArticles": 3201,
   "runs": [
     {
+      "timestamp": "2026-12-19T22:01:15.074Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 222,
+      "totalCandidates": 42,
+      "written": [],
+      "rejected": [
+        {
+          "title": "10 Most Underrated CBS Shows Of All Time",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-19T21:00:44.543Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2317,33 +2335,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-15T04:43:27.387Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 245,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "5b56403c-marvel-shares-heartfelt-patrick-stewart-tribute-during-aveng"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Anya Taylor-Joy Sings in The Lord of the Rings: The Hunt for Gollum Trailer",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-19T21:00:44.543Z"
+  "lastUpdated": "2026-12-19T22:01:15.074Z"
 }
