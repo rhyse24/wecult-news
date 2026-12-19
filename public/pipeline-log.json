@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3198,
+  "totalArticles": 3201,
   "runs": [
+    {
+      "timestamp": "2026-12-19T20:01:12.857Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 225,
+      "totalCandidates": 83,
+      "written": [
+        {
+          "title": " My Christmas list of dream MMOs that'll probably never happen ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 13,
+          "slug": "6a439ab7-my-christmas-list-of-dream-mmos-thatll-probably-never-happen"
+        },
+        {
+          "title": "Poll: It's Time To Vote For The Pure Xbox Game Of The Year!",
+          "category": "games",
+          "source": "Pure Xbox",
+          "score": 13,
+          "slug": "8370ecbe-poll-its-time-to-vote-for-the-pure-xbox-game-of-the-year"
+        },
+        {
+          "title": "The 6 Longest Video Games To Beat",
+          "category": "games",
+          "source": "Collider Games",
+          "score": 12,
+          "slug": "43af8e35-the-6-longest-video-games-to-beat"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+          "category": "games",
+          "source": "GamesIndustry.biz",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-19T18:01:13.241Z",
       "status": "quota",
@@ -2306,39 +2353,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-15T02:00:48.518Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 246,
-      "totalCandidates": 83,
-      "written": [
-        {
-          "title": "Former Claire Redfield Actor Alyson Court Faces Backlash Over Shady Tweet Toward Character's New Resident Evil Veronica Performer",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 14,
-          "slug": "f2485fa4-former-claire-redfield-actor-alyson-court-faces-backlash-ove"
-        },
-        {
-          "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "07a3508e-epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-r"
-        },
-        {
-          "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "cba0fb92-elden-ring-is-finally-participating-in-xbox-disc-to-digital-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-19T18:01:13.241Z"
+  "lastUpdated": "2026-12-19T20:01:12.857Z"
 }
