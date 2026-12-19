@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3193,
+  "totalArticles": 3196,
   "runs": [
+    {
+      "timestamp": "2026-12-19T16:46:21.967Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 224,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "10 Best TV Shows Like Miami Vice",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "8519c123-10-best-tv-shows-like-miami-vice"
+        },
+        {
+          "title": "Who Plays Ron Weasley In HBO's Harry Potter Series? Meet Alastair Stout",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "d9efb123-who-plays-ron-weasley-in-hbos-harry-potter-series-meet-alast"
+        },
+        {
+          "title": "Sand-Crossed Lovers: How ‘Dune: Part 3’ Changed Paul & Chani’s Story",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 12,
+          "slug": "934a98c5-sand-crossed-lovers-how-dune-part-3-changed-paul-chanis-stor"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-19T16:01:14.509Z",
       "status": "success",
@@ -2276,25 +2308,7 @@
       "totalCandidates": 83,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-14T22:00:42.988Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 243,
-      "totalCandidates": 45,
-      "written": [
-        {
-          "title": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 14,
-          "slug": "9924cc84-tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-19T16:01:14.509Z"
+  "lastUpdated": "2026-12-19T16:46:21.967Z"
 }
