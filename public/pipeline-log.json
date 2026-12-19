@@ -2,6 +2,16 @@
   "totalArticles": 3174,
   "runs": [
     {
+      "timestamp": "2026-12-19T04:01:12.824Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 265,
+      "totalCandidates": 42,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-19T02:01:16.129Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2251,25 +2261,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-14T06:00:47.830Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 169,
-      "totalCandidates": 35,
-      "written": [],
-      "rejected": [
-        {
-          "title": "10 Best Detective Shows Streaming On Netflix Right Now",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-19T02:01:16.129Z"
+  "lastUpdated": "2026-12-19T04:01:12.824Z"
 }
