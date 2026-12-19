@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3175,
+  "totalArticles": 3178,
   "runs": [
+    {
+      "timestamp": "2026-12-19T08:01:11.313Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 263,
+      "totalCandidates": 88,
+      "written": [
+        {
+          "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "30501f37-halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-w"
+        },
+        {
+          "title": " The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 13,
+          "slug": "8d665151-the-producer-behind-creggers-resident-evil-film-and-the-dist"
+        },
+        {
+          "title": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 12,
+          "slug": "8f7c5d16-final-fantasy-40th-anniversary-uniqlo-range-officially-annou"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 12,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-19T06:01:13.584Z",
       "status": "quota",
@@ -2184,54 +2224,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-14T10:00:48.346Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 178,
-      "totalCandidates": 17,
-      "written": [
-        {
-          "title": "Toronto Film Critics Association Picks ‘You Can See Everything’ as Best Film of 2026",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "bd46a7e8-toronto-film-critics-association-picks-you-can-see-everythin"
-        },
-        {
-          "title": "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
-          "category": "film",
-          "source": "Variety",
-          "score": 7,
-          "slug": "2f325223-korea-box-office-mystery-thriller-white-blast-holds-off-cray"
-        },
-        {
-          "title": "China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation",
-          "category": "film",
-          "source": "Variety",
-          "score": 7,
-          "slug": "ad3aa733-china-box-office-karry-wangs-concert-tops-chart-ahead-of-les"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Zero A. D.: The Birth of Christ’ Delivers $14M for Angel’s First Box Office No. 1",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 8,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-19T06:01:13.584Z"
+  "lastUpdated": "2026-12-19T08:01:11.313Z"
 }
