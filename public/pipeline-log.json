@@ -2,6 +2,16 @@
   "totalArticles": 3175,
   "runs": [
     {
+      "timestamp": "2026-12-19T06:01:13.584Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 265,
+      "totalCandidates": 88,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-19T04:32:58.539Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2221,47 +2231,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-14T08:00:40.396Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 172,
-      "totalCandidates": 35,
-      "written": [
-        {
-          "title": "Happy Days Spawned Three '80s Animated Spin-Offs That Took The Franchise In Wild Directions",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "slug": "3bce3b10-happy-days-spawned-three-80s-animated-spin-offs-that-took-th"
-        },
-        {
-          "title": "Every New Tyler Perry Title Coming to Netflix in 2027 and Beyond",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 10,
-          "slug": "7010d724-every-new-tyler-perry-title-coming-to-netflix-in-2027-and-be"
-        },
-        {
-          "title": "What's on TV this week: Unaccustomed Earth and Frisco King premiere",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "slug": "26972d6f-whats-on-tv-this-week-unaccustomed-earth-and-frisco-king-pre"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "10 Best Detective Shows Streaming On Netflix Right Now",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-19T04:32:58.539Z"
+  "lastUpdated": "2026-12-19T06:01:13.584Z"
 }
