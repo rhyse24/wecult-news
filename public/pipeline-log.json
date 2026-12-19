@@ -2,6 +2,24 @@
   "totalArticles": 3174,
   "runs": [
     {
+      "timestamp": "2026-12-19T00:01:13.799Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 254,
+      "totalCandidates": 36,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Brad Bird on ‘Ray Gunn’: Why the Movie Cut a Character, and Why He Thinks We Were Cheated of the Future",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-18T23:27:15.790Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2259,17 +2277,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-14T02:00:44.087Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 167,
-      "totalCandidates": 36,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-18T23:27:15.790Z"
+  "lastUpdated": "2026-12-19T00:01:13.799Z"
 }
