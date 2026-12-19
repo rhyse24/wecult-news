@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3187,
+  "totalArticles": 3190,
   "runs": [
+    {
+      "timestamp": "2026-12-19T14:01:13.681Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 240,
+      "totalCandidates": 20,
+      "written": [
+        {
+          "title": "‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "slug": "e236aa12-spaceballs-2-mocks-avengers-doomsday-for-infinity-vision-pos"
+        },
+        {
+          "title": "The DLC-ification of Blockbusters Like Avengers: Doomsday Needs to Stop",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 13,
+          "slug": "b65a9821-the-dlc-ification-of-blockbusters-like-avengers-doomsday-nee"
+        },
+        {
+          "title": "Power Producer Mary Parent on ‘Dune’, ‘Doomsday’ and What She Learned From ‘Digger’",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 8,
+          "slug": "3f24646c-power-producer-mary-parent-on-dune-doomsday-and-what-she-lea"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-19T12:01:12.858Z",
       "status": "success",
@@ -2232,28 +2279,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-14T18:00:44.590Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 232,
-      "totalCandidates": 22,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Lord of the Rings: Hunt for Gollum’ Trailer: Jamie Dornan Is Aragorn, Ian McKellen Back as Gandalf in First Look at Prequel",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-19T12:01:12.858Z"
+  "lastUpdated": "2026-12-19T14:01:13.681Z"
 }
