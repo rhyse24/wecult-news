@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3196,
+  "totalArticles": 3198,
   "runs": [
+    {
+      "timestamp": "2026-12-19T18:01:13.241Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 225,
+      "totalCandidates": 17,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "ef19a22e-avengers-doomsday-gets-b-cinemascore-tying-the-marvels-and-a"
+        },
+        {
+          "title": "Denis Villeneuve’s ‘Dune 3’ Required IMAX Lenses That Didn’t Exist Before the Movie",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "slug": "bfed5831-denis-villeneuves-dune-3-required-imax-lenses-that-didnt-exi"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-19T16:46:21.967Z",
       "status": "success",
@@ -2298,17 +2338,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-15T00:00:42.194Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 236,
-      "totalCandidates": 83,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-19T16:46:21.967Z"
+  "lastUpdated": "2026-12-19T18:01:13.241Z"
 }
