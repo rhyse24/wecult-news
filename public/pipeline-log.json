@@ -2,6 +2,31 @@
   "totalArticles": 3206,
   "runs": [
     {
+      "timestamp": "2026-12-20T06:01:19.988Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 226,
+      "totalCandidates": 86,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+          "category": "games",
+          "source": "GamesIndustry.biz",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-20T04:01:14.999Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2266,47 +2291,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-15T14:01:17.374Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 247,
-      "totalCandidates": 51,
-      "written": [
-        {
-          "title": "Classic Vampire Anime ‘Blood+’ Returns to Netflix After an 11-Year Absence in February 2027",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 11,
-          "slug": "90d8f729-classic-vampire-anime-blood-returns-to-netflix-after-an-11-y"
-        },
-        {
-          "title": "Gundam Manga Artist Kazuhisa Kondō Dies at 67",
-          "category": "tv",
-          "source": "Anime News Network",
-          "score": 11,
-          "slug": "4326f451-gundam-manga-artist-kazuhisa-kond-dies-at-67"
-        },
-        {
-          "title": "Ebony Power 100 Gala to Air on Lionsgate’s Ebony TV Streaming Channel as the Storied Black-Owned Media Brand Rebuilds Original Content",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 9,
-          "slug": "31ff6368-ebony-power-100-gala-to-air-on-lionsgates-ebony-tv-streaming"
-        }
-      ],
-      "rejected": [
-        {
-          "title": " TV Spy — Emily in Paris, The Lowdown, and all the US dramas you can watch on UK services: 19 December-1 January ",
-          "category": "tv",
-          "source": "What to Watch",
-          "score": 13,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T04:01:14.999Z"
+  "lastUpdated": "2026-12-20T06:01:19.988Z"
 }
