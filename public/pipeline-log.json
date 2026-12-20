@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3228,
+  "totalArticles": 3229,
   "runs": [
+    {
+      "timestamp": "2026-12-20T19:51:47.175Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 167,
+      "totalCandidates": 79,
+      "written": [
+        {
+          "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "ba1d1061-gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-20T18:01:12.967Z",
       "status": "success",
@@ -2380,25 +2398,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-16T06:01:15.582Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 274,
-      "totalCandidates": 89,
-      "written": [
-        {
-          "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "9bebdcc9-avenged-sevenfold-frontman-responds-after-slayers-kerry-king"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-20T18:01:12.967Z"
+  "lastUpdated": "2026-12-20T19:51:47.175Z"
 }
