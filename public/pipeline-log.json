@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3232,
+  "totalArticles": 3233,
   "runs": [
+    {
+      "timestamp": "2026-12-20T22:01:27.694Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 164,
+      "totalCandidates": 16,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "b8b63d60-avengers-doomsday-stars-say-russo-brothers-gave-opposing-dir"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-20T20:01:19.942Z",
       "status": "success",
@@ -2341,39 +2374,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T10:01:11.866Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 270,
-      "totalCandidates": 57,
-      "written": [
-        {
-          "title": "The Odyssey, Dune 3, and something called Digger lead Oscars shortlist",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 14,
-          "slug": "72b52831-the-odyssey-dune-3-and-something-called-digger-lead-oscars-s"
-        },
-        {
-          "title": "Who will save the world from Avengers: Doomsday?",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 13,
-          "slug": "882f5158-who-will-save-the-world-from-avengers-doomsday"
-        },
-        {
-          "title": "HBO’s ‘Harry Potter’ Release Will Include American and British Sign Language Versions",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "a99e1d46-hbos-harry-potter-release-will-include-american-and-british-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-20T20:01:19.942Z"
+  "lastUpdated": "2026-12-20T22:01:27.694Z"
 }
