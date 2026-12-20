@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3207,
+  "totalArticles": 3210,
   "runs": [
+    {
+      "timestamp": "2026-12-20T08:01:22.597Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 225,
+      "totalCandidates": 23,
+      "written": [
+        {
+          "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "4fdfcbd8-timothe-chalamets-snl-monologue-crashed-by-michael-b-jordan-"
+        },
+        {
+          "title": "How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
+          "category": "film",
+          "source": "Variety",
+          "score": 11,
+          "slug": "871f86ef-how-dune-3-used-a-pigs-head-to-make-robert-pattinsons-gross-"
+        },
+        {
+          "title": "7 Reasons It’s Hard To Watch Harry Potter Today",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 11,
+          "slug": "5546d9c6-7-reasons-its-hard-to-watch-harry-potter-today"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-20T07:46:05.441Z",
       "status": "quota",
@@ -2223,47 +2277,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-15T18:01:12.053Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 257,
-      "totalCandidates": 83,
-      "written": [
-        {
-          "title": "Street Fighter V is back online after a month of its online functionality being knocked out, with the game available for purchase and online matchmaking once more",
-          "category": "games",
-          "source": "Rock Paper Shotgun",
-          "score": 13,
-          "slug": "61fb8747-street-fighter-v-is-back-online-after-a-month-of-its-online-"
-        },
-        {
-          "title": "A New Halo Movie Is On The Way, But It’s Not What You Think",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "c8a8a85d-a-new-halo-movie-is-on-the-way-but-its-not-what-you-think"
-        },
-        {
-          "title": "The Best Xbox Games Of 2026 According To Metacritic",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "d2e5ab18-the-best-xbox-games-of-2026-according-to-metacritic"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Magic: The Gathering giving Doctor Doom his own card collection for Avengers: Doomsday",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T07:46:05.441Z"
+  "lastUpdated": "2026-12-20T08:01:22.597Z"
 }
