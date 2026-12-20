@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3222,
+  "totalArticles": 3225,
   "runs": [
+    {
+      "timestamp": "2026-12-20T16:01:15.494Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 166,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "Game Of Thrones' Nikolaj Coster-Waldau Starred On A Forgotten Crime Drama Series With A Twist",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "75f2fb5b-game-of-thrones-nikolaj-coster-waldau-starred-on-a-forgotten"
+        },
+        {
+          "title": "Why London From Frisco King Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "d002f1ea-why-london-from-frisco-king-looks-so-familiar"
+        },
+        {
+          "title": "Smallville Was Inspired By An Unmade Pilot For A Batman Series",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "f962cb64-smallville-was-inspired-by-an-unmade-pilot-for-a-batman-seri"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Who Plays Hermione Granger In HBO's Harry Potter Series? Meet Arabella Stanton",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-20T14:11:01.611Z",
       "status": "success",
@@ -2314,17 +2354,7 @@
       "totalCandidates": 91,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T02:04:01.284Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 272,
-      "totalCandidates": 91,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-20T14:11:01.611Z"
+  "lastUpdated": "2026-12-20T16:01:15.494Z"
 }
