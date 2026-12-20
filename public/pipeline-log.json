@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3229,
+  "totalArticles": 3232,
   "runs": [
+    {
+      "timestamp": "2026-12-20T20:01:19.942Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 165,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "This Avengers: Doomsday Star's Failed Fantasy Western Pilot Had A Wild Premise",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "596a9d9f-this-avengers-doomsday-stars-failed-fantasy-western-pilot-ha"
+        },
+        {
+          "title": "Why Arnold Schwarzenegger Never Guest-Starred On Terminator: The Sarah Connor Chronicles",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "d326e6fc-why-arnold-schwarzenegger-never-guest-starred-on-terminator-"
+        },
+        {
+          "title": "‘Marshals’ Star Brecken Merrill Makes Revealing Confession About Playing Tate Dutton",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "slug": "6e59165a-marshals-star-brecken-merrill-makes-revealing-confession-abo"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-20T19:51:47.175Z",
       "status": "quota",
@@ -2341,64 +2373,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T08:01:14.591Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 273,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "ead6c38a-avengers-doomsday-star-robert-downey-jr-issues-dunesday-warn"
-        },
-        {
-          "title": "See ‘I Play Rocky’ Through AnnaSophia Robb’s Lens",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "f7fd0e11-see-i-play-rocky-through-annasophia-robbs-lens"
-        },
-        {
-          "title": "Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "2f0e6083-emily-blunt-told-christopher-nolan-not-to-straightjacket-her"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 15 words (max 12)"
-          ]
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Review: The Avengers Join Half the Characters From the MCU in a Messy but Diverting Piece of Dystopian Fan Service",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Even the Avengers: Doomsday Cast Doesn’t Know How It Ends",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T19:51:47.175Z"
+  "lastUpdated": "2026-12-20T20:01:19.942Z"
 }
