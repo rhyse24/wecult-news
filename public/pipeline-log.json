@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3216,
+  "totalArticles": 3219,
   "runs": [
+    {
+      "timestamp": "2026-12-20T14:01:17.102Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 183,
+      "totalCandidates": 18,
+      "written": [
+        {
+          "title": "‘Dune: Part Three’ China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 14,
+          "slug": "0dd47b75-dune-part-three-china-release-plunged-into-deeper-doubt-as-b"
+        },
+        {
+          "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+          "category": "film",
+          "source": "Variety",
+          "score": 11,
+          "slug": "9e54254c-denis-villeneuve-says-dune-3-has-no-ai-but-he-doesnt-judge-d"
+        },
+        {
+          "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "af50f149-scarlett-johansson-signed-on-for-batman-2-because-shed-been-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Why Doctor Doom's Wife In Avengers: Doomsday Looks So Familiar",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-20T12:01:11.807Z",
       "status": "success",
@@ -2240,36 +2294,7 @@
       "totalCandidates": 91,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T00:01:10.649Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 263,
-      "totalCandidates": 51,
-      "written": [
-        {
-          "title": "7 MCU TV Shows to Watch Before ‘Avengers: Doomsday’",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 15,
-          "slug": "ee311516-7-mcu-tv-shows-to-watch-before-avengers-doomsday"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Love Island USA’s Kayda Bosse Confirms Split From Zach Georgiou After Season 8",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 12,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T12:01:11.807Z"
+  "lastUpdated": "2026-12-20T14:01:17.102Z"
 }
