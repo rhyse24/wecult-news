@@ -2,6 +2,31 @@
   "totalArticles": 3206,
   "runs": [
     {
+      "timestamp": "2026-12-20T04:01:14.999Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 224,
+      "totalCandidates": 86,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+          "category": "games",
+          "source": "GamesIndustry.biz",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-20T02:01:15.216Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2281,47 +2306,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-15T12:01:10.460Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 239,
-      "totalCandidates": 76,
-      "written": [
-        {
-          "title": "First Avengers: Doomsday reactions praise darkest MCU movie yet & RDJ’s “frightening” villain",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 15,
-          "slug": "9a24e875-first-avengers-doomsday-reactions-praise-darkest-mcu-movie-y"
-        },
-        {
-          "title": "Fortnite Winterfest 2026 release countdown: Exact release date and time",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 14,
-          "slug": "1d6247c6-fortnite-winterfest-2026-release-countdown-exact-release-dat"
-        },
-        {
-          "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 12,
-          "slug": "6d0cda31-final-fantasy-7-revelation-specs-reveal-the-game-needs-250gb"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T02:01:15.216Z"
+  "lastUpdated": "2026-12-20T04:01:14.999Z"
 }
