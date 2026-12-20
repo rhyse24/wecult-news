@@ -2,6 +2,16 @@
   "totalArticles": 3233,
   "runs": [
     {
+      "timestamp": "2026-12-20T23:12:04.288Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 168,
+      "totalCandidates": 34,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-20T22:01:27.694Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2342,39 +2352,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-16T12:01:11.483Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 269,
-      "totalCandidates": 31,
-      "written": [
-        {
-          "title": "Karōshi Trailer: Corporate Cyberpunk Corruption… With Samurai",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 14,
-          "slug": "a6403044-karshi-trailer-corporate-cyberpunk-corruption-with-samurai"
-        },
-        {
-          "title": "The Future of Star Trek Is Reportedly in HBO’s Hands",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 12,
-          "slug": "17b9872f-the-future-of-star-trek-is-reportedly-in-hbos-hands"
-        },
-        {
-          "title": "Reading The Wheel of Time: Making the Case for Emotions in Towers of Midnight (Part 19)",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 10,
-          "slug": "648f241e-reading-the-wheel-of-time-making-the-case-for-emotions-in-to"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-20T22:01:27.694Z"
+  "lastUpdated": "2026-12-20T23:12:04.288Z"
 }
