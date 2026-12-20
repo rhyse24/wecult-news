@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3225,
+  "totalArticles": 3228,
   "runs": [
+    {
+      "timestamp": "2026-12-20T18:01:12.967Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 167,
+      "totalCandidates": 15,
+      "written": [
+        {
+          "title": "When Did Movies Get So Long: Epic-Length Movies for Holiday Viewing",
+          "category": "film",
+          "source": "RogerEbert",
+          "score": 12,
+          "slug": "edb61092-when-did-movies-get-so-long-epic-length-movies-for-holiday-v"
+        },
+        {
+          "title": "Why Doctor Doom's Wife In Avengers: Doomsday Looks So Familiar",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "slug": "4587b4e1-why-doctor-dooms-wife-in-avengers-doomsday-looks-so-familiar"
+        },
+        {
+          "title": "The Question Marvel Must Ask Itself Now",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 7,
+          "slug": "e2268047-the-question-marvel-must-ask-itself-now"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Dune: Part Three vs. the Book: What Are the Differences?",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-20T16:01:15.494Z",
       "status": "success",
@@ -2344,17 +2398,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T04:01:15.556Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 274,
-      "totalCandidates": 91,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-20T16:01:15.494Z"
+  "lastUpdated": "2026-12-20T18:01:12.967Z"
 }
