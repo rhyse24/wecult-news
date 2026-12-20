@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3213,
+  "totalArticles": 3216,
   "runs": [
+    {
+      "timestamp": "2026-12-20T12:01:11.807Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 199,
+      "totalCandidates": 7,
+      "written": [
+        {
+          "title": "Avengers: Doomsday Is Nasty, Brutish, and Punishingly Long",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 14,
+          "slug": "9954d993-avengers-doomsday-is-nasty-brutish-and-punishingly-long"
+        },
+        {
+          "title": "Book Review: ‘The City Without Jews,’ by Douglas Smith",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 7,
+          "slug": "5f842453-book-review-the-city-without-jews-by-douglas-smith"
+        },
+        {
+          "title": "An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 4,
+          "slug": "7cbafdfc-an-animated-adaptation-of-violet-thistlewaite-is-not-a-villa"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-20T10:01:16.249Z",
       "status": "success",
@@ -2237,54 +2269,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-15T22:01:13.731Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 268,
-      "totalCandidates": 30,
-      "written": [
-        {
-          "title": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "6979bf33-gambling-site-suspends-avengers-doomsday-prop-bets-after-pot"
-        },
-        {
-          "title": "Winston Duke Teases M'Baku's Secret Weapon in 'Avengers: Doomsday'",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 15,
-          "slug": "91eb70d1-winston-duke-teases-mbakus-secret-weapon-in-avengers-doomsda"
-        },
-        {
-          "title": "Avengers: Doomsday Has a Hidden Reference to the Darkest Fantastic Four Story",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "slug": "e8f0a682-avengers-doomsday-has-a-hidden-reference-to-the-darkest-fant"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Oscar Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List)",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "'Avengers: Doomsday' Has a Scene So Powerful, One Star Wants to Reshoot an Entire Marvel Movie",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T10:01:16.249Z"
+  "lastUpdated": "2026-12-20T12:01:11.807Z"
 }
