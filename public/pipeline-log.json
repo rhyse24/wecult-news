@@ -2,6 +2,16 @@
   "totalArticles": 3233,
   "runs": [
     {
+      "timestamp": "2026-12-21T00:01:28.721Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 156,
+      "totalCandidates": 25,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-20T23:12:04.288Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2305,54 +2315,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T14:01:16.745Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 271,
-      "totalCandidates": 25,
-      "written": [
-        {
-          "title": "‘Give Me Some Sugah’ Review: Taraji P. Henson’s Personality Powers a Netflix Confection of Faith, Family and Flour",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "c7e2193f-give-me-some-sugah-review-taraji-p-hensons-personality-power"
-        },
-        {
-          "title": "Cannes Grand Prix Winner Andrey Zvyagintsev Gets Complete Retrospective at New York’s Metrograph (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "4603be3a-cannes-grand-prix-winner-andrey-zvyagintsev-gets-complete-re"
-        },
-        {
-          "title": "Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel ‘Angel and Samurai,’ Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "e4802726-marilyn-monroe-meets-kurosawa-akira-in-endo-tomuya-novel-ang"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Avengers: Doomsday Review – Doom Brings Multiversal Cure to MCU",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Even the Avengers: Doomsday Cast Doesn’t Know How It Ends",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T23:12:04.288Z"
+  "lastUpdated": "2026-12-21T00:01:28.721Z"
 }
