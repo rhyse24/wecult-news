@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3235,
+  "totalArticles": 3238,
   "runs": [
+    {
+      "timestamp": "2026-12-21T06:01:21.491Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 168,
+      "totalCandidates": 82,
+      "written": [
+        {
+          "title": "Dune: Part Three review—The pinnacle of sci-fi aesthetics, but that’s not enough to carry a 150-minute movie",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 16,
+          "slug": "d848060c-dune-part-three-reviewthe-pinnacle-of-sci-fi-aesthetics-but-"
+        },
+        {
+          "title": " The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 11,
+          "slug": "d12a8cba-the-witcher-4s-director-says-there-are-clues-about-the-new-l"
+        },
+        {
+          "title": "BioShock creator loves how GTA 6 actually feels next-gen: ‘If you don’t take risks, then the consumer doesn’t care’",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 11,
+          "slug": "090be2dc-bioshock-creator-loves-how-gta-6-actually-feels-next-gen-if-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-21T04:48:30.122Z",
       "status": "quota",
@@ -2245,40 +2285,7 @@
       "totalCandidates": 52,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T20:01:14.488Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 276,
-      "totalCandidates": 83,
-      "written": [
-        {
-          "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 14,
-          "slug": "2d3b13cc-epic-games-cco-says-grand-theft-auto-6s-features-are-not-out"
-        },
-        {
-          "title": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "9803eea4-fortnite-gets-uncanny-new-paul-atreides-skin-to-celebrate-du"
-        }
-      ],
-      "rejected": [
-        {
-          "title": " During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out' ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 18,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-21T04:48:30.122Z"
+  "lastUpdated": "2026-12-21T06:01:21.491Z"
 }
