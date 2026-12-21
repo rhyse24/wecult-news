@@ -2,6 +2,31 @@
   "totalArticles": 3235,
   "runs": [
     {
+      "timestamp": "2026-12-21T04:48:30.122Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 168,
+      "totalCandidates": 82,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Dune: Part Three review—The pinnacle of sci-fi aesthetics, but that’s not enough to carry a 150-minute movie",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 16,
+          "reason": "hallucination_guard"
+        },
+        {
+          "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-21T04:01:17.851Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2253,32 +2278,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-16T18:01:31.128Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 269,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "0c6b4580-avengers-doomsday-negative-reviews-raise-concerns-from-wall-"
-        },
-        {
-          "title": "Ahead of ‘Avengers: Doomsday,’ Pharrell’s Joopiter Is Betting Big on Comics Memorabilia",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "slug": "d3caaaf8-ahead-of-avengers-doomsday-pharrells-joopiter-is-betting-big"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T04:01:17.851Z"
+  "lastUpdated": "2026-12-21T04:48:30.122Z"
 }
