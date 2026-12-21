@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3244,
+  "totalArticles": 3247,
   "runs": [
+    {
+      "timestamp": "2026-12-21T12:01:19.157Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 178,
+      "totalCandidates": 13,
+      "written": [
+        {
+          "title": "📚 The growing analog economy",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 12,
+          "slug": "71efd865-the-growing-analog-economy"
+        },
+        {
+          "title": "A Short History of Feminist Biography",
+          "category": "books",
+          "source": "Literary Hub",
+          "score": 10,
+          "slug": "82714d20-a-short-history-of-feminist-biography"
+        },
+        {
+          "title": "The Absent Woman by Eve Sneider review – who was Janet Malcolm?",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 8,
+          "slug": "dade3616-the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-21T10:01:18.239Z",
       "status": "success",
@@ -2330,25 +2362,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T00:01:10.376Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 263,
-      "totalCandidates": 45,
-      "written": [
-        {
-          "title": "5 Biggest Reveals In Your Friendly Neighborhood Spider-Man's Season 2 Trailer",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 19,
-          "slug": "9165b99e-5-biggest-reveals-in-your-friendly-neighborhood-spider-mans-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T10:01:18.239Z"
+  "lastUpdated": "2026-12-21T12:01:19.157Z"
 }
