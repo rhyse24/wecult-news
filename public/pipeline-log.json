@@ -1,6 +1,49 @@
 {
-  "totalArticles": 3241,
+  "totalArticles": 3244,
   "runs": [
+    {
+      "timestamp": "2026-12-21T10:01:18.239Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 166,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 15,
+          "slug": "8db788b9-harry-potter-actor-janet-mcteer-says-shes-deeply-supportive-"
+        },
+        {
+          "title": "Kevin Feige has mapped out Marvel Studios through 2042",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 9,
+          "slug": "36f0f100-kevin-feige-has-mapped-out-marvel-studios-through-2042"
+        },
+        {
+          "title": "Denis Villeneuve isn't interested in adapting any more Dune books, thank you very much",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 9,
+          "slug": "35b0a7a7-denis-villeneuve-isnt-interested-in-adapting-any-more-dune-b"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-21T08:01:12.266Z",
       "status": "success",
@@ -2305,17 +2348,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-16T22:57:16.233Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 272,
-      "totalCandidates": 53,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T08:01:12.266Z"
+  "lastUpdated": "2026-12-21T10:01:18.239Z"
 }
