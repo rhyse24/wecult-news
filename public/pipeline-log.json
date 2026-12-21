@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3247,
+  "totalArticles": 3250,
   "runs": [
+    {
+      "timestamp": "2026-12-21T14:01:16.018Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 194,
+      "totalCandidates": 21,
+      "written": [
+        {
+          "title": "'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 15,
+          "slug": "663c88b6-avengers-doomsday-just-set-up-7-unexpected-secret-wars-myste"
+        },
+        {
+          "title": "‘Squid Game’ Star Lee Jung-jae’s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "6189b539-squid-game-star-lee-jung-jaes-artist-company-teams-with-form"
+        },
+        {
+          "title": "10 Characters in 'Avengers: Doomsday' Who Were Wasted",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "slug": "9c380645-10-characters-in-avengers-doomsday-who-were-wasted"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Dune: Part Three vs. the Book: What Are the Differences?",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-21T12:01:19.157Z",
       "status": "success",
@@ -2329,40 +2376,7 @@
       "totalCandidates": 53,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-17T02:01:16.362Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 261,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "553f3148-avengers-doomsday-sinks-to-mcus-lowest-rotten-tomatoes-score"
-        },
-        {
-          "title": "Dune: Part Three Editor Joe Walker on Editing for IMAX, Denis Villeneuve’s Fearlessness, and Seeking Clarity",
-          "category": "film",
-          "source": "The Film Stage",
-          "score": 15,
-          "slug": "a3886504-dune-part-three-editor-joe-walker-on-editing-for-imax-denis-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "7 Most Exciting Upcoming Sci-Fi Movies Based on Books",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 18,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-21T12:01:19.157Z"
+  "lastUpdated": "2026-12-21T14:01:16.018Z"
 }
