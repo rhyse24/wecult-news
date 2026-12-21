@@ -1,6 +1,31 @@
 {
-  "totalArticles": 3256,
+  "totalArticles": 3258,
   "runs": [
+    {
+      "timestamp": "2026-12-21T18:01:13.265Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 212,
+      "totalCandidates": 20,
+      "written": [
+        {
+          "title": "Dune: Part Three’s Co-Writer Crafted a Sci-Fi Comic That Matches It In Scale",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 17,
+          "slug": "53809e95-dune-part-threes-co-writer-crafted-a-sci-fi-comic-that-match"
+        },
+        {
+          "title": "‘Dune 3’ Cinematographer Linus Sandgren on Why the 15-Minute Opening Battle Took Two Weeks to Shoot and Used Concert Screens the Size of Three Football Fields",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "bf3f8153-dune-3-cinematographer-linus-sandgren-on-why-the-15-minute-o"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-21T16:01:17.137Z",
       "status": "success",
@@ -2416,33 +2441,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-17T06:01:13.475Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 269,
-      "totalCandidates": 53,
-      "written": [
-        {
-          "title": "You'll have to shell out for Infinity Vision to see Avengers: Doomsday's post-credits scene",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 15,
-          "slug": "d3ec6dd3-youll-have-to-shell-out-for-infinity-vision-to-see-avengers-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-          "category": "tv",
-          "source": "Guardian TV",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-21T16:01:17.137Z"
+  "lastUpdated": "2026-12-21T18:01:13.265Z"
 }
