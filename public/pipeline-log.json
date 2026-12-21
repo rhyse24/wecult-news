@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3250,
+  "totalArticles": 3253,
   "runs": [
+    {
+      "timestamp": "2026-12-21T14:40:15.496Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 184,
+      "totalCandidates": 84,
+      "written": [
+        {
+          "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 18,
+          "slug": "e665d62c-fortnite-characters-are-dominating-the-box-office-thanks-to-"
+        },
+        {
+          "title": "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 14,
+          "slug": "2ce833e0-gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-h"
+        },
+        {
+          "title": "Tim Sweeney Defends Decision to Ban People From Using Fortnite Content to Train AI Models, Amid 'Hypocrite' Claims",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "4555a825-tim-sweeney-defends-decision-to-ban-people-from-using-fortni"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-21T14:01:16.018Z",
       "status": "success",
@@ -2366,17 +2398,7 @@
       "totalCandidates": 47,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-17T04:01:11.543Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 268,
-      "totalCandidates": 53,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T14:01:16.018Z"
+  "lastUpdated": "2026-12-21T14:40:15.496Z"
 }
