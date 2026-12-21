@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3253,
+  "totalArticles": 3256,
   "runs": [
+    {
+      "timestamp": "2026-12-21T16:01:17.137Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 203,
+      "totalCandidates": 41,
+      "written": [
+        {
+          "title": "What’s Coming to Netflix This Week – December 21 to 27, 2026",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "slug": "26702754-whats-coming-to-netflix-this-week-december-21-to-27-2026"
+        },
+        {
+          "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 11,
+          "slug": "88630ce1-the-gilded-age-bosses-on-why-oscar-and-enid-wouldnt-adopt-ma"
+        },
+        {
+          "title": "‘The Gilded Age’: Why Marian & Larry’s Wedding Wasn’t Shown",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "slug": "667f403f-the-gilded-age-why-marian-larrys-wedding-wasnt-shown"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Why Avery From Frisco King Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Before Star Wars, Mark Hamill Starred In A Forgotten '70s Western Sitcom With Gary Busey",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Lance Henriksen, Millennium And Aliens Actor, Dead At 86",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-21T14:40:15.496Z",
       "status": "success",
@@ -2388,17 +2442,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T05:14:20.239Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 261,
-      "totalCandidates": 47,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T14:40:15.496Z"
+  "lastUpdated": "2026-12-21T16:01:17.137Z"
 }
