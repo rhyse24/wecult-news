@@ -2,6 +2,16 @@
   "totalArticles": 3233,
   "runs": [
     {
+      "timestamp": "2026-12-21T02:01:13.566Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 170,
+      "totalCandidates": 33,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-21T00:01:28.721Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2283,39 +2293,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-16T15:11:20.315Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 268,
-      "totalCandidates": 87,
-      "written": [
-        {
-          "title": "These Avengers: Doomsday Reviews Are Brutal, And I Can’t Wait To See This Mess For Myself",
-          "category": "games",
-          "source": "Kotaku",
-          "score": 14,
-          "slug": "062e2e40-these-avengers-doomsday-reviews-are-brutal-and-i-cant-wait-t"
-        },
-        {
-          "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "4843b236-rockstar-releases-gta-6s-nsfw-real-dimez-song-with-a-fun-eas"
-        },
-        {
-          "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "6519f825-missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T00:01:28.721Z"
+  "lastUpdated": "2026-12-21T02:01:13.566Z"
 }
