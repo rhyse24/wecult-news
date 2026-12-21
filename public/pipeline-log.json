@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3258,
+  "totalArticles": 3261,
   "runs": [
+    {
+      "timestamp": "2026-12-21T20:01:14.265Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 224,
+      "totalCandidates": 80,
+      "written": [
+        {
+          "title": "Save $15 Off The Legend of Zelda: Ocarina of Time for Switch 2 With Delivery Before Christmas",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "e8e52cf7-save-15-off-the-legend-of-zelda-ocarina-of-time-for-switch-2"
+        },
+        {
+          "title": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "301c397c-gta-6-where-to-find-those-gray-sweatpants-for-jason"
+        },
+        {
+          "title": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "894e0f8b-doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-ide"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Dune: Part Three Feels Neutered And Is Worse For It",
+          "category": "games",
+          "source": "Kotaku",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-21T18:01:13.265Z",
       "status": "quota",
@@ -2409,39 +2449,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T08:01:23.650Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 267,
-      "totalCandidates": 80,
-      "written": [
-        {
-          "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 15,
-          "slug": "17568b15-mega-man-dual-override-gets-april-23-2027-release-date"
-        },
-        {
-          "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 11,
-          "slug": "d4072bde-halo-studios-boss-pierre-hintze-exits-developer-amid-franchi"
-        },
-        {
-          "title": "The Real Reason Out-Of-Touch Corporate Leaders Think AI Can Make GTA 6 ",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 11,
-          "slug": "8e6a8d01-the-real-reason-out-of-touch-corporate-leaders-think-ai-can-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T18:01:13.265Z"
+  "lastUpdated": "2026-12-21T20:01:14.265Z"
 }
