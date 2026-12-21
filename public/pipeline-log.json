@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3261,
+  "totalArticles": 3262,
   "runs": [
+    {
+      "timestamp": "2026-12-21T22:00:34.945Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 227,
+      "totalCandidates": 46,
+      "written": [
+        {
+          "title": "Spoiler Space: Doctor Doom is right, and Avengers: Doomsday was broken from the start",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 17,
+          "slug": "dd2f6a4f-spoiler-space-doctor-doom-is-right-and-avengers-doomsday-was"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-21T20:01:14.265Z",
       "status": "success",
@@ -2409,47 +2427,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-17T10:01:13.924Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 258,
-      "totalCandidates": 29,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "slug": "63899df6-avengers-doomsday-director-says-its-not-a-safe-movie-and-was"
-        },
-        {
-          "title": "Timothée Chalamet Reveals a Deleted ‘Dune’ Scene Featuring 3 of Hollywood’s Biggest Stars",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "slug": "e307cf68-timothe-chalamet-reveals-a-deleted-dune-scene-featuring-3-of"
-        },
-        {
-          "title": "Avengers: Doomsday Review – Doom Brings Multiversal Cure to MCU",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 11,
-          "slug": "a8d41584-avengers-doomsday-review-doom-brings-multiversal-cure-to-mcu"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "7 Most Exciting Upcoming Sci-Fi Movies Based on Books",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 15,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-21T20:01:14.265Z"
+  "lastUpdated": "2026-12-21T22:00:34.945Z"
 }
