@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3281,
+  "totalArticles": 3283,
   "runs": [
+    {
+      "timestamp": "2026-12-22T22:00:55.447Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 259,
+      "totalCandidates": 50,
+      "written": [
+        {
+          "title": "How ‘Harry Potter’ Director Mark Mylod Is Navigating One of the Biggest Jobs in TV History",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 16,
+          "slug": "074889b1-how-harry-potter-director-mark-mylod-is-navigating-one-of-th"
+        },
+        {
+          "title": "Tom Holland says test screenings led to \"horrendous\" new cut of Spider-Man: Brand New Day",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 15,
+          "slug": "607d0541-tom-holland-says-test-screenings-led-to-horrendous-new-cut-o"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Why Minerva McGonagall From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Avengers: Doomsday was a mess, but what was its biggest wasted opportunity?",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-22T21:17:31.369Z",
       "status": "quota",
@@ -2260,54 +2307,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-18T10:01:19.885Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 251,
-      "totalCandidates": 49,
-      "written": [
-        {
-          "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 10,
-          "slug": "d9e68f05-eddie-murphy-drama-series-the-chairman-ordered-at-peacock-gu"
-        },
-        {
-          "title": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 9,
-          "slug": "61d4d25e-how-netflixs-unaccustomed-earth-puts-jhumpa-lahiris-characte"
-        },
-        {
-          "title": "Netflix Is Testing Instantly Playable Mini-Games on Mobile",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 8,
-          "slug": "5795037e-netflix-is-testing-instantly-playable-mini-games-on-mobile"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Ted: The Animated Series Bosses Talk Bringing Matty And Susan Into The Present Day — And Whether We'll See Lori Or Blaire",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Black Doves’ Season 3 Eyes Spring 2027 Filming Start, Pushing Netflix Release to 2028",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T21:17:31.369Z"
+  "lastUpdated": "2026-12-22T22:00:55.447Z"
 }
