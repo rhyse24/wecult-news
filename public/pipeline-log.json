@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3265,
+  "totalArticles": 3268,
   "runs": [
+    {
+      "timestamp": "2026-12-22T10:00:55.978Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 232,
+      "totalCandidates": 49,
+      "written": [
+        {
+          "title": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "475b8e86-lee-byung-huns-the-americans-reimagining-the-koreans-park-se"
+        },
+        {
+          "title": "Easter Eggs, Hidden Details, and Homages in Brad Bird’s ‘Ray Gunn’ on Netflix",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "slug": "112684e6-easter-eggs-hidden-details-and-homages-in-brad-birds-ray-gun"
+        },
+        {
+          "title": "Daniel Radcliffe offers emphatic \"No. No. No. I’m good. I’m good\" to reprising Harry Potter",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "slug": "0334f4c6-daniel-radcliffe-offers-emphatic-no-no-no-im-good-im-good-to"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-22T08:00:59.280Z",
       "status": "success",
@@ -2289,39 +2321,7 @@
       "totalCandidates": 55,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-17T22:01:15.187Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 262,
-      "totalCandidates": 90,
-      "written": [
-        {
-          "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 18,
-          "slug": "5bd77601-after-resident-evils-huge-success-its-producers-next-gaming-"
-        },
-        {
-          "title": "An Outlast film is in the works with Resident Evil producer joining the project",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 18,
-          "slug": "59b7ce3b-an-outlast-film-is-in-the-works-with-resident-evil-producer-"
-        },
-        {
-          "title": "The 11 biggest games industry stories of 2026 | Year in Review",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 15,
-          "slug": "fbb49999-the-11-biggest-games-industry-stories-of-2026-year-in-review"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-22T08:00:59.280Z"
+  "lastUpdated": "2026-12-22T10:00:55.978Z"
 }
