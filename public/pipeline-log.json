@@ -2,6 +2,16 @@
   "totalArticles": 3262,
   "runs": [
     {
+      "timestamp": "2026-12-22T00:00:48.490Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 220,
+      "totalCandidates": 26,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-21T22:52:59.813Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2373,39 +2383,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T12:40:14.028Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 254,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "What Is the Threshold for Falling in Love?",
-          "category": "books",
-          "source": "Electric Literature",
-          "score": 10,
-          "slug": "2a50374a-what-is-the-threshold-for-falling-in-love"
-        },
-        {
-          "title": "Adam Scott Will Voice the Droid You’re Looking For in Star Wars: Starfighter",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 10,
-          "slug": "066653b3-adam-scott-will-voice-the-droid-youre-looking-for-in-star-wa"
-        },
-        {
-          "title": "Complete the Quest: Short SFF Reads to Meet Your 2026 Reading Goal",
-          "category": "books",
-          "source": "Book Riot",
-          "score": 10,
-          "slug": "cfd0a5df-complete-the-quest-short-sff-reads-to-meet-your-2026-reading"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-21T22:52:59.813Z"
+  "lastUpdated": "2026-12-22T00:00:48.490Z"
 }
