@@ -2,6 +2,16 @@
   "totalArticles": 3262,
   "runs": [
     {
+      "timestamp": "2026-12-22T04:00:35.187Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 230,
+      "totalCandidates": 25,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-22T02:00:33.995Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2311,50 +2321,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T16:01:09.490Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 252,
-      "totalCandidates": 86,
-      "written": [
-        {
-          "title": "GTA 6 US Sales Performance Revealed, PS5 and Xbox Series X and S Boost Confirmed",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "64bab63e-gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-an"
-        },
-        {
-          "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "ff289177-sit-tight-for-the-official-pc-version-nexus-mods-calls-for-p"
-        },
-        {
-          "title": "Sony Has A Surprisingly Disgusting Way Of Making Sure PS5 Consoles Work",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "87deaba5-sony-has-a-surprisingly-disgusting-way-of-making-sure-ps5-co"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Fortnite leak reveals Lord of the Rings crossover with Sauron boss & One Ring weapon",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 14,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 16 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T02:00:33.995Z"
+  "lastUpdated": "2026-12-22T04:00:35.187Z"
 }
