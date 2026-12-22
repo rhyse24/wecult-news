@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3271,
+  "totalArticles": 3274,
   "runs": [
+    {
+      "timestamp": "2026-12-22T14:00:50.705Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 249,
+      "totalCandidates": 25,
+      "written": [
+        {
+          "title": "‘Harry Potter’ Movies Graphics Duo MinaLima Launching Their Own Original IP ‘An Owl Called Maxwell’ (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "slug": "652b59d6-harry-potter-movies-graphics-duo-minalima-launching-their-ow"
+        },
+        {
+          "title": "‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "b2cf2d25-jumanji-open-world-review-the-fifth-jumanji-movie-replays-th"
+        },
+        {
+          "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "slug": "3ecb76d7-new-york-theater-employee-reveals-himself-as-the-brainchild-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-22T12:00:54.700Z",
       "status": "success",
@@ -2333,25 +2365,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-18T00:01:16.555Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 253,
-      "totalCandidates": 48,
-      "written": [
-        {
-          "title": "Marshals First Look: Jefferson White's Jimmy Arrives — EP Explains What To Expect From The Yellowstone Favorite",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "69e8978b-marshals-first-look-jefferson-whites-jimmy-arrives-ep-explai"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-22T12:00:54.700Z"
+  "lastUpdated": "2026-12-22T14:00:50.705Z"
 }
