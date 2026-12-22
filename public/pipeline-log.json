@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3280,
+  "totalArticles": 3281,
   "runs": [
+    {
+      "timestamp": "2026-12-22T21:17:31.369Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 257,
+      "totalCandidates": 87,
+      "written": [
+        {
+          "title": "The Legend of The Legend of Zelda’s Terrible ’80s Commercials",
+          "category": "games",
+          "source": "Den of Geek Games",
+          "score": 16,
+          "slug": "bdbf36e4-the-legend-of-the-legend-of-zeldas-terrible-80s-commercials"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-22T20:00:56.663Z",
       "status": "quota",
@@ -2289,61 +2307,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-18T08:01:07.374Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 256,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "'Avengers: Doomsday' Officially Marks a Major Turning Point for the MCU’s Black Panther",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 15,
-          "slug": "b076d122-avengers-doomsday-officially-marks-a-major-turning-point-for"
-        },
-        {
-          "title": "Zendaya's Dune: Part Three Best Actress Awards Campaign Is Category Fraud",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "slug": "0ad43cb0-zendayas-dune-part-three-best-actress-awards-campaign-is-cat"
-        },
-        {
-          "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "71eb16ba-golden-eve-moves-to-bigger-room-as-al-pacino-carol-burnett-a"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Avengers: Doomsday Post-Credits Scene Explained",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T20:00:56.663Z"
+  "lastUpdated": "2026-12-22T21:17:31.369Z"
 }
