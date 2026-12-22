@@ -2,6 +2,16 @@
   "totalArticles": 3280,
   "runs": [
     {
+      "timestamp": "2026-12-22T20:00:56.663Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 256,
+      "totalCandidates": 86,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-22T18:00:54.887Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2333,33 +2343,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-18T06:01:28.700Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 249,
-      "totalCandidates": 89,
-      "written": [
-        {
-          "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 11,
-          "slug": "defd54d7-rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The 6 Longest Video Games To Beat",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 14,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T18:00:54.887Z"
+  "lastUpdated": "2026-12-22T20:00:56.663Z"
 }
