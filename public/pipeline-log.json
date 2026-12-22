@@ -2,6 +2,31 @@
   "totalArticles": 3262,
   "runs": [
     {
+      "timestamp": "2026-12-22T06:00:54.283Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 230,
+      "totalCandidates": 28,
+      "written": [],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "3 Best Movies on Prime Video This Week (Dec 21-25)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 16,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-22T04:00:35.187Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2295,33 +2320,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T18:01:13.362Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 255,
-      "totalCandidates": 45,
-      "written": [
-        {
-          "title": "The Game Awards Hit Record 205 Million Global Livestreams",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "f4a77dc6-the-game-awards-hit-record-205-million-global-livestreams"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Quiztopia’ Review: Netflix Japan’s Answer to ‘Squid Game’ Is a Thrilling Death Game Dystopia",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T04:00:35.187Z"
+  "lastUpdated": "2026-12-22T06:00:54.283Z"
 }
