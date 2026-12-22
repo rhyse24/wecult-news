@@ -2,6 +2,24 @@
   "totalArticles": 3262,
   "runs": [
     {
+      "timestamp": "2026-12-22T02:00:33.995Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 229,
+      "totalCandidates": 26,
+      "written": [],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusively",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-22T00:00:48.490Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2336,54 +2354,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-17T14:01:13.781Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 250,
-      "totalCandidates": 27,
-      "written": [
-        {
-          "title": "7 Most Exciting Upcoming Sci-Fi Movies Based on Books",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 15,
-          "slug": "7a4ea500-7-most-exciting-upcoming-sci-fi-movies-based-on-books"
-        },
-        {
-          "title": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "891820d8-denis-villeneuve-says-robert-pattinson-will-be-a-rock-star-j"
-        },
-        {
-          "title": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
-          "category": "film",
-          "source": "Variety",
-          "score": 11,
-          "slug": "5e1fffc0-the-odyssey-and-the-invite-lead-london-critics-circle-film-a"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Avengers: Doomsday - 20 Easter Eggs & References You Missed",
-          "category": "film",
-          "source": "WhatCulture Film",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Hunger Games Director Reveals Suzanne Collins Secretly Vetoed a Major Scene Years Before ‘Sunrise on the Reaping’",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T00:00:48.490Z"
+  "lastUpdated": "2026-12-22T02:00:33.995Z"
 }
