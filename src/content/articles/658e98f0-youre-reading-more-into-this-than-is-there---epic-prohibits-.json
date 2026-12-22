@@ -1,0 +1,33 @@
+{
+  "id": "658e98f0-youre-reading-more-into-this-than-is-there---epic-prohibits-",
+  "slug": "658e98f0-youre-reading-more-into-this-than-is-there---epic-prohibits-",
+  "category": "games",
+  "author": "WeCult Editorial",
+  "source_name": "Eurogamer",
+  "source_url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+  "original_title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+  "published_at": "2026-12-22T12:03:14.900Z",
+  "source_published_at": "2026-12-22T11:07:10.000Z",
+  "fetched_at": "2026-12-22T12:03:14.900Z",
+  "summary_en": "Epic Games is drawing a line in the digital sand, prohibiting the use of its game content for AI training. This move impacts popular titles like Fortnite and Fall Guys, sparking debate among players and developers alike.",
+  "ai_analysis": "Epic's stance highlights the complex legal and ethical landscape of AI training data, especially when it involves user-generated content and licensed intellectual property.",
+  "story_type": "other",
+  "article_type": "other",
+  "translations": {
+    "en": {
+      "title": "Epic Games Bans AI Training on Fortnite, But What Does It Mean?",
+      "summary": "Epic Games is drawing a line in the digital sand, prohibiting the use of its game content for AI training. This move impacts popular titles like Fortnite and Fall Guys, sparking debate among players and developers alike.",
+      "body": "## Epic's AI Stance Explained\n\n**Epic Games**, the powerhouse behind **Fortnite**, **Rocket League**, and **Fall Guys**, has updated its terms of service to explicitly forbid the use of its game code and content for training generative AI programs. This prohibition, which took effect on January 21, 2027, and was last updated on December 13, 2026, means that players and content creators can no longer feed assets from these beloved games into AI models. The updated terms are clear: users are barred from using extracted code or content as training input for any Generative AI Program, or as prompt-based input where the AI trains on such data.\n\nThis isn't entirely a new development, as similar clauses have been present in Epic's terms for some time. However, the recent email notifications to players have brought renewed attention to the policy. **Tim Sweeney**, Epic's CEO, has been vocal about his enthusiasm for AI technology, but he explains that **Fortnite** presents a unique case. He notes that the game is a complex amalgamation of Epic's proprietary work, third-party intellectual property (including outfits, emotes, and music), and content created by the **Fortnite** community. This intricate mix, he argues, necessitates the prohibition to protect various rights holders.\n\n## What This Means for the Community\n\nFor the millions of players who engage with **Fortnite** and **Fall Guys** daily, this update primarily affects those who might have been experimenting with AI tools to generate new content based on game assets or to analyze game mechanics. While Epic's own AI initiatives are well-documented, this specific restriction underscores a growing trend among major content creators to safeguard their intellectual property in the rapidly evolving AI landscape. The concern is that AI models trained on copyrighted material without permission could lead to unauthorized derivatives or dilute the value of original creations.\n\nFans have reacted with a mix of understanding and concern. Some appreciate Epic's effort to protect its creative ecosystem, while others wonder about the future of AI-assisted game development and fan-made content. The clarity provided by Epic aims to prevent ambiguity, ensuring that the vast creative output within their games is not inadvertently used to train AI systems that could potentially compete with or infringe upon the original work.\n\n## Looking Ahead\n\nWith the new terms now in full effect, the gaming and AI communities will be watching closely to see how this policy is enforced and whether other major game developers adopt similar restrictions. The ongoing dialogue between innovation and intellectual property protection will undoubtedly continue to shape the future of digital entertainment and artificial intelligence. Details on specific enforcement actions have not yet been announced."
+    },
+    "tr": null,
+    "es": null
+  },
+  "content_raw": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them. Read more",
+  "tags": [
+    "games",
+    "epic",
+    "fortnite"
+  ],
+  "image_url": "/article-images/658e98f0.avif",
+  "trending_score": 12
+}
