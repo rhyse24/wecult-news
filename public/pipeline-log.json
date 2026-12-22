@@ -1,6 +1,31 @@
 {
-  "totalArticles": 3277,
+  "totalArticles": 3279,
   "runs": [
+    {
+      "timestamp": "2026-12-22T16:01:16.976Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 241,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the Secret Wars Comics",
+          "category": "books",
+          "source": "Reactor Mag",
+          "score": 12,
+          "slug": "3d713531-kevin-feiges-plans-for-a-streamlined-marvel-multiverse-have-"
+        },
+        {
+          "title": "Our Favorite Short Stories and Poems to Read This Holiday Season",
+          "category": "books",
+          "source": "Electric Literature",
+          "score": 11,
+          "slug": "eae2f5de-our-favorite-short-stories-and-poems-to-read-this-holiday-se"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-22T15:39:54.036Z",
       "status": "success",
@@ -2326,39 +2351,7 @@
       "totalCandidates": 90,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-18T04:01:13.513Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 259,
-      "totalCandidates": 50,
-      "written": [
-        {
-          "title": "Before Gilligan's Island, Russell Johnson Played A Live-Action Superman Villain",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "4eb12ac6-before-gilligans-island-russell-johnson-played-a-live-action"
-        },
-        {
-          "title": "Ted: The Animated Series Bosses Weigh In On Potential Family Guy Crossover — And Why The Baby Doesn't Talk",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "3bcc7b2b-ted-the-animated-series-bosses-weigh-in-on-potential-family-"
-        },
-        {
-          "title": "‘Saturn Return’ to Close Sundance As Movie Sets February 2027 Netflix Release",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 11,
-          "slug": "0ef91e5d-saturn-return-to-close-sundance-as-movie-sets-february-2027-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-22T15:39:54.036Z"
+  "lastUpdated": "2026-12-22T16:01:16.976Z"
 }
