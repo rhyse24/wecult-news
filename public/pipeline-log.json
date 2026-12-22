@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3274,
+  "totalArticles": 3277,
   "runs": [
+    {
+      "timestamp": "2026-12-22T15:39:54.036Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 249,
+      "totalCandidates": 48,
+      "written": [
+        {
+          "title": "Why Taylor Sheridan Changed The Setting Of Tulsa King Spin-Off Frisco King",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "fd7d1434-why-taylor-sheridan-changed-the-setting-of-tulsa-king-spin-o"
+        },
+        {
+          "title": "See ‘Sterling Point’s Bo Bragason in ‘The Legend of Zelda’ Trailer",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 12,
+          "slug": "e28bba35-see-sterling-points-bo-bragason-in-the-legend-of-zelda-trail"
+        },
+        {
+          "title": "MS NOW: Rachel Maddow Reveals New Nickname for Donald Trump",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 12,
+          "slug": "6a1507c5-ms-now-rachel-maddow-reveals-new-nickname-for-donald-trump"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Why Minerva McGonagall From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Why Marshals Star Brecken Merrill Thinks He's No Longer 'Acting' As Tate Dutton",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-22T14:00:50.705Z",
       "status": "success",
@@ -2311,61 +2358,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-18T02:01:31.386Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 262,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "b44f1c7a-avengers-doomsday-cameos-14-surprise-heroes-from-x-men-the-m"
-        },
-        {
-          "title": "‘Dune 3’ Cast Guide: All the New and Returning Characters on Arrakis",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "f40a73b4-dune-3-cast-guide-all-the-new-and-returning-characters-on-ar"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "'Avengers: Doomsday' Officially Marks a Major Turning Point for the MCU’s Black Panther",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "The DLC-ification of Blockbusters Like Avengers: Doomsday Needs to Stop",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T14:00:50.705Z"
+  "lastUpdated": "2026-12-22T15:39:54.036Z"
 }
