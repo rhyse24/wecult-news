@@ -1,6 +1,67 @@
 {
-  "totalArticles": 3296,
+  "totalArticles": 3299,
   "runs": [
+    {
+      "timestamp": "2026-12-23T14:00:51.441Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 241,
+      "totalCandidates": 24,
+      "written": [
+        {
+          "title": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "3c115012-ming-na-wen-to-be-honored-by-society-of-voice-arts-and-scien"
+        },
+        {
+          "title": "First Harry Potter HBO Series Reactions Have Everyone Saying The Same Thing",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "slug": "45649c14-first-harry-potter-hbo-series-reactions-have-everyone-saying"
+        },
+        {
+          "title": "The Best Movies of 2026",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 10,
+          "slug": "962b8d77-the-best-movies-of-2026"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Jumanji: Open World Director on the Joys of the Franchise",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "8 Forgotten Time Travel Movies That Can Be Called Masterpieces",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Magneto Is Already Everything Avengers: Doomsday Wanted Doctor Doom to Be",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Everything Rumored To Have Been Cut From Avengers: Doomsday, Explained",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T12:00:57.887Z",
       "status": "quota",
@@ -2149,25 +2210,7 @@
       "totalCandidates": 45,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-19T00:01:13.799Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 254,
-      "totalCandidates": 36,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Brad Bird on ‘Ray Gunn’: Why the Movie Cut a Character, and Why He Thinks We Were Cheated of the Future",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-23T12:00:57.887Z"
+  "lastUpdated": "2026-12-23T14:00:51.441Z"
 }
