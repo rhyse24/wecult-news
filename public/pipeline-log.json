@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3291,
+  "totalArticles": 3294,
   "runs": [
+    {
+      "timestamp": "2026-12-23T10:00:51.170Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 246,
+      "totalCandidates": 45,
+      "written": [
+        {
+          "title": "What To Watch Wednesday: Nocturne And 12 12 12 Finales, Cliff Booth On Netflix, And More",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "67499a0d-what-to-watch-wednesday-nocturne-and-12-12-12-finales-cliff-"
+        },
+        {
+          "title": "‘Untold: One Giant Upset’ Review: Netflix’s Giants Super Bowl Doc Is a Fumble",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 11,
+          "slug": "e43310f3-untold-one-giant-upset-review-netflixs-giants-super-bowl-doc"
+        },
+        {
+          "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 9,
+          "slug": "57af0d21-bollywood-star-govinda-confirmed-for-alliance-season-2-as-pr"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Quote Of The Day By Keanu Reeves: 'I Remember Coming Home And Having Christmas At My House And Having So Many Friends Who...'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T08:40:44.160Z",
       "status": "success",
@@ -2159,39 +2206,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-18T22:01:33.842Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 248,
-      "totalCandidates": 30,
-      "written": [],
-      "rejected": [
-        {
-          "title": "China Cancels ‘Dune: Part Three’ Screenings After Costume Designer Cites Dalai Lama as Inspiration (Exclusive)",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 18,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-23T08:40:44.160Z"
+  "lastUpdated": "2026-12-23T10:00:51.170Z"
 }
