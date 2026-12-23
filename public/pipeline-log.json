@@ -2,6 +2,24 @@
   "totalArticles": 3306,
   "runs": [
     {
+      "timestamp": "2026-12-23T22:42:01.474Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 243,
+      "totalCandidates": 43,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-23T22:00:57.112Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2190,61 +2208,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-19T10:01:16.024Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 258,
-      "totalCandidates": 23,
-      "written": [
-        {
-          "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "096d5ce3-dune-part-three-china-premiere-with-denis-villeneuve-cancele"
-        },
-        {
-          "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "slug": "ab472420-samuel-l-jackson-grills-marvel-after-nick-fury-misses-out-on"
-        },
-        {
-          "title": "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 9,
-          "slug": "a3a8b213-skydance-to-make-halo-movie-warcraft-tv-series"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "The DLC-ification of Blockbusters Like Avengers: Doomsday Needs to Stop",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-23T22:00:57.112Z"
+  "lastUpdated": "2026-12-23T22:42:01.474Z"
 }
