@@ -1,6 +1,56 @@
 {
-  "totalArticles": 3285,
+  "totalArticles": 3288,
   "runs": [
+    {
+      "timestamp": "2026-12-23T08:00:50.234Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 254,
+      "totalCandidates": 49,
+      "written": [
+        {
+          "title": "Avengers: Doomsday was a mess, but what was its biggest wasted opportunity?",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "slug": "df72377b-avengers-doomsday-was-a-mess-but-what-was-its-biggest-wasted"
+        },
+        {
+          "title": "Why Julianna Margulies Never Reprised Her Good Wife Role On The Good Fight",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 7,
+          "slug": "d8b98e9a-why-julianna-margulies-never-reprised-her-good-wife-role-on-"
+        },
+        {
+          "title": "Clint Eastwood, Legendary Actor And Director, Dead At 96",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 7,
+          "slug": "a44106c1-clint-eastwood-legendary-actor-and-director-dead-at-96"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Untold: One Giant Upset’ Review: Netflix’s Giants Super Bowl Doc Is a Fumble",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 11,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T06:00:52.538Z",
       "status": "quota",
@@ -2163,39 +2213,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-18T18:41:58.765Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 261,
-      "totalCandidates": 81,
-      "written": [
-        {
-          "title": "Avengers: Doomsday review – A fun, deeply flawed, incomplete mess with mandatory homework",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 16,
-          "slug": "e5ef3ee6-avengers-doomsday-review-a-fun-deeply-flawed-incomplete-mess"
-        },
-        {
-          "title": "'It Could Be Cool' — IO Interactive CEO Isn't Ruling Out a Crossover Between Lara Croft and James Bond",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "d80c6730-it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crosso"
-        },
-        {
-          "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 13,
-          "slug": "298c5ac6-gta-6-players-are-getting-very-serious-about-their-mafia-rol"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-23T06:00:52.538Z"
+  "lastUpdated": "2026-12-23T08:00:50.234Z"
 }
