@@ -1,6 +1,42 @@
 {
-  "totalArticles": 3294,
+  "totalArticles": 3296,
   "runs": [
+    {
+      "timestamp": "2026-12-23T12:00:57.887Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 240,
+      "totalCandidates": 83,
+      "written": [
+        {
+          "title": " The 6 things we want most from GTA 6 Online ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 16,
+          "slug": "d6f7a08b-the-6-things-we-want-most-from-gta-6-online"
+        },
+        {
+          "title": "Story Of Seasons: Grand Bazaar Sales Surpass 1 Million",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 13,
+          "slug": "5b390037-story-of-seasons-grand-bazaar-sales-surpass-1-million"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "GTA 6 vs Red Dead Redemption 2 – Where Each Game Does It Better",
+          "category": "games",
+          "source": "GamingBolt",
+          "score": 13,
+          "reason": "quality_gate",
+          "errors": [
+            "EN body too long: 589 words (max 580)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T10:00:51.170Z",
       "status": "success",
@@ -2131,82 +2167,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-18T23:27:15.790Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 257,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "e1a0de08-kate-oflynn-on-the-terror-of-getting-a-mike-leigh-phone-call"
-        },
-        {
-          "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "4e6915b8-scarlett-johansson-on-why-singing-for-netflixs-ray-gunn-was-"
-        },
-        {
-          "title": "New to Streaming: The Devils, Paper Tiger, The Samurai and the Prisoner, Mouse & More",
-          "category": "film",
-          "source": "The Film Stage",
-          "score": 10,
-          "slug": "fce02bf6-new-to-streaming-the-devils-paper-tiger-the-samurai-and-the-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Spaceballs 2’ Mocks ‘Avengers: Doomsday’ for Infinity Vision Post-Credits Controversy",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "China Cancels ‘Dune: Part Three’ Screenings After Costume Designer Cites Dalai Lama as Inspiration (Exclusive)",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "The DLC-ification of Blockbusters Like Avengers: Doomsday Needs to Stop",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Avengers: Doomsday's Rotten Tomatoes Score Is A Disaster For Marvel",
-          "category": "film",
-          "source": "Looper",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-23T10:00:51.170Z"
+  "lastUpdated": "2026-12-23T12:00:57.887Z"
 }
