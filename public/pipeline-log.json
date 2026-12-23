@@ -2,6 +2,16 @@
   "totalArticles": 3305,
   "runs": [
     {
+      "timestamp": "2026-12-23T20:00:56.660Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 241,
+      "totalCandidates": 81,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-23T18:00:53.591Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2245,17 +2255,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-19T06:01:13.584Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 265,
-      "totalCandidates": 88,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-23T18:00:53.591Z"
+  "lastUpdated": "2026-12-23T20:00:56.660Z"
 }
