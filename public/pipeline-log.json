@@ -1,6 +1,42 @@
 {
-  "totalArticles": 3283,
+  "totalArticles": 3284,
   "runs": [
+    {
+      "timestamp": "2026-12-23T00:00:53.572Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 250,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "How The Avengers: Doomsday Trailers Lied To Us",
+          "category": "film",
+          "source": "Looper",
+          "score": 16,
+          "slug": "c125b690-how-the-avengers-doomsday-trailers-lied-to-us"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "The Legend of Zelda Trailer Breakdown: Beedle, King Rhoam, the Triforce, and More",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-22T22:00:55.447Z",
       "status": "quota",
@@ -2275,39 +2311,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-18T12:01:29.294Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 246,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "A Brief History of Avengers: Doomsday Actors Not Understanding What Happens in Avengers: Doomsday",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 14,
-          "slug": "86e9566a-a-brief-history-of-avengers-doomsday-actors-not-understandin"
-        },
-        {
-          "title": "Kevin Feige Admits Marvel Studios Helped Create the MCU’s Homework Problem",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 10,
-          "slug": "5389f500-kevin-feige-admits-marvel-studios-helped-create-the-mcus-hom"
-        },
-        {
-          "title": "The Most Read Books on Goodreads This Week",
-          "category": "books",
-          "source": "Book Riot",
-          "score": 10,
-          "slug": "c586dc4e-the-most-read-books-on-goodreads-this-week"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-22T22:00:55.447Z"
+  "lastUpdated": "2026-12-23T00:00:53.572Z"
 }
