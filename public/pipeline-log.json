@@ -1,6 +1,35 @@
 {
-  "totalArticles": 3305,
+  "totalArticles": 3306,
   "runs": [
+    {
+      "timestamp": "2026-12-23T22:00:57.112Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 244,
+      "totalCandidates": 80,
+      "written": [
+        {
+          "title": "When will Harry Potter Season 1 release? Exact date and time",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 17,
+          "slug": "901a45f6-when-will-harry-potter-season-1-release-exact-date-and-time"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 16,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T20:00:56.660Z",
       "status": "quota",
@@ -2215,47 +2244,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-19T08:01:11.313Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 263,
-      "totalCandidates": 88,
-      "written": [
-        {
-          "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "30501f37-halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-w"
-        },
-        {
-          "title": " The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "8d665151-the-producer-behind-creggers-resident-evil-film-and-the-dist"
-        },
-        {
-          "title": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 12,
-          "slug": "8f7c5d16-final-fantasy-40th-anniversary-uniqlo-range-officially-annou"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 12,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-23T20:00:56.660Z"
+  "lastUpdated": "2026-12-23T22:00:57.112Z"
 }
