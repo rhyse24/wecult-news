@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3302,
+  "totalArticles": 3305,
   "runs": [
+    {
+      "timestamp": "2026-12-23T18:00:53.591Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 248,
+      "totalCandidates": 29,
+      "written": [
+        {
+          "title": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "d11ed166-russo-brothers-say-avengers-doomsday-directors-cut-doesnt-ex"
+        },
+        {
+          "title": "Jumanji: Open World Director on the Joys of the Franchise",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 15,
+          "slug": "bf47dbab-jumanji-open-world-director-on-the-joys-of-the-franchise"
+        },
+        {
+          "title": "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "6a3eb02e-werwulf-review-robert-eggers-delivers-a-lump-of-christmas-co"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "The Legend Of Zelda's First Trailer Has Everyone Saying The Same Thing",
+          "category": "film",
+          "source": "Looper",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T17:05:59.530Z",
       "status": "quota",
@@ -2215,25 +2255,7 @@
       "totalCandidates": 88,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-19T04:32:58.539Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 267,
-      "totalCandidates": 41,
-      "written": [
-        {
-          "title": "Before Avengers: Doomsday, Doctor Doom Was An Absolute Menace In A '90s Spider-Man Cartoon",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "8f7504f6-before-avengers-doomsday-doctor-doom-was-an-absolute-menace-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-23T17:05:59.530Z"
+  "lastUpdated": "2026-12-23T18:00:53.591Z"
 }
