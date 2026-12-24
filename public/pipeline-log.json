@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3317,
+  "totalArticles": 3320,
   "runs": [
+    {
+      "timestamp": "2026-12-24T13:31:08.268Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 220,
+      "totalCandidates": 40,
+      "written": [
+        {
+          "title": "What To Watch Thursday: Emily In Paris Says Goodbye, Christmas Eve Mass On NBC, And More",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "291741a9-what-to-watch-thursday-emily-in-paris-says-goodbye-christmas"
+        },
+        {
+          "title": "Russell Brand’s Production Company Threatened With Closure",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "c087d130-russell-brands-production-company-threatened-with-closure"
+        },
+        {
+          "title": "Emily’s Adieu, ‘Home Alone’ With Mickey & Kevin, George Bailey’s Wonderful Life, ‘A Christmas Story’ Marathon",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "slug": "7ad842f3-emilys-adieu-home-alone-with-mickey-kevin-george-baileys-won"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T12:00:52.139Z",
       "status": "success",
@@ -2123,25 +2163,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-19T22:01:15.074Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 222,
-      "totalCandidates": 42,
-      "written": [],
-      "rejected": [
-        {
-          "title": "10 Most Underrated CBS Shows Of All Time",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T12:00:52.139Z"
+  "lastUpdated": "2026-12-24T13:31:08.268Z"
 }
