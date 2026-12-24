@@ -2,6 +2,16 @@
   "totalArticles": 3328,
   "runs": [
     {
+      "timestamp": "2026-12-24T22:01:09.228Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 198,
+      "totalCandidates": 20,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-24T20:00:53.029Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2148,33 +2158,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-20T07:46:05.441Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 226,
-      "totalCandidates": 86,
-      "written": [
-        {
-          "title": "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
-          "category": "games",
-          "source": "Kotaku",
-          "score": 12,
-          "slug": "0a435ec5-avengers-doomsday-stars-describe-films-production-as-expensi"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T20:00:53.029Z"
+  "lastUpdated": "2026-12-24T22:01:09.228Z"
 }
