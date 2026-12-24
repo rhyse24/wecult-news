@@ -1,6 +1,49 @@
 {
-  "totalArticles": 3320,
+  "totalArticles": 3323,
   "runs": [
+    {
+      "timestamp": "2026-12-24T14:00:53.257Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 216,
+      "totalCandidates": 78,
+      "written": [
+        {
+          "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+          "category": "games",
+          "source": "Eurogamer",
+          "score": 17,
+          "slug": "91f43f70-some-fortnite-players-are-waking-up-to-v-buck-refunds-as-epi"
+        },
+        {
+          "title": " Valve is terrorising its own MOBA with game-breaking items ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 15,
+          "slug": "1aae9964-valve-is-terrorising-its-own-moba-with-game-breaking-items"
+        },
+        {
+          "title": "Nintendo fans convinced Avengers: Doomsday has “exact same” plot as Super Smash Bros Brawl",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 15,
+          "slug": "e02fd808-nintendo-fans-convinced-avengers-doomsday-has-exact-same-plo"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 16,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T13:31:08.268Z",
       "status": "success",
@@ -2145,25 +2188,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-20T00:01:30.959Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 210,
-      "totalCandidates": 29,
-      "written": [
-        {
-          "title": "10 Best Forgotten Sitcoms From The 2010s",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "e9be9273-10-best-forgotten-sitcoms-from-the-2010s"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-24T13:31:08.268Z"
+  "lastUpdated": "2026-12-24T14:00:53.257Z"
 }
