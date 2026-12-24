@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3308,
+  "totalArticles": 3311,
   "runs": [
+    {
+      "timestamp": "2026-12-24T08:00:46.581Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 241,
+      "totalCandidates": 84,
+      "written": [
+        {
+          "title": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 13,
+          "slug": "268295e5-icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster"
+        },
+        {
+          "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+          "category": "games",
+          "source": "Rock Paper Shotgun",
+          "score": 12,
+          "slug": "4a0d5ab9-modders-making-crusader-kings-3s-the-elder-scrolls-total-con"
+        },
+        {
+          "title": "2026 Saw Overwatch Become The King Of Hero Shooters All Over Again",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 12,
+          "slug": "5bb13d17-2026-saw-overwatch-become-the-king-of-hero-shooters-all-over"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-24T06:00:57.177Z",
       "status": "quota",
@@ -2073,47 +2105,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-19T18:01:13.241Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 225,
-      "totalCandidates": 17,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "ef19a22e-avengers-doomsday-gets-b-cinemascore-tying-the-marvels-and-a"
-        },
-        {
-          "title": "Denis Villeneuve’s ‘Dune 3’ Required IMAX Lenses That Didn’t Exist Before the Movie",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 12,
-          "slug": "bfed5831-denis-villeneuves-dune-3-required-imax-lenses-that-didnt-exi"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T06:00:57.177Z"
+  "lastUpdated": "2026-12-24T08:00:46.581Z"
 }
