@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3314,
+  "totalArticles": 3317,
   "runs": [
+    {
+      "timestamp": "2026-12-24T12:00:52.139Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 225,
+      "totalCandidates": 23,
+      "written": [
+        {
+          "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "f5cf7a58-avengers-doomsday-and-dune-part-three-push-indias-record-box"
+        },
+        {
+          "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+          "category": "film",
+          "source": "Variety",
+          "score": 10,
+          "slug": "cdfc6604-taylor-sheridan-refunded-jennifer-lawrence-for-an-acting-cla"
+        },
+        {
+          "title": "The 10 Most Universally Loved Psychological Thrillers Based on Books",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "slug": "b32d19b8-the-10-most-universally-loved-psychological-thrillers-based-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T10:00:51.377Z",
       "status": "success",
@@ -2087,25 +2141,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-19T21:00:44.543Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 214,
-      "totalCandidates": 33,
-      "written": [],
-      "rejected": [
-        {
-          "title": "10 Most Underrated CBS Shows Of All Time",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T10:00:51.377Z"
+  "lastUpdated": "2026-12-24T12:00:52.139Z"
 }
