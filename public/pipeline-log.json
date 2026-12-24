@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3323,
+  "totalArticles": 3325,
   "runs": [
+    {
+      "timestamp": "2026-12-24T16:00:58.047Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 215,
+      "totalCandidates": 18,
+      "written": [
+        {
+          "title": "Everything Rumored To Have Been Cut From Avengers: Doomsday, Explained",
+          "category": "film",
+          "source": "Looper",
+          "score": 10,
+          "slug": "64e63576-everything-rumored-to-have-been-cut-from-avengers-doomsday-e"
+        },
+        {
+          "title": "Marvel Just Confirmed A Long-Running Fan Theory About Avengers: Secret Wars",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 9,
+          "slug": "007bde92-marvel-just-confirmed-a-long-running-fan-theory-about-avenge"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T14:00:53.257Z",
       "status": "success",
@@ -2148,47 +2195,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-20T00:35:27.748Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 202,
-      "totalCandidates": 18,
-      "written": [
-        {
-          "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record With $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "slug": "b19daa94-box-office-avengers-doomsday-breaks-opening-day-record-with-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Dune: Part Three’ China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Why Doctor Doom's Wife In Avengers: Doomsday Looks So Familiar",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T14:00:53.257Z"
+  "lastUpdated": "2026-12-24T16:00:58.047Z"
 }
