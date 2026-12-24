@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3311,
+  "totalArticles": 3314,
   "runs": [
+    {
+      "timestamp": "2026-12-24T10:00:51.377Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 230,
+      "totalCandidates": 41,
+      "written": [
+        {
+          "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "a4bc2cbb-frisco-king-scores-no-4-biggest-paramount-launch-ever-with-4"
+        },
+        {
+          "title": "Paapa Essiedu and Janet McTeer Aren’t Emulating ‘Harry Potter’ Icons Alan Rickman, Maggie Smith — But They Are Paying Poignant Tributes",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 13,
+          "slug": "36539b03-paapa-essiedu-and-janet-mcteer-arent-emulating-harry-potter-"
+        },
+        {
+          "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 10,
+          "slug": "82f730b8-heated-rivalry-movie-a-kingfisher-christmas-wraps-production"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "What To Watch Thursday: Emily In Paris Says Goodbye, Christmas Eve Mass On NBC, And More",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T08:00:46.581Z",
       "status": "success",
@@ -2058,54 +2105,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-19T20:01:12.857Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 225,
-      "totalCandidates": 83,
-      "written": [
-        {
-          "title": " My Christmas list of dream MMOs that'll probably never happen ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "6a439ab7-my-christmas-list-of-dream-mmos-thatll-probably-never-happen"
-        },
-        {
-          "title": "Poll: It's Time To Vote For The Pure Xbox Game Of The Year!",
-          "category": "games",
-          "source": "Pure Xbox",
-          "score": 13,
-          "slug": "8370ecbe-poll-its-time-to-vote-for-the-pure-xbox-game-of-the-year"
-        },
-        {
-          "title": "The 6 Longest Video Games To Beat",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 12,
-          "slug": "43af8e35-the-6-longest-video-games-to-beat"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T08:00:46.581Z"
+  "lastUpdated": "2026-12-24T10:00:51.377Z"
 }
