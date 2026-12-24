@@ -1,6 +1,31 @@
 {
-  "totalArticles": 3325,
+  "totalArticles": 3327,
   "runs": [
+    {
+      "timestamp": "2026-12-24T18:00:52.660Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 213,
+      "totalCandidates": 44,
+      "written": [
+        {
+          "title": "10 Marvel TV Characters We Wish Were In Avengers: Doomsday",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "bb78c4f4-10-marvel-tv-characters-we-wish-were-in-avengers-doomsday"
+        },
+        {
+          "title": "Why Severus Snape From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "557855e4-why-severus-snape-from-hbos-harry-potter-looks-so-familiar"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-24T16:00:58.047Z",
       "status": "quota",
@@ -2163,39 +2188,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-20T02:01:15.216Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 225,
-      "totalCandidates": 41,
-      "written": [
-        {
-          "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "8ccae094-zendaya-sent-denis-villeneuve-an-episode-of-euphoria-before-"
-        },
-        {
-          "title": "Brad Bird on ‘Ray Gunn’: Why the Movie Cut a Character, and Why He Thinks We Were Cheated of the Future",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 12,
-          "slug": "866486c9-brad-bird-on-ray-gunn-why-the-movie-cut-a-character-and-why-"
-        },
-        {
-          "title": "‘Ray Gunn’ Costume Designer on Channeling Humphrey Bogart and Dressing Scarlett Johansson in 22 Outfits",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 11,
-          "slug": "8a2666d1-ray-gunn-costume-designer-on-channeling-humphrey-bogart-and-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-24T16:00:58.047Z"
+  "lastUpdated": "2026-12-24T18:00:52.660Z"
 }
