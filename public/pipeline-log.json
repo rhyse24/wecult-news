@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3306,
+  "totalArticles": 3307,
   "runs": [
+    {
+      "timestamp": "2026-12-24T00:00:52.061Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 235,
+      "totalCandidates": 36,
+      "written": [
+        {
+          "title": "On the ‘Harry Potter’ Series Set: Strolling Through the Magical Corridors of Hogwarts",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 17,
+          "slug": "2416c903-on-the-harry-potter-series-set-strolling-through-the-magical"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T22:42:01.474Z",
       "status": "quota",
@@ -2176,39 +2202,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-19T11:42:38.143Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 248,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "Bless this new Spaceballs 2 trailer for finding Infinity Vision as ridiculous as we do",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 10,
-          "slug": "15ba771b-bless-this-new-spaceballs-2-trailer-for-finding-infinity-vis"
-        },
-        {
-          "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 9,
-          "slug": "2e4cd68e-jujutsu-kaisen-season-4-trailer-leads-tohos-jump-festa-slate"
-        },
-        {
-          "title": "Bond game 007 First Light is officially getting a sequel",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "slug": "c78814c1-bond-game-007-first-light-is-officially-getting-a-sequel"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-23T22:42:01.474Z"
+  "lastUpdated": "2026-12-24T00:00:52.061Z"
 }
