@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3327,
+  "totalArticles": 3328,
   "runs": [
+    {
+      "timestamp": "2026-12-24T20:00:53.029Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 211,
+      "totalCandidates": 7,
+      "written": [
+        {
+          "title": "A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 7,
+          "slug": "2b62ad2a-a-rare-moby-dick-emerges-nearly-a-century-after-a-library-he"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-24T19:51:29.348Z",
       "status": "quota",
@@ -2156,32 +2174,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-20T06:01:19.988Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 226,
-      "totalCandidates": 86,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T19:51:29.348Z"
+  "lastUpdated": "2026-12-24T20:00:53.029Z"
 }
