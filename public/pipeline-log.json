@@ -2,6 +2,16 @@
   "totalArticles": 3308,
   "runs": [
     {
+      "timestamp": "2026-12-24T05:30:02.308Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 242,
+      "totalCandidates": 82,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-24T04:00:51.587Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2125,54 +2135,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-19T16:01:14.509Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 237,
-      "totalCandidates": 83,
-      "written": [
-        {
-          "title": " Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six' ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "7fef527f-dooms-game-director-thinks-theres-still-potential-in-the-ser"
-        },
-        {
-          "title": "Talking Point: What Are You Playing This Weekend? (19th December)",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 11,
-          "slug": "4a117ce4-talking-point-what-are-you-playing-this-weekend-19th-decembe"
-        },
-        {
-          "title": "Jon Snow Returns to Westeros in a New ‘Game of Thrones’ Release in 2027",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 11,
-          "slug": "f0f85209-jon-snow-returns-to-westeros-in-a-new-game-of-thrones-releas"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 16,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "The 6 Longest Video Games To Beat",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 12,
-          "reason": "hallucination_guard"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T04:00:51.587Z"
+  "lastUpdated": "2026-12-24T05:30:02.308Z"
 }
