@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3355,
+  "totalArticles": 3358,
   "runs": [
+    {
+      "timestamp": "2026-12-25T19:38:42.589Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 163,
+      "totalCandidates": 4,
+      "written": [
+        {
+          "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 4,
+          "slug": "062fa964-the-adventures-of-cliff-booth-by-quentin-tarantino-review-sp"
+        },
+        {
+          "title": "Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 3,
+          "slug": "2ba118b7-lee-stringer-who-wrote-a-celebrated-memoir-about-being-homel"
+        },
+        {
+          "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 3,
+          "slug": "ca3d453f-how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-b"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-25T18:01:05.284Z",
       "status": "quota",
@@ -2134,32 +2166,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-21T04:01:17.851Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 171,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "Who Voices Venom In Your Friendly Neighborhood Spider-Man Season 2?",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "189a563b-who-voices-venom-in-your-friendly-neighborhood-spider-man-se"
-        },
-        {
-          "title": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "5d1e1434-lance-henriksen-star-of-aliens-millennium-dies-at-86"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-25T18:01:05.284Z"
+  "lastUpdated": "2026-12-25T19:38:42.589Z"
 }
