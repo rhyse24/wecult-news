@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3354,
+  "totalArticles": 3355,
   "runs": [
+    {
+      "timestamp": "2026-12-25T18:01:05.284Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 152,
+      "totalCandidates": 29,
+      "written": [
+        {
+          "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "slug": "aed7467a-harry-potter-review-hbo-delivers-a-whimsical-magical-reentry"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Why Lucius Malfoy From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T16:00:47.175Z",
       "status": "success",
@@ -2133,17 +2159,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-21T02:01:13.566Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 170,
-      "totalCandidates": 33,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-25T16:00:47.175Z"
+  "lastUpdated": "2026-12-25T18:01:05.284Z"
 }
