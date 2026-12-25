@@ -1,6 +1,35 @@
 {
-  "totalArticles": 3362,
+  "totalArticles": 3363,
   "runs": [
+    {
+      "timestamp": "2026-12-25T23:46:59.676Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 147,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "HBO's Harry Potter Series Reveals Prince, Dolly Parton And Other Celebrities Are Wizards",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 19,
+          "slug": "0bd69f7c-hbos-harry-potter-series-reveals-prince-dolly-parton-and-oth"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘P-Valley’: Is [Spoiler] Dead? Inside That Shocking Episode 5 Twist",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "reason": "quality_gate",
+          "errors": [
+            "EN body has no section headings (need ≥1)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T22:00:51.584Z",
       "status": "quota",
@@ -2155,47 +2184,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-21T08:01:12.266Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 166,
-      "totalCandidates": 15,
-      "written": [
-        {
-          "title": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "78f99ccf-marvel-fans-push-back-against-avengers-doomsday-earning-the-"
-        },
-        {
-          "title": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 14,
-          "slug": "f76488a2-new-york-cinema-hilariously-re-creates-avengers-doomsday-pos"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "slug": "6f09b2f0-avengers-doomsday-scores-biggest-weekend-ever-with-365m-beat"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-25T22:00:51.584Z"
+  "lastUpdated": "2026-12-25T23:46:59.676Z"
 }
