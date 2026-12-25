@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3336,
+  "totalArticles": 3339,
   "runs": [
+    {
+      "timestamp": "2026-12-25T08:01:05.655Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 192,
+      "totalCandidates": 70,
+      "written": [
+        {
+          "title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 13,
+          "slug": "1b8c7f3c-feature-making-music-in-ocarina-of-time-using-the-game-the-z"
+        },
+        {
+          "title": " Fortnite players get another $48 million in refunds from the US government ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 10,
+          "slug": "068950fb-fortnite-players-get-another-48-million-in-refunds-from-the-"
+        },
+        {
+          "title": "Minecraft Snowball Showdown event countdown: Exact date and time",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 10,
+          "slug": "abf68650-minecraft-snowball-showdown-event-countdown-exact-date-and-t"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-25T06:00:54.206Z",
       "status": "quota",
@@ -1987,61 +2019,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-20T18:01:12.967Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 167,
-      "totalCandidates": 15,
-      "written": [
-        {
-          "title": "When Did Movies Get So Long: Epic-Length Movies for Holiday Viewing",
-          "category": "film",
-          "source": "RogerEbert",
-          "score": 12,
-          "slug": "edb61092-when-did-movies-get-so-long-epic-length-movies-for-holiday-v"
-        },
-        {
-          "title": "Why Doctor Doom's Wife In Avengers: Doomsday Looks So Familiar",
-          "category": "film",
-          "source": "Looper",
-          "score": 11,
-          "slug": "4587b4e1-why-doctor-dooms-wife-in-avengers-doomsday-looks-so-familiar"
-        },
-        {
-          "title": "The Question Marvel Must Ask Itself Now",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 7,
-          "slug": "e2268047-the-question-marvel-must-ask-itself-now"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Dune: Part Three vs. the Book: What Are the Differences?",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-25T06:00:54.206Z"
+  "lastUpdated": "2026-12-25T08:01:05.655Z"
 }
