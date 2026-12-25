@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3331,
+  "totalArticles": 3332,
   "runs": [
+    {
+      "timestamp": "2026-12-25T02:00:46.857Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 206,
+      "totalCandidates": 77,
+      "written": [
+        {
+          "title": " Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims' ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 16,
+          "slug": "d5b57d22-fable-4-devs-support-players-who-just-want-to-break-shit-bec"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-25T00:00:53.809Z",
       "status": "success",
@@ -2074,39 +2092,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-20T12:01:11.807Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 199,
-      "totalCandidates": 7,
-      "written": [
-        {
-          "title": "Avengers: Doomsday Is Nasty, Brutish, and Punishingly Long",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 14,
-          "slug": "9954d993-avengers-doomsday-is-nasty-brutish-and-punishingly-long"
-        },
-        {
-          "title": "Book Review: ‘The City Without Jews,’ by Douglas Smith",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 7,
-          "slug": "5f842453-book-review-the-city-without-jews-by-douglas-smith"
-        },
-        {
-          "title": "An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 4,
-          "slug": "7cbafdfc-an-animated-adaptation-of-violet-thistlewaite-is-not-a-villa"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-25T00:00:53.809Z"
+  "lastUpdated": "2026-12-25T02:00:46.857Z"
 }
