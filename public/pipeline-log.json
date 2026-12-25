@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3335,
+  "totalArticles": 3336,
   "runs": [
+    {
+      "timestamp": "2026-12-25T06:00:54.206Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 200,
+      "totalCandidates": 20,
+      "written": [
+        {
+          "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "a148452e-werwulf-director-robert-eggers-on-the-movies-disturbing-tran"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "4 Best Western Movies To Watch on Prime Video Right Now",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T05:44:20.151Z",
       "status": "quota",
@@ -2008,47 +2041,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-20T16:01:15.494Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 166,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "Game Of Thrones' Nikolaj Coster-Waldau Starred On A Forgotten Crime Drama Series With A Twist",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "75f2fb5b-game-of-thrones-nikolaj-coster-waldau-starred-on-a-forgotten"
-        },
-        {
-          "title": "Why London From Frisco King Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "d002f1ea-why-london-from-frisco-king-looks-so-familiar"
-        },
-        {
-          "title": "Smallville Was Inspired By An Unmade Pilot For A Batman Series",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "f962cb64-smallville-was-inspired-by-an-unmade-pilot-for-a-batman-seri"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Who Plays Hermione Granger In HBO's Harry Potter Series? Meet Arabella Stanton",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-25T05:44:20.151Z"
+  "lastUpdated": "2026-12-25T06:00:54.206Z"
 }
