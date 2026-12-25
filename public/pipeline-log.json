@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3345,
+  "totalArticles": 3348,
   "runs": [
+    {
+      "timestamp": "2026-12-25T13:21:37.293Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 174,
+      "totalCandidates": 40,
+      "written": [
+        {
+          "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 19,
+          "slug": "828266e6-harry-potter-premiere-adds-flashback-to-voldemort-killing-ha"
+        },
+        {
+          "title": "A New ‘Harry Potter,’ The Newly Married Bennet Sister, NBA Gets Animation, The NFL on Netflix",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 15,
+          "slug": "7dd1f51a-a-new-harry-potter-the-newly-married-bennet-sister-nba-gets-"
+        },
+        {
+          "title": "The Origin Of Einstein's Quote In Netflix's Dark Is Heartbreaking",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 14,
+          "slug": "a678df09-the-origin-of-einsteins-quote-in-netflixs-dark-is-heartbreak"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Harry Potter And The Philosopher's Stone Review: Like It Or Not, HBO's Series Adaptation Is Off To A Magical Start",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T12:00:48.949Z",
       "status": "success",
@@ -2037,40 +2077,7 @@
       "totalCandidates": 34,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-20T22:01:27.694Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 164,
-      "totalCandidates": 16,
-      "written": [
-        {
-          "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "b8b63d60-avengers-doomsday-stars-say-russo-brothers-gave-opposing-dir"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-25T12:00:48.949Z"
+  "lastUpdated": "2026-12-25T13:21:37.293Z"
 }
