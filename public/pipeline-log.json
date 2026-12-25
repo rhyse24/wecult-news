@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3339,
+  "totalArticles": 3342,
   "runs": [
+    {
+      "timestamp": "2026-12-25T10:00:52.737Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 184,
+      "totalCandidates": 40,
+      "written": [
+        {
+          "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 16,
+          "slug": "e1737d55-one-punch-man-season-3-part-2-lands-at-crunchyroll-disney-hu"
+        },
+        {
+          "title": "8 Biggest Series Coming to Netflix in January 2027",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 13,
+          "slug": "02f217e7-8-biggest-series-coming-to-netflix-in-january-2027"
+        },
+        {
+          "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 10,
+          "slug": "7561b7a2-au-revoir-emily-in-paris-why-netflixs-unrepentant-ode-to-cap"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Harry Potter Series Premiere Recap: Meet The Newest Boy Who Lived (Plus, Grade The Show's Debut!)",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T08:01:05.655Z",
       "status": "success",
@@ -2001,25 +2041,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-20T19:51:47.175Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 167,
-      "totalCandidates": 79,
-      "written": [
-        {
-          "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "ba1d1061-gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-25T08:01:05.655Z"
+  "lastUpdated": "2026-12-25T10:00:52.737Z"
 }
