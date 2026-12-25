@@ -1,6 +1,67 @@
 {
-  "totalArticles": 3358,
+  "totalArticles": 3360,
   "runs": [
+    {
+      "timestamp": "2026-12-25T20:00:47.349Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 160,
+      "totalCandidates": 20,
+      "written": [
+        {
+          "title": "5 Biggest Problems Marvel Needs To Fix For Avengers: Secret Wars And Beyond",
+          "category": "film",
+          "source": "Looper",
+          "score": 12,
+          "slug": "c358a051-5-biggest-problems-marvel-needs-to-fix-for-avengers-secret-w"
+        },
+        {
+          "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "55fab34f-scott-eastwood-thanks-fans-for-love-and-support-following-da"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "5 Movies To Watch If You Like Werwulf",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "HBO's Harry Potter Makes One Character's Introduction A Setup For Heartbreak",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "3 Best Oscar Contenders To Watch on Netflix This Weekend (December 26-27)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "5 Best Sam Peckinpah Movies That Aren't Westerns",
+          "category": "film",
+          "source": "Looper",
+          "score": 9,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T19:38:42.589Z",
       "status": "success",
@@ -2141,32 +2202,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-21T04:48:30.122Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 168,
-      "totalCandidates": 82,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Dune: Part Three review—The pinnacle of sci-fi aesthetics, but that’s not enough to carry a 150-minute movie",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 16,
-          "reason": "hallucination_guard"
-        },
-        {
-          "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-25T19:38:42.589Z"
+  "lastUpdated": "2026-12-25T20:00:47.349Z"
 }
