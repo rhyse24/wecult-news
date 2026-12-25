@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3328,
+  "totalArticles": 3331,
   "runs": [
+    {
+      "timestamp": "2026-12-25T00:00:53.809Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 201,
+      "totalCandidates": 20,
+      "written": [
+        {
+          "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "slug": "af6c189b-king-review-bollywoods-emperor-shah-rukh-khan-has-no-clothes"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
+          "category": "film",
+          "source": "Variety",
+          "score": 13,
+          "slug": "ef2461e5-avengers-doomsday-directors-confront-those-deaths-and-bad-re"
+        },
+        {
+          "title": "4 Best Thriller Movies on Prime Video To Watch Right Now",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 11,
+          "slug": "1ca166a5-4-best-thriller-movies-on-prime-video-to-watch-right-now"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-24T23:59:08.850Z",
       "status": "quota",
@@ -2074,47 +2106,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-20T10:01:16.249Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 209,
-      "totalCandidates": 38,
-      "written": [
-        {
-          "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "slug": "d3364f1a-timothe-chalamet-delivers-passionate-anti-ai-speech-during-s"
-        },
-        {
-          "title": "Well, we're getting a Halo movie",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "slug": "fbbc7b3a-well-were-getting-a-halo-movie"
-        },
-        {
-          "title": "Quote Of The Day By Angela Lansbury: 'If I'd Had My Way, I Wouldn't...'",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 7,
-          "slug": "4ccf2c1c-quote-of-the-day-by-angela-lansbury-if-id-had-my-way-i-would"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "China tells Denis Villeneuve to stay home as it cancels Dune 3's Beijing premiere",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T23:59:08.850Z"
+  "lastUpdated": "2026-12-25T00:00:53.809Z"
 }
