@@ -2,6 +2,16 @@
   "totalArticles": 3328,
   "runs": [
     {
+      "timestamp": "2026-12-24T23:59:08.850Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 201,
+      "totalCandidates": 20,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-24T22:01:09.228Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2104,61 +2114,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-20T08:01:22.597Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 225,
-      "totalCandidates": 23,
-      "written": [
-        {
-          "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "4fdfcbd8-timothe-chalamets-snl-monologue-crashed-by-michael-b-jordan-"
-        },
-        {
-          "title": "How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
-          "category": "film",
-          "source": "Variety",
-          "score": 11,
-          "slug": "871f86ef-how-dune-3-used-a-pigs-head-to-make-robert-pattinsons-gross-"
-        },
-        {
-          "title": "7 Reasons It’s Hard To Watch Harry Potter Today",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "slug": "5546d9c6-7-reasons-its-hard-to-watch-harry-potter-today"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Dune: Part Three’ China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T22:01:09.228Z"
+  "lastUpdated": "2026-12-24T23:59:08.850Z"
 }
