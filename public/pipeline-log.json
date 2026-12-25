@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3348,
+  "totalArticles": 3351,
   "runs": [
+    {
+      "timestamp": "2026-12-25T14:00:48.647Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 167,
+      "totalCandidates": 61,
+      "written": [
+        {
+          "title": "These Are The Nintendo Switch 2 Games We Can't Wait To Play In 2027",
+          "category": "games",
+          "source": "TheGamer",
+          "score": 14,
+          "slug": "d59567e8-these-are-the-nintendo-switch-2-games-we-cant-wait-to-play-i"
+        },
+        {
+          "title": "All FC 27 TOTY lineup predictions",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 12,
+          "slug": "82bb2eb5-all-fc-27-toty-lineup-predictions"
+        },
+        {
+          "title": "GTA 6 Doesn’t Let You Get Lucia’s Chapter 2 Hairstyle Back",
+          "category": "games",
+          "source": "TheGamer",
+          "score": 12,
+          "slug": "f69422da-gta-6-doesnt-let-you-get-lucias-chapter-2-hairstyle-back"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-25T13:21:37.293Z",
       "status": "success",
@@ -2067,17 +2099,7 @@
       "totalCandidates": 25,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-20T23:12:04.288Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 168,
-      "totalCandidates": 34,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-25T13:21:37.293Z"
+  "lastUpdated": "2026-12-25T14:00:48.647Z"
 }
