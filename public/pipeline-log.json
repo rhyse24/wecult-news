@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3351,
+  "totalArticles": 3354,
   "runs": [
+    {
+      "timestamp": "2026-12-25T16:00:47.175Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 160,
+      "totalCandidates": 21,
+      "written": [
+        {
+          "title": "HBO's Harry Potter May Have Already Teased A Major Prisoner Of Azkaban Twist",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "slug": "701592ad-hbos-harry-potter-may-have-already-teased-a-major-prisoner-o"
+        },
+        {
+          "title": "‘Days of Thunder 2’ Director Reveals Why He’s Studying Tony Scott “Relentlessly” Ahead of Tom Cruise Sequel",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "slug": "6ba0a1e6-days-of-thunder-2-director-reveals-why-hes-studying-tony-sco"
+        },
+        {
+          "title": "‘Cliff Booth’ Stars Reveals What Everyone Gets Wrong About David Fincher’s 120 Takes",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "slug": "bf9f63b6-cliff-booth-stars-reveals-what-everyone-gets-wrong-about-dav"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "3 Best Movies on Netflix This Weekend (Dec 26-27)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "5 Biggest Problems Marvel Needs To Fix For Avengers: Secret Wars And Beyond",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T14:00:48.647Z",
       "status": "success",
@@ -2089,17 +2143,7 @@
       "totalCandidates": 33,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-21T00:01:28.721Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 156,
-      "totalCandidates": 25,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-25T14:00:48.647Z"
+  "lastUpdated": "2026-12-25T16:00:47.175Z"
 }
