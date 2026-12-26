@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3382,
+  "totalArticles": 3383,
   "runs": [
+    {
+      "timestamp": "2026-12-26T23:28:10.498Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 141,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "5 Best TV Shows Like Dune",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "18c21cc8-5-best-tv-shows-like-dune"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-26T22:00:54.861Z",
       "status": "quota",
@@ -2212,39 +2230,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-22T10:00:55.978Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 232,
-      "totalCandidates": 49,
-      "written": [
-        {
-          "title": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "475b8e86-lee-byung-huns-the-americans-reimagining-the-koreans-park-se"
-        },
-        {
-          "title": "Easter Eggs, Hidden Details, and Homages in Brad Bird’s ‘Ray Gunn’ on Netflix",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 13,
-          "slug": "112684e6-easter-eggs-hidden-details-and-homages-in-brad-birds-ray-gun"
-        },
-        {
-          "title": "Daniel Radcliffe offers emphatic \"No. No. No. I’m good. I’m good\" to reprising Harry Potter",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 12,
-          "slug": "0334f4c6-daniel-radcliffe-offers-emphatic-no-no-no-im-good-im-good-to"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-26T22:00:54.861Z"
+  "lastUpdated": "2026-12-26T23:28:10.498Z"
 }
