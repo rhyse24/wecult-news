@@ -2,6 +2,38 @@
   "totalArticles": 3363,
   "runs": [
     {
+      "timestamp": "2026-12-26T00:00:53.453Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 138,
+      "totalCandidates": 17,
+      "written": [],
+      "rejected": [
+        {
+          "title": "3 Best Movies on Prime Video To Watch This Weekend (Dec 26-27)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 18,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-25T23:46:59.676Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2141,50 +2173,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-21T10:01:18.239Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 166,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 15,
-          "slug": "8db788b9-harry-potter-actor-janet-mcteer-says-shes-deeply-supportive-"
-        },
-        {
-          "title": "Kevin Feige has mapped out Marvel Studios through 2042",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "slug": "36f0f100-kevin-feige-has-mapped-out-marvel-studios-through-2042"
-        },
-        {
-          "title": "Denis Villeneuve isn't interested in adapting any more Dune books, thank you very much",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 9,
-          "slug": "35b0a7a7-denis-villeneuve-isnt-interested-in-adapting-any-more-dune-b"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 12,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 14 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-25T23:46:59.676Z"
+  "lastUpdated": "2026-12-26T00:00:53.453Z"
 }
