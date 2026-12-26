@@ -2,6 +2,41 @@
   "totalArticles": 3380,
   "runs": [
     {
+      "timestamp": "2026-12-26T18:41:52.340Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 134,
+      "totalCandidates": 15,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        },
+        {
+          "title": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-26T18:01:10.312Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2231,32 +2266,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-22T06:00:54.283Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 230,
-      "totalCandidates": 28,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "3 Best Movies on Prime Video This Week (Dec 21-25)",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 16,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-26T18:01:10.312Z"
+  "lastUpdated": "2026-12-26T18:41:52.340Z"
 }
