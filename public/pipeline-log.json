@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3366,
+  "totalArticles": 3369,
   "runs": [
+    {
+      "timestamp": "2026-12-26T10:01:08.741Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 140,
+      "totalCandidates": 47,
+      "written": [
+        {
+          "title": "The second RPS Christmas Cracker 2026",
+          "category": "games",
+          "source": "Rock Paper Shotgun",
+          "score": 12,
+          "slug": "4fdf4fd7-the-second-rps-christmas-cracker-2026"
+        },
+        {
+          "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+          "category": "games",
+          "source": "Eurogamer",
+          "score": 10,
+          "slug": "3391caa7-hearing-the-legend-of-zelda-ocarina-of-times-sarias-song-for"
+        },
+        {
+          "title": "BioWare’s Legendary Sci-Fi RPG Trilogy Is Now Available on PlayStation Plus",
+          "category": "games",
+          "source": "Collider Games",
+          "score": 10,
+          "slug": "35228fb1-biowares-legendary-sci-fi-rpg-trilogy-is-now-available-on-pl"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Talking Point: What Are You Playing This Weekend? - Issue 664",
+          "category": "games",
+          "source": "Push Square",
+          "score": 13,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T08:00:50.102Z",
       "status": "success",
@@ -2111,47 +2151,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-21T20:01:14.265Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 224,
-      "totalCandidates": 80,
-      "written": [
-        {
-          "title": "Save $15 Off The Legend of Zelda: Ocarina of Time for Switch 2 With Delivery Before Christmas",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "e8e52cf7-save-15-off-the-legend-of-zelda-ocarina-of-time-for-switch-2"
-        },
-        {
-          "title": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "301c397c-gta-6-where-to-find-those-gray-sweatpants-for-jason"
-        },
-        {
-          "title": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "894e0f8b-doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-ide"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Dune: Part Three Feels Neutered And Is Worse For It",
-          "category": "games",
-          "source": "Kotaku",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-26T08:00:50.102Z"
+  "lastUpdated": "2026-12-26T10:01:08.741Z"
 }
