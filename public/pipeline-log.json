@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3363,
+  "totalArticles": 3366,
   "runs": [
+    {
+      "timestamp": "2026-12-26T08:00:50.102Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 147,
+      "totalCandidates": 15,
+      "written": [
+        {
+          "title": "5 Movies To Watch If You Like Werwulf",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "slug": "d6af0e39-5-movies-to-watch-if-you-like-werwulf"
+        },
+        {
+          "title": "The Final Season of Netflix’s “Emily in Paris” is The Fondest of Farewells",
+          "category": "film",
+          "source": "RogerEbert",
+          "score": 6,
+          "slug": "2599b9cb-the-final-season-of-netflixs-emily-in-paris-is-the-fondest-o"
+        },
+        {
+          "title": "5 Best TV Shows Like The Murder Of JonBenét Ramsey",
+          "category": "film",
+          "source": "Looper",
+          "score": 6,
+          "slug": "dd12c59d-5-best-tv-shows-like-the-murder-of-jonbent-ramsey"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "3 Best Action Thrillers To Watch on Netflix This Weekend (December 26-27)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T06:00:53.433Z",
       "status": "quota",
@@ -2097,32 +2151,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-21T18:01:13.265Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 212,
-      "totalCandidates": 20,
-      "written": [
-        {
-          "title": "Dune: Part Three’s Co-Writer Crafted a Sci-Fi Comic That Matches It In Scale",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 17,
-          "slug": "53809e95-dune-part-threes-co-writer-crafted-a-sci-fi-comic-that-match"
-        },
-        {
-          "title": "‘Dune 3’ Cinematographer Linus Sandgren on Why the 15-Minute Opening Battle Took Two Weeks to Shoot and Used Concert Screens the Size of Three Football Fields",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "bf3f8153-dune-3-cinematographer-linus-sandgren-on-why-the-15-minute-o"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-26T06:00:53.433Z"
+  "lastUpdated": "2026-12-26T08:00:50.102Z"
 }
