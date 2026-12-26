@@ -2,6 +2,24 @@
   "totalArticles": 3380,
   "runs": [
     {
+      "timestamp": "2026-12-26T18:01:10.312Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 133,
+      "totalCandidates": 15,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-26T16:00:55.594Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2238,17 +2256,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-22T04:00:35.187Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 230,
-      "totalCandidates": 25,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-26T16:00:55.594Z"
+  "lastUpdated": "2026-12-26T18:01:10.312Z"
 }
