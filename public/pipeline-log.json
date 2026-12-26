@@ -2,6 +2,45 @@
   "totalArticles": 3363,
   "runs": [
     {
+      "timestamp": "2026-12-26T05:13:57.794Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 139,
+      "totalCandidates": 15,
+      "written": [],
+      "rejected": [
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "3 Best Action Thrillers To Watch on Netflix This Weekend (December 26-27)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "5 Movies To Watch If You Like Werwulf",
+          "category": "film",
+          "source": "Looper",
+          "score": 12,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-26T04:00:46.382Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2112,39 +2151,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-21T14:40:15.496Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 184,
-      "totalCandidates": 84,
-      "written": [
-        {
-          "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 18,
-          "slug": "e665d62c-fortnite-characters-are-dominating-the-box-office-thanks-to-"
-        },
-        {
-          "title": "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 14,
-          "slug": "2ce833e0-gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-h"
-        },
-        {
-          "title": "Tim Sweeney Defends Decision to Ban People From Using Fortnite Content to Train AI Models, Amid 'Hypocrite' Claims",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "4555a825-tim-sweeney-defends-decision-to-ban-people-from-using-fortni"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-26T04:00:46.382Z"
+  "lastUpdated": "2026-12-26T05:13:57.794Z"
 }
