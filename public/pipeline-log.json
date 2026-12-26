@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3372,
+  "totalArticles": 3374,
   "runs": [
+    {
+      "timestamp": "2026-12-26T12:40:59.383Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 141,
+      "totalCandidates": 12,
+      "written": [
+        {
+          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "ce72ab45-christmas-eve-box-office-avengers-doomsday-leads-with-sizabl"
+        },
+        {
+          "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "dc1367ca-shah-rukh-khans-king-to-lose-sequence-following-legal-notice"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T12:00:53.554Z",
       "status": "success",
@@ -2163,17 +2196,7 @@
       "totalCandidates": 26,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-21T22:52:59.813Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 228,
-      "totalCandidates": 26,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-26T12:00:53.554Z"
+  "lastUpdated": "2026-12-26T12:40:59.383Z"
 }
