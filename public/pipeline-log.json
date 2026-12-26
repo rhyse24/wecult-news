@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3380,
+  "totalArticles": 3382,
   "runs": [
+    {
+      "timestamp": "2026-12-26T20:00:51.899Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 134,
+      "totalCandidates": 15,
+      "written": [
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "0e3ef937-jk-rowling-says-her-family-gave-hbos-new-harry-potter-series"
+        },
+        {
+          "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "3c3c97da-werwulf-composer-on-using-medieval-instruments-to-create-an-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T18:41:52.340Z",
       "status": "quota",
@@ -2248,25 +2281,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-22T06:03:23.735Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 230,
-      "totalCandidates": 28,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-26T18:41:52.340Z"
+  "lastUpdated": "2026-12-26T20:00:51.899Z"
 }
