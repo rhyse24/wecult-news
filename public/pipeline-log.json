@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3374,
+  "totalArticles": 3377,
   "runs": [
+    {
+      "timestamp": "2026-12-26T14:00:56.704Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 139,
+      "totalCandidates": 28,
+      "written": [
+        {
+          "title": "Saved By The Bell Wouldn't Exist Without This Canceled Disney Channel Show",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 14,
+          "slug": "813a5d04-saved-by-the-bell-wouldnt-exist-without-this-canceled-disney"
+        },
+        {
+          "title": "Tobey Maguire Starred In A '90s Sitcom That Nobody Talks About",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "c4373c9a-tobey-maguire-starred-in-a-90s-sitcom-that-nobody-talks-abou"
+        },
+        {
+          "title": "Paul Reiser's First Leading Role On TV Was In This Forgotten '80s Sitcom",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "f0c5667c-paul-reisers-first-leading-role-on-tv-was-in-this-forgotten-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T12:40:59.383Z",
       "status": "quota",
@@ -2186,17 +2226,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-22T00:00:48.490Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 220,
-      "totalCandidates": 26,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-26T12:40:59.383Z"
+  "lastUpdated": "2026-12-26T14:00:56.704Z"
 }
