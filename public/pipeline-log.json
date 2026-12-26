@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3377,
+  "totalArticles": 3380,
   "runs": [
+    {
+      "timestamp": "2026-12-26T16:00:55.594Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 136,
+      "totalCandidates": 44,
+      "written": [
+        {
+          "title": "GTA 6 patch add long-requested vignette setting but it’s hidden from players",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 12,
+          "slug": "726d0c05-gta-6-patch-add-long-requested-vignette-setting-but-its-hidd"
+        },
+        {
+          "title": "MrBeast reveals how much money he made from 1 billion views on a single video",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 12,
+          "slug": "b1e1f294-mrbeast-reveals-how-much-money-he-made-from-1-billion-views-"
+        },
+        {
+          "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 12,
+          "slug": "26975937-38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospita"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 15,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T14:00:56.704Z",
       "status": "success",
@@ -2208,25 +2248,7 @@
       "totalCandidates": 25,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-22T02:00:33.995Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 229,
-      "totalCandidates": 26,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusively",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-26T14:00:56.704Z"
+  "lastUpdated": "2026-12-26T16:00:55.594Z"
 }
