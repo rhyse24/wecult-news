@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3392,
+  "totalArticles": 3395,
   "runs": [
+    {
+      "timestamp": "2026-12-27T12:00:49.845Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 133,
+      "totalCandidates": 29,
+      "written": [
+        {
+          "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "406bc912-jk-rowling-praises-paapa-essiedu-for-perfectly-embodying-sev"
+        },
+        {
+          "title": "In the aftermath of Avengers: Doomsday, did Marvel's TV shows matter?",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 14,
+          "slug": "c728c2e7-in-the-aftermath-of-avengers-doomsday-did-marvels-tv-shows-m"
+        },
+        {
+          "title": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 13,
+          "slug": "98896f49-harry-potter-premiere-bel-powley-and-daniel-rigby-on-that-me"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-27T10:00:51.653Z",
       "status": "success",
@@ -2170,54 +2202,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-22T22:00:55.447Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 259,
-      "totalCandidates": 50,
-      "written": [
-        {
-          "title": "How ‘Harry Potter’ Director Mark Mylod Is Navigating One of the Biggest Jobs in TV History",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 16,
-          "slug": "074889b1-how-harry-potter-director-mark-mylod-is-navigating-one-of-th"
-        },
-        {
-          "title": "Tom Holland says test screenings led to \"horrendous\" new cut of Spider-Man: Brand New Day",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 15,
-          "slug": "607d0541-tom-holland-says-test-screenings-led-to-horrendous-new-cut-o"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Why Minerva McGonagall From HBO's Harry Potter Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Avengers: Doomsday was a mess, but what was its biggest wasted opportunity?",
-          "category": "tv",
-          "source": "AV Club",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-27T10:00:51.653Z"
+  "lastUpdated": "2026-12-27T12:00:49.845Z"
 }
