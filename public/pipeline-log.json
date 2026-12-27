@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3408,
+  "totalArticles": 3409,
   "runs": [
+    {
+      "timestamp": "2026-12-27T23:35:24.710Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 129,
+      "totalCandidates": 15,
+      "written": [
+        {
+          "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "4de7df14-emma-watson-earns-masters-degree-from-oxford-as-harry-potter"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Every Marvel Movie And TV Series Coming After Avengers: Doomsday And Secret Wars",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-27T22:00:29.893Z",
       "status": "success",
@@ -2199,54 +2232,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-23T10:00:51.170Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 246,
-      "totalCandidates": 45,
-      "written": [
-        {
-          "title": "What To Watch Wednesday: Nocturne And 12 12 12 Finales, Cliff Booth On Netflix, And More",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "67499a0d-what-to-watch-wednesday-nocturne-and-12-12-12-finales-cliff-"
-        },
-        {
-          "title": "‘Untold: One Giant Upset’ Review: Netflix’s Giants Super Bowl Doc Is a Fumble",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 11,
-          "slug": "e43310f3-untold-one-giant-upset-review-netflixs-giants-super-bowl-doc"
-        },
-        {
-          "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 9,
-          "slug": "57af0d21-bollywood-star-govinda-confirmed-for-alliance-season-2-as-pr"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Quote Of The Day By Keanu Reeves: 'I Remember Coming Home And Having Christmas At My House And Having So Many Friends Who...'",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "gemini_fail"
-        },
-        {
-          "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-27T22:00:29.893Z"
+  "lastUpdated": "2026-12-27T23:35:24.710Z"
 }
