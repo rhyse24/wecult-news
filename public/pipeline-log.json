@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3401,
+  "totalArticles": 3404,
   "runs": [
+    {
+      "timestamp": "2026-12-27T18:00:38.887Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 126,
+      "totalCandidates": 13,
+      "written": [
+        {
+          "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "21e70f1a-carrie-fisher-remembered-by-daughter-billie-lourd-in-emotion"
+        },
+        {
+          "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "slug": "57773fe4-jumanji-devours-second-best-franchise-opening-with-56m-as-do"
+        },
+        {
+          "title": "7 Movies Like Dune, but Better",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "slug": "a355ba7c-7-movies-like-dune-but-better"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+          "category": "film",
+          "source": "Variety",
+          "score": 21,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "5 Harry Potter Child Stars Who Grew Up To Have Surprising Careers",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-27T16:00:35.316Z",
       "status": "quota",
@@ -2206,17 +2253,7 @@
       "totalCandidates": 50,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-23T04:00:48.881Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 255,
-      "totalCandidates": 50,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-27T16:00:35.316Z"
+  "lastUpdated": "2026-12-27T18:00:38.887Z"
 }
