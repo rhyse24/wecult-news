@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3386,
+  "totalArticles": 3389,
   "runs": [
+    {
+      "timestamp": "2026-12-27T08:00:47.068Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 138,
+      "totalCandidates": 18,
+      "written": [
+        {
+          "title": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "slug": "774a384b-5-reasons-why-avengers-doomsday-has-the-worst-marvel-post-cr"
+        },
+        {
+          "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+          "category": "film",
+          "source": "Variety",
+          "score": 10,
+          "slug": "c2405765-elizabeth-debicki-on-slapping-brad-pitt-in-the-further-mis-a"
+        },
+        {
+          "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "4e5cb5d6-aaron-taylor-johnson-spent-4-hours-putting-on-his-werwulf-pr"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "5 Best Fantasy Movies With Perfect Endings",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 14,
+          "reason": "hallucination_guard"
+        },
+        {
+          "title": "5 Harry Potter Child Stars Who Grew Up To Have Surprising Careers",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-27T06:00:47.584Z",
       "status": "quota",
@@ -2138,17 +2192,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-22T20:00:56.663Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 256,
-      "totalCandidates": 86,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-27T06:00:47.584Z"
+  "lastUpdated": "2026-12-27T08:00:47.068Z"
 }
