@@ -1,6 +1,49 @@
 {
-  "totalArticles": 3404,
+  "totalArticles": 3405,
   "runs": [
+    {
+      "timestamp": "2026-12-27T18:45:23.960Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 124,
+      "totalCandidates": 26,
+      "written": [
+        {
+          "title": "Why Petunia Dursley From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "1e862a78-why-petunia-dursley-from-hbos-harry-potter-looks-so-familiar"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Yep, You Did Hear Hedwig's Theme In Harry Potter's Premiere Episodes — Here's Why",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        },
+        {
+          "title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-27T18:00:38.887Z",
       "status": "success",
@@ -2243,17 +2286,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-23T06:00:52.538Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 254,
-      "totalCandidates": 50,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-27T18:00:38.887Z"
+  "lastUpdated": "2026-12-27T18:45:23.960Z"
 }
