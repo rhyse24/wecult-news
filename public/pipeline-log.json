@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3383,
+  "totalArticles": 3386,
   "runs": [
+    {
+      "timestamp": "2026-12-27T04:59:37.187Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 142,
+      "totalCandidates": 3,
+      "written": [
+        {
+          "title": "Book Review: ‘The Shadow Stream,' by Kirk Lombard",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 4,
+          "slug": "4684aec9-book-review-the-shadow-stream-by-kirk-lombard"
+        },
+        {
+          "title": "The big books quiz of 2026",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 2,
+          "slug": "1d605064-the-big-books-quiz-of-2026"
+        },
+        {
+          "title": "Lit Hub Weekly: December 21 – 25, 2026",
+          "category": "books",
+          "source": "Literary Hub",
+          "score": 2,
+          "slug": "b8c3a246-lit-hub-weekly-december-21-25-2026"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-27T04:00:53.011Z",
       "status": "quota",
@@ -2116,32 +2148,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-22T16:01:16.976Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 241,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the Secret Wars Comics",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 12,
-          "slug": "3d713531-kevin-feiges-plans-for-a-streamlined-marvel-multiverse-have-"
-        },
-        {
-          "title": "Our Favorite Short Stories and Poems to Read This Holiday Season",
-          "category": "books",
-          "source": "Electric Literature",
-          "score": 11,
-          "slug": "eae2f5de-our-favorite-short-stories-and-poems-to-read-this-holiday-se"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-27T04:00:53.011Z"
+  "lastUpdated": "2026-12-27T04:59:37.187Z"
 }
