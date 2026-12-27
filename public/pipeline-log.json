@@ -2,6 +2,16 @@
   "totalArticles": 3383,
   "runs": [
     {
+      "timestamp": "2026-12-27T04:00:53.011Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 142,
+      "totalCandidates": 3,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-27T02:00:58.051Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2131,54 +2141,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-22T15:39:54.036Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 249,
-      "totalCandidates": 48,
-      "written": [
-        {
-          "title": "Why Taylor Sheridan Changed The Setting Of Tulsa King Spin-Off Frisco King",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "fd7d1434-why-taylor-sheridan-changed-the-setting-of-tulsa-king-spin-o"
-        },
-        {
-          "title": "See ‘Sterling Point’s Bo Bragason in ‘The Legend of Zelda’ Trailer",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 12,
-          "slug": "e28bba35-see-sterling-points-bo-bragason-in-the-legend-of-zelda-trail"
-        },
-        {
-          "title": "MS NOW: Rachel Maddow Reveals New Nickname for Donald Trump",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 12,
-          "slug": "6a1507c5-ms-now-rachel-maddow-reveals-new-nickname-for-donald-trump"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Why Minerva McGonagall From HBO's Harry Potter Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Why Marshals Star Brecken Merrill Thinks He's No Longer 'Acting' As Tate Dutton",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-27T02:00:58.051Z"
+  "lastUpdated": "2026-12-27T04:00:53.011Z"
 }
