@@ -1,6 +1,35 @@
 {
-  "totalArticles": 3395,
+  "totalArticles": 3396,
   "runs": [
+    {
+      "timestamp": "2026-12-27T12:53:01.227Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 130,
+      "totalCandidates": 16,
+      "written": [
+        {
+          "title": "5 Best Fantasy Movies With Perfect Endings",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 13,
+          "slug": "8e235e89-5-best-fantasy-movies-with-perfect-endings"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-27T12:00:49.845Z",
       "status": "success",
@@ -2166,43 +2195,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-23T00:00:53.572Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 250,
-      "totalCandidates": 28,
-      "written": [
-        {
-          "title": "How The Avengers: Doomsday Trailers Lied To Us",
-          "category": "film",
-          "source": "Looper",
-          "score": 16,
-          "slug": "c125b690-how-the-avengers-doomsday-trailers-lied-to-us"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "The Legend of Zelda Trailer Breakdown: Beedle, King Rhoam, the Triforce, and More",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 14 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-27T12:00:49.845Z"
+  "lastUpdated": "2026-12-27T12:53:01.227Z"
 }
