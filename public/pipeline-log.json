@@ -2,6 +2,16 @@
   "totalArticles": 3383,
   "runs": [
     {
+      "timestamp": "2026-12-27T02:00:58.051Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 140,
+      "totalCandidates": 3,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-27T00:01:03.617Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2168,39 +2178,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-22T14:00:50.705Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 249,
-      "totalCandidates": 25,
-      "written": [
-        {
-          "title": "‘Harry Potter’ Movies Graphics Duo MinaLima Launching Their Own Original IP ‘An Owl Called Maxwell’ (EXCLUSIVE)",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "652b59d6-harry-potter-movies-graphics-duo-minalima-launching-their-ow"
-        },
-        {
-          "title": "‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "b2cf2d25-jumanji-open-world-review-the-fifth-jumanji-movie-replays-th"
-        },
-        {
-          "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 16,
-          "slug": "3ecb76d7-new-york-theater-employee-reveals-himself-as-the-brainchild-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-27T00:01:03.617Z"
+  "lastUpdated": "2026-12-27T02:00:58.051Z"
 }
