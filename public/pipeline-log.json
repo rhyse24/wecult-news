@@ -2,6 +2,24 @@
   "totalArticles": 3386,
   "runs": [
     {
+      "timestamp": "2026-12-27T06:00:47.584Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 140,
+      "totalCandidates": 18,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-27T04:59:37.187Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2130,25 +2148,7 @@
       "totalCandidates": 86,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-22T18:00:54.887Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 256,
-      "totalCandidates": 29,
-      "written": [
-        {
-          "title": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History",
-          "category": "film",
-          "source": "Variety",
-          "score": 19,
-          "slug": "fd7bb975-with-avengers-doomsday-disney-launches-tie-ins-across-10-vid"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-27T04:59:37.187Z"
+  "lastUpdated": "2026-12-27T06:00:47.584Z"
 }
