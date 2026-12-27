@@ -2,6 +2,16 @@
   "totalArticles": 3383,
   "runs": [
     {
+      "timestamp": "2026-12-27T00:01:03.617Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 132,
+      "totalCandidates": 3,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-26T23:28:10.498Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2190,47 +2200,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-22T12:00:54.700Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 241,
-      "totalCandidates": 88,
-      "written": [
-        {
-          "title": "Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release",
-          "category": "games",
-          "source": "Collider Games",
-          "score": 13,
-          "slug": "95c0ef47-rockstars-grand-theft-auto-vi-is-officially-expanding-with-a"
-        },
-        {
-          "title": "New satirical comedy based on Bungie's development of Halo in the works",
-          "category": "games",
-          "source": "GamesIndustry.biz",
-          "score": 12,
-          "slug": "92f15d09-new-satirical-comedy-based-on-bungies-development-of-halo-in"
-        },
-        {
-          "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 12,
-          "slug": "658e98f0-youre-reading-more-into-this-than-is-there---epic-prohibits-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-26T23:28:10.498Z"
+  "lastUpdated": "2026-12-27T00:01:03.617Z"
 }
