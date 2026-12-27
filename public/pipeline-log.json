@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3399,
+  "totalArticles": 3401,
   "runs": [
+    {
+      "timestamp": "2026-12-27T16:00:35.316Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 127,
+      "totalCandidates": 26,
+      "written": [
+        {
+          "title": "The First Dune Sequel Adaptation Was A Sci-Fi Channel Miniseries Starring James McAvoy",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "6fc5586d-the-first-dune-sequel-adaptation-was-a-sci-fi-channel-minise"
+        },
+        {
+          "title": "Before Their DC Movie, This Superhero Team Had A Live-Action Series On The WB",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "b928f52e-before-their-dc-movie-this-superhero-team-had-a-live-action-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-27T14:01:07.193Z",
       "status": "success",
@@ -2183,25 +2216,7 @@
       "totalCandidates": 50,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-23T02:03:12.729Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 255,
-      "totalCandidates": 51,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-27T14:01:07.193Z"
+  "lastUpdated": "2026-12-27T16:00:35.316Z"
 }
