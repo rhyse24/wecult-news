@@ -2,6 +2,16 @@
   "totalArticles": 3410,
   "runs": [
     {
+      "timestamp": "2026-12-28T05:31:48.344Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 131,
+      "totalCandidates": 1,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-28T04:00:36.805Z",
       "status": "filtered",
       "articlesWritten": 0,
@@ -2156,32 +2166,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-23T17:05:59.530Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 247,
-      "totalCandidates": 26,
-      "written": [
-        {
-          "title": "The Legend of Zelda Movie Trailer’s Mystery Characters Hint at Ocarina of Time  Plot",
-          "category": "books",
-          "source": "Reactor Mag",
-          "score": 17,
-          "slug": "25035cc9-the-legend-of-zelda-movie-trailers-mystery-characters-hint-a"
-        },
-        {
-          "title": "HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead.",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 15,
-          "slug": "152bed4f-hbos-harry-potter-series-bets-on-millennial-nostalgia-some-h"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-28T04:00:36.805Z"
+  "lastUpdated": "2026-12-28T05:31:48.344Z"
 }
