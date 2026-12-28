@@ -2,6 +2,25 @@
   "totalArticles": 3410,
   "runs": [
     {
+      "timestamp": "2026-12-28T04:00:36.805Z",
+      "status": "filtered",
+      "articlesWritten": 0,
+      "quotaExhausted": false,
+      "totalFetched": 132,
+      "totalCandidates": 1,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Book Review: ‘Magazine,’ by Ben Lasman",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 5,
+          "reason": "topic_dedup_recent"
+        }
+      ],
+      "filterNote": "1 aday işlendi, tümü kalite/hallüsinasyon kontrolünden geçemedi"
+    },
+    {
       "timestamp": "2026-12-28T02:00:51.354Z",
       "status": "filtered",
       "articlesWritten": 0,
@@ -2162,25 +2181,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-23T16:00:59.977Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 248,
-      "totalCandidates": 44,
-      "written": [
-        {
-          "title": "Why Rubeus Hagrid From HBO's Harry Potter Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "7d69c759-why-rubeus-hagrid-from-hbos-harry-potter-looks-so-familiar"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-28T02:00:51.354Z"
+  "lastUpdated": "2026-12-28T04:00:36.805Z"
 }
