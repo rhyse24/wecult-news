@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3409,
+  "totalArticles": 3410,
   "runs": [
+    {
+      "timestamp": "2026-12-28T00:00:54.809Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 119,
+      "totalCandidates": 20,
+      "written": [
+        {
+          "title": "Rizzoli And Isles' Angie Harmon Voiced Barbara Gordon In A Fan-Favorite Batman Series",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "189b42e6-rizzoli-and-isles-angie-harmon-voiced-barbara-gordon-in-a-fa"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-27T23:35:24.710Z",
       "status": "quota",
@@ -2196,43 +2222,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-23T12:00:57.887Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 240,
-      "totalCandidates": 83,
-      "written": [
-        {
-          "title": " The 6 things we want most from GTA 6 Online ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 16,
-          "slug": "d6f7a08b-the-6-things-we-want-most-from-gta-6-online"
-        },
-        {
-          "title": "Story Of Seasons: Grand Bazaar Sales Surpass 1 Million",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 13,
-          "slug": "5b390037-story-of-seasons-grand-bazaar-sales-surpass-1-million"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "GTA 6 vs Red Dead Redemption 2 – Where Each Game Does It Better",
-          "category": "games",
-          "source": "GamingBolt",
-          "score": 13,
-          "reason": "quality_gate",
-          "errors": [
-            "EN body too long: 589 words (max 580)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-27T23:35:24.710Z"
+  "lastUpdated": "2026-12-28T00:00:54.809Z"
 }
