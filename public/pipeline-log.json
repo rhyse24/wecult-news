@@ -2,6 +2,25 @@
   "totalArticles": 3410,
   "runs": [
     {
+      "timestamp": "2026-12-28T02:00:51.354Z",
+      "status": "filtered",
+      "articlesWritten": 0,
+      "quotaExhausted": false,
+      "totalFetched": 130,
+      "totalCandidates": 1,
+      "written": [],
+      "rejected": [
+        {
+          "title": "Book Review: ‘Magazine,’ by Ben Lasman",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 7,
+          "reason": "topic_dedup_recent"
+        }
+      ],
+      "filterNote": "1 aday işlendi, tümü kalite/hallüsinasyon kontrolünden geçemedi"
+    },
+    {
       "timestamp": "2026-12-28T00:00:54.809Z",
       "status": "quota",
       "articlesWritten": 1,
@@ -2161,68 +2180,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-23T14:00:51.441Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 241,
-      "totalCandidates": 24,
-      "written": [
-        {
-          "title": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "3c115012-ming-na-wen-to-be-honored-by-society-of-voice-arts-and-scien"
-        },
-        {
-          "title": "First Harry Potter HBO Series Reactions Have Everyone Saying The Same Thing",
-          "category": "film",
-          "source": "Looper",
-          "score": 11,
-          "slug": "45649c14-first-harry-potter-hbo-series-reactions-have-everyone-saying"
-        },
-        {
-          "title": "The Best Movies of 2026",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 10,
-          "slug": "962b8d77-the-best-movies-of-2026"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Jumanji: Open World Director on the Joys of the Franchise",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "8 Forgotten Time Travel Movies That Can Be Called Masterpieces",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Magneto Is Already Everything Avengers: Doomsday Wanted Doctor Doom to Be",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Everything Rumored To Have Been Cut From Avengers: Doomsday, Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-28T00:00:54.809Z"
+  "lastUpdated": "2026-12-28T02:00:51.354Z"
 }
