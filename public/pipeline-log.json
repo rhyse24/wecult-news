@@ -1,6 +1,70 @@
 {
-  "totalArticles": 3417,
+  "totalArticles": 3420,
   "runs": [
+    {
+      "timestamp": "2026-12-28T12:00:40.287Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 138,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "Netflix Cancelations 2026: The Full List of All 27 Axed Shows",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 11,
+          "slug": "fa3cd7f4-netflix-cancelations-2026-the-full-list-of-all-27-axed-shows"
+        },
+        {
+          "title": "An Early Twilight Zone Episode Recycled Costumes And Footage From A Classic Sci-Fi Movie",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "slug": "9477e00e-an-early-twilight-zone-episode-recycled-costumes-and-footage"
+        },
+        {
+          "title": "Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE)",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 9,
+          "slug": "d0b4cf04-taapsee-pannu-plays-boss-to-mother-in-law-sakshi-tanwar-in-t"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "5 Underrated European Netflix Series From 2026",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 16,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 14,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        },
+        {
+          "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-28T10:00:36.731Z",
       "status": "success",
@@ -2159,25 +2223,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-23T22:42:01.474Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 243,
-      "totalCandidates": 43,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films'",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-28T10:00:36.731Z"
+  "lastUpdated": "2026-12-28T12:00:40.287Z"
 }
