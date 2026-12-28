@@ -1,6 +1,63 @@
 {
-  "totalArticles": 3420,
+  "totalArticles": 3423,
   "runs": [
+    {
+      "timestamp": "2026-12-28T14:00:52.131Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 115,
+      "totalCandidates": 15,
+      "written": [
+        {
+          "title": "Doctor Doom's Surprising Connection To Stephen King, Explained",
+          "category": "film",
+          "source": "Looper",
+          "score": 14,
+          "slug": "33c25bfc-doctor-dooms-surprising-connection-to-stephen-king-explained"
+        },
+        {
+          "title": "Every Marvel Movie And TV Series Coming After Avengers: Doomsday And Secret Wars",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "slug": "79f20f40-every-marvel-movie-and-tv-series-coming-after-avengers-dooms"
+        },
+        {
+          "title": "British Martial Arts Fantasy ‘The Ninth Master’ Lands at Cappu Films for International Sales (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "ae8956cf-british-martial-arts-fantasy-the-ninth-master-lands-at-cappu"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        },
+        {
+          "title": "Sundance Competition Film ‘Thirstygirl,’ Executive Produced by Chloé Zhao, Boarded by Paradise City Sales (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-28T12:00:40.287Z",
       "status": "success",
@@ -2197,33 +2254,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-24T00:00:52.061Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 235,
-      "totalCandidates": 36,
-      "written": [
-        {
-          "title": "On the ‘Harry Potter’ Series Set: Strolling Through the Magical Corridors of Hogwarts",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 17,
-          "slug": "2416c903-on-the-harry-potter-series-set-strolling-through-the-magical"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films'",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-28T12:00:40.287Z"
+  "lastUpdated": "2026-12-28T14:00:52.131Z"
 }
