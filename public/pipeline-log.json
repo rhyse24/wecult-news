@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3426,
+  "totalArticles": 3427,
   "runs": [
+    {
+      "timestamp": "2026-12-28T18:00:54.953Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 142,
+      "totalCandidates": 33,
+      "written": [
+        {
+          "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 16,
+          "slug": "6aece00a-kit-harington-says-controversy-around-jk-rowling-and-harry-p"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Why Molly Weasley From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-28T16:00:38.485Z",
       "status": "success",
@@ -2229,17 +2262,7 @@
       "totalCandidates": 82,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-24T05:30:02.308Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 242,
-      "totalCandidates": 82,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-28T16:00:38.485Z"
+  "lastUpdated": "2026-12-28T18:00:54.953Z"
 }
