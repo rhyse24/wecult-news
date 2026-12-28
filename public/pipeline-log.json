@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3414,
+  "totalArticles": 3417,
   "runs": [
+    {
+      "timestamp": "2026-12-28T10:00:36.731Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 135,
+      "totalCandidates": 54,
+      "written": [
+        {
+          "title": "The fourth RPS Christmas Cracker 2026",
+          "category": "games",
+          "source": "Rock Paper Shotgun",
+          "score": 12,
+          "slug": "38f44e14-the-fourth-rps-christmas-cracker-2026"
+        },
+        {
+          "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 11,
+          "slug": "92170de7-emergency-doctors-say-they-want-violent-hospital-missions-re"
+        },
+        {
+          "title": "2026’s Best Games Showed AI For The Villain It Truly Is",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 11,
+          "slug": "378f5252-2026s-best-games-showed-ai-for-the-villain-it-truly-is"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-28T08:00:38.170Z",
       "status": "success",
@@ -2145,36 +2177,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-23T22:00:57.112Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 244,
-      "totalCandidates": 80,
-      "written": [
-        {
-          "title": "When will Harry Potter Season 1 release? Exact date and time",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 17,
-          "slug": "901a45f6-when-will-harry-potter-season-1-release-exact-date-and-time"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 16,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 13 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-28T08:00:38.170Z"
+  "lastUpdated": "2026-12-28T10:00:36.731Z"
 }
