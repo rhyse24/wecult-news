@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3457,
+  "totalArticles": 3459,
   "runs": [
+    {
+      "timestamp": "2026-12-29T23:16:21.591Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 188,
+      "totalCandidates": 49,
+      "written": [
+        {
+          "title": "Eagle-eyed AI hunters have Jumanji: Open World in crosshairs",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 15,
+          "slug": "2bada591-eagle-eyed-ai-hunters-have-jumanji-open-world-in-crosshairs"
+        },
+        {
+          "title": "Fox Kids Banned Batman: The Animated Series From Using One Classic DC Villain",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "0274a746-fox-kids-banned-batman-the-animated-series-from-using-one-cl"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Why Garrick Ollivander From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Yellowstone’ Actor Marlin ‘Boots’ Southerland’s Cause of Death Revealed",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T22:00:46.433Z",
       "status": "quota",
@@ -2309,39 +2356,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-25T08:01:05.655Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 192,
-      "totalCandidates": 70,
-      "written": [
-        {
-          "title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 13,
-          "slug": "1b8c7f3c-feature-making-music-in-ocarina-of-time-using-the-game-the-z"
-        },
-        {
-          "title": " Fortnite players get another $48 million in refunds from the US government ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 10,
-          "slug": "068950fb-fortnite-players-get-another-48-million-in-refunds-from-the-"
-        },
-        {
-          "title": "Minecraft Snowball Showdown event countdown: Exact date and time",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 10,
-          "slug": "abf68650-minecraft-snowball-showdown-event-countdown-exact-date-and-t"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-29T22:00:46.433Z"
+  "lastUpdated": "2026-12-29T23:16:21.591Z"
 }
