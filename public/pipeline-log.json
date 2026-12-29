@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3456,
+  "totalArticles": 3457,
   "runs": [
+    {
+      "timestamp": "2026-12-29T22:00:46.433Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 181,
+      "totalCandidates": 17,
+      "written": [
+        {
+          "title": "VHS Rises: Why VCRs, Cassettes, and Other Dead Media Are Returning",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 12,
+          "slug": "e316f236-vhs-rises-why-vcrs-cassettes-and-other-dead-media-are-return"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T20:00:45.484Z",
       "status": "quota",
@@ -2315,40 +2341,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-25T06:00:54.206Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 200,
-      "totalCandidates": 20,
-      "written": [
-        {
-          "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "a148452e-werwulf-director-robert-eggers-on-the-movies-disturbing-tran"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "4 Best Western Movies To Watch on Prime Video Right Now",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-29T20:00:45.484Z"
+  "lastUpdated": "2026-12-29T22:00:46.433Z"
 }
