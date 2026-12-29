@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3433,
+  "totalArticles": 3436,
   "runs": [
+    {
+      "timestamp": "2026-12-29T08:00:41.021Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 166,
+      "totalCandidates": 45,
+      "written": [
+        {
+          "title": "HBO’s ‘Harry Potter’ Audience Score Surges After Apparent Review Bombing",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 13,
+          "slug": "2872c344-hbos-harry-potter-audience-score-surges-after-apparent-revie"
+        },
+        {
+          "title": "Yellowstone Actor Marlin 'Boots' Southerland Dead At 80",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "901c96fb-yellowstone-actor-marlin-boots-southerland-dead-at-80"
+        },
+        {
+          "title": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "slug": "5ad0e6cc-new-star-wars-boss-dave-filoni-rejects-claim-hes-recycling-c"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Kit Harington acknowledges \"very strong feelings\" about Harry Potter, keeps his own to himself",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T06:00:49.412Z",
       "status": "quota",
@@ -2139,32 +2193,7 @@
           "reason": "hallucination_guard"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-24T18:00:52.660Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 213,
-      "totalCandidates": 44,
-      "written": [
-        {
-          "title": "10 Marvel TV Characters We Wish Were In Avengers: Doomsday",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "bb78c4f4-10-marvel-tv-characters-we-wish-were-in-avengers-doomsday"
-        },
-        {
-          "title": "Why Severus Snape From HBO's Harry Potter Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "557855e4-why-severus-snape-from-hbos-harry-potter-looks-so-familiar"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-29T06:00:49.412Z"
+  "lastUpdated": "2026-12-29T08:00:41.021Z"
 }
