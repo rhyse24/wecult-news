@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3454,
+  "totalArticles": 3456,
   "runs": [
+    {
+      "timestamp": "2026-12-29T20:00:45.484Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 176,
+      "totalCandidates": 37,
+      "written": [
+        {
+          "title": "‘Harry Potter’: Why Was Ginny Weasley Recast in Season 2?",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 15,
+          "slug": "dd6eb516-harry-potter-why-was-ginny-weasley-recast-in-season-2"
+        },
+        {
+          "title": "Marshals Season 2: Jimmy's Episode Count Confirmed Ahead Of His Yellowstone Return",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "641ce126-marshals-season-2-jimmys-episode-count-confirmed-ahead-of-hi"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Why Garrick Ollivander From HBO's Harry Potter Looks So Familiar",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Yellowstone’ Actor Marlin ‘Boots’ Southerland’s Cause of Death Revealed",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T18:00:34.970Z",
       "status": "success",
@@ -2301,25 +2348,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-25T05:44:20.151Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 200,
-      "totalCandidates": 19,
-      "written": [],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-29T18:00:34.970Z"
+  "lastUpdated": "2026-12-29T20:00:45.484Z"
 }
