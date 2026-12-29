@@ -2,6 +2,31 @@
   "totalArticles": 3433,
   "runs": [
     {
+      "timestamp": "2026-12-29T06:00:49.412Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 157,
+      "totalCandidates": 39,
+      "written": [],
+      "rejected": [
+        {
+          "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 19,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-29T04:00:55.524Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2139,54 +2164,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-24T16:00:58.047Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 215,
-      "totalCandidates": 18,
-      "written": [
-        {
-          "title": "Everything Rumored To Have Been Cut From Avengers: Doomsday, Explained",
-          "category": "film",
-          "source": "Looper",
-          "score": 10,
-          "slug": "64e63576-everything-rumored-to-have-been-cut-from-avengers-doomsday-e"
-        },
-        {
-          "title": "Marvel Just Confirmed A Long-Running Fan Theory About Avengers: Secret Wars",
-          "category": "film",
-          "source": "Den of Geek Film",
-          "score": 9,
-          "slug": "007bde92-marvel-just-confirmed-a-long-running-fan-theory-about-avenge"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-29T04:00:55.524Z"
+  "lastUpdated": "2026-12-29T06:00:49.412Z"
 }
