@@ -1,6 +1,74 @@
 {
-  "totalArticles": 3430,
+  "totalArticles": 3433,
   "runs": [
+    {
+      "timestamp": "2026-12-29T04:00:55.524Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 158,
+      "totalCandidates": 16,
+      "written": [
+        {
+          "title": "8 MCU Movies That Are 10/10 Masterpieces",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "slug": "0b1f4515-8-mcu-movies-that-are-1010-masterpieces"
+        },
+        {
+          "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "cc8a2179-craig-baldwin-influential-collage-and-experimental-filmmaker"
+        },
+        {
+          "title": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "slug": "ed60dfa0-marlin-boots-southerland-yellowstone-and-no-country-for-old-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "3 Best Movies on Prime Video This Week (Dec 28-Jan 1)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 18,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
+          "category": "film",
+          "source": "Variety",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Why Dune: Part Three Is Leaving Fans Furious",
+          "category": "film",
+          "source": "Looper",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 9,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T02:00:31.046Z",
       "status": "quota",
@@ -2118,50 +2186,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-24T14:00:53.257Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 216,
-      "totalCandidates": 78,
-      "written": [
-        {
-          "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-          "category": "games",
-          "source": "Eurogamer",
-          "score": 17,
-          "slug": "91f43f70-some-fortnite-players-are-waking-up-to-v-buck-refunds-as-epi"
-        },
-        {
-          "title": " Valve is terrorising its own MOBA with game-breaking items ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 15,
-          "slug": "1aae9964-valve-is-terrorising-its-own-moba-with-game-breaking-items"
-        },
-        {
-          "title": "Nintendo fans convinced Avengers: Doomsday has “exact same” plot as Super Smash Bros Brawl",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 15,
-          "slug": "e02fd808-nintendo-fans-convinced-avengers-doomsday-has-exact-same-plo"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 16,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 14 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-29T02:00:31.046Z"
+  "lastUpdated": "2026-12-29T04:00:55.524Z"
 }
