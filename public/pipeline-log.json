@@ -1,6 +1,63 @@
 {
-  "totalArticles": 3445,
+  "totalArticles": 3448,
   "runs": [
+    {
+      "timestamp": "2026-12-29T14:00:50.966Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 164,
+      "totalCandidates": 39,
+      "written": [
+        {
+          "title": "Moviegoers spent Christmas Day with Avengers: Doomsday",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "slug": "efa22de5-moviegoers-spent-christmas-day-with-avengers-doomsday"
+        },
+        {
+          "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
+          "category": "tv",
+          "source": "Anime News Network",
+          "score": 10,
+          "slug": "33eee62a-one-punch-man-season-3-part-2-streams-on-hulu-in-us-disney-i"
+        },
+        {
+          "title": "Why The '90s Superman Cartoon Show Was Forced To Change Supergirl's Origin Story",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 9,
+          "slug": "d0053a56-why-the-90s-superman-cartoon-show-was-forced-to-change-super"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": " TV Spy — Bosch, The Pitt, and all the US dramas you can watch on UK services: 2-8 January ",
+          "category": "tv",
+          "source": "What to Watch",
+          "score": 13,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T12:00:36.188Z",
       "status": "success",
@@ -2270,17 +2327,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-24T23:59:08.850Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 201,
-      "totalCandidates": 20,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-29T12:00:36.188Z"
+  "lastUpdated": "2026-12-29T14:00:50.966Z"
 }
