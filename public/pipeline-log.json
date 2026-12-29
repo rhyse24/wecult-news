@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3428,
+  "totalArticles": 3429,
   "runs": [
+    {
+      "timestamp": "2026-12-29T00:03:49.283Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 154,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "Harry Potter Draws 46.8 Million Viewers Worldwide, Sets HBO Premiere Record",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "eb8091e3-harry-potter-draws-468-million-viewers-worldwide-sets-hbo-pr"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-28T22:01:00.881Z",
       "status": "quota",
@@ -2209,54 +2227,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-24T10:00:51.377Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 230,
-      "totalCandidates": 41,
-      "written": [
-        {
-          "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "slug": "a4bc2cbb-frisco-king-scores-no-4-biggest-paramount-launch-ever-with-4"
-        },
-        {
-          "title": "Paapa Essiedu and Janet McTeer Aren’t Emulating ‘Harry Potter’ Icons Alan Rickman, Maggie Smith — But They Are Paying Poignant Tributes",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 13,
-          "slug": "36539b03-paapa-essiedu-and-janet-mcteer-arent-emulating-harry-potter-"
-        },
-        {
-          "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 10,
-          "slug": "82f730b8-heated-rivalry-movie-a-kingfisher-christmas-wraps-production"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films'",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "What To Watch Thursday: Emily In Paris Says Goodbye, Christmas Eve Mass On NBC, And More",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-28T22:01:00.881Z"
+  "lastUpdated": "2026-12-29T00:03:49.283Z"
 }
