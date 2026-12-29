@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3451,
+  "totalArticles": 3454,
   "runs": [
+    {
+      "timestamp": "2026-12-29T18:00:34.970Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 187,
+      "totalCandidates": 77,
+      "written": [
+        {
+          "title": "‘Hogwarts Legacy 2’ Has a Major Connection to HBO’s ‘Harry Potter’ Reboot",
+          "category": "games",
+          "source": "Collider Games",
+          "score": 16,
+          "slug": "6d7cb129-hogwarts-legacy-2-has-a-major-connection-to-hbos-harry-potte"
+        },
+        {
+          "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "4fee5cd7-make-the-fighting-like-gta-6-and-def-jam-vendetta-soulja-boy"
+        },
+        {
+          "title": "Ghost Of Tsushima Is So Good I Got A Tattoo Of It, And Now It’s Cheaper Than Ever",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 13,
+          "slug": "0f32710b-ghost-of-tsushima-is-so-good-i-got-a-tattoo-of-it-and-now-it"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-29T17:47:34.847Z",
       "status": "quota",
@@ -2287,39 +2319,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-25T04:00:48.142Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 203,
-      "totalCandidates": 44,
-      "written": [
-        {
-          "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 19,
-          "slug": "0e745442-harry-potter-takes-over-the-hbo-max-app-with-new-features-ex"
-        },
-        {
-          "title": "7 Movies to Watch After ‘The Further Mis-Adventures of Cliff Booth’",
-          "category": "tv",
-          "source": "What's on Netflix",
-          "score": 16,
-          "slug": "1a027595-7-movies-to-watch-after-the-further-mis-adventures-of-cliff-"
-        },
-        {
-          "title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 14,
-          "slug": "0c32f09f-the-new-harry-potter-trio-prepares-to-stupefy-us-all"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-29T17:47:34.847Z"
+  "lastUpdated": "2026-12-29T18:00:34.970Z"
 }
