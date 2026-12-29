@@ -1,6 +1,67 @@
 {
-  "totalArticles": 3439,
+  "totalArticles": 3442,
   "runs": [
+    {
+      "timestamp": "2026-12-29T10:00:33.079Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 162,
+      "totalCandidates": 16,
+      "written": [
+        {
+          "title": "Why Dune: Part Three Is Leaving Fans Furious",
+          "category": "film",
+          "source": "Looper",
+          "score": 11,
+          "slug": "b889929d-why-dune-part-three-is-leaving-fans-furious"
+        },
+        {
+          "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+          "category": "film",
+          "source": "Variety",
+          "score": 7,
+          "slug": "4594d76f-adam-schiff-vows-to-bring-back-hollywood-tax-credit-bill-in-"
+        },
+        {
+          "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 7,
+          "slug": "f538d188-disney-becomes-first-studio-to-cross-6b-at-2026-global-box-o"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "3 Best Movies on Netflix This Week (Dec 28-Jan 1)",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 15,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 7,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T09:16:19.299Z",
       "status": "success",
@@ -2189,25 +2250,7 @@
       "totalCandidates": 20,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-24T20:00:53.029Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 211,
-      "totalCandidates": 7,
-      "written": [
-        {
-          "title": "A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 7,
-          "slug": "2b62ad2a-a-rare-moby-dick-emerges-nearly-a-century-after-a-library-he"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-29T09:16:19.299Z"
+  "lastUpdated": "2026-12-29T10:00:33.079Z"
 }
