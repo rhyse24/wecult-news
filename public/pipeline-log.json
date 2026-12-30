@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3470,
+  "totalArticles": 3473,
   "runs": [
+    {
+      "timestamp": "2026-12-30T12:00:49.043Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 183,
+      "totalCandidates": 74,
+      "written": [
+        {
+          "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "51ceb4fa-gta-6-players-are-making-maps-and-studying-cut-content-to-pr"
+        },
+        {
+          "title": "The sixth RPS Christmas Cracker 2026",
+          "category": "games",
+          "source": "Rock Paper Shotgun",
+          "score": 12,
+          "slug": "979964be-the-sixth-rps-christmas-cracker-2026"
+        },
+        {
+          "title": "GTA 6 has secretly made relationship system even harder in new update",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 12,
+          "slug": "1f663e50-gta-6-has-secretly-made-relationship-system-even-harder-in-n"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "GTA 6 Quietly Makes It Easier To Ruin Your Relationship",
+          "category": "games",
+          "source": "Pure Xbox",
+          "score": 13,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-30T10:01:06.714Z",
       "status": "success",
@@ -2188,68 +2228,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-25T20:00:47.349Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 160,
-      "totalCandidates": 20,
-      "written": [
-        {
-          "title": "5 Biggest Problems Marvel Needs To Fix For Avengers: Secret Wars And Beyond",
-          "category": "film",
-          "source": "Looper",
-          "score": 12,
-          "slug": "c358a051-5-biggest-problems-marvel-needs-to-fix-for-avengers-secret-w"
-        },
-        {
-          "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
-          "category": "film",
-          "source": "Variety",
-          "score": 9,
-          "slug": "55fab34f-scott-eastwood-thanks-fans-for-love-and-support-following-da"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "5 Movies To Watch If You Like Werwulf",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "HBO's Harry Potter Makes One Character's Introduction A Setup For Heartbreak",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "3 Best Oscar Contenders To Watch on Netflix This Weekend (December 26-27)",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "5 Best Sam Peckinpah Movies That Aren't Westerns",
-          "category": "film",
-          "source": "Looper",
-          "score": 9,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30T10:01:06.714Z"
+  "lastUpdated": "2026-12-30T12:00:49.043Z"
 }
