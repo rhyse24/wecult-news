@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3476,
+  "totalArticles": 3479,
   "runs": [
+    {
+      "timestamp": "2026-12-30T14:00:43.476Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 176,
+      "totalCandidates": 16,
+      "written": [
+        {
+          "title": "Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 19,
+          "slug": "9f4c802f-timothe-chalamet-says-people-are-yearning-for-great-movies-m"
+        },
+        {
+          "title": "Janet McTeer, Who Plays Professor McGonagall in ‘Harry Potter’ Series, Says She ‘Can’t Out-Maggie’ Maggie Smith, Who Played Her in Films",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "3adfc1ae-janet-mcteer-who-plays-professor-mcgonagall-in-harry-potter-"
+        },
+        {
+          "title": "‘Jumanji: Open World’ Tops U.K., Ireland Holiday Box Office",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "86690ae5-jumanji-open-world-tops-uk-ireland-holiday-box-office"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-30T13:53:24.437Z",
       "status": "success",
@@ -2213,36 +2245,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-25T23:46:59.676Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 147,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "HBO's Harry Potter Series Reveals Prince, Dolly Parton And Other Celebrities Are Wizards",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 19,
-          "slug": "0bd69f7c-hbos-harry-potter-series-reveals-prince-dolly-parton-and-oth"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘P-Valley’: Is [Spoiler] Dead? Inside That Shocking Episode 5 Twist",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 10,
-          "reason": "quality_gate",
-          "errors": [
-            "EN body has no section headings (need ≥1)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30T13:53:24.437Z"
+  "lastUpdated": "2026-12-30T14:00:43.476Z"
 }
