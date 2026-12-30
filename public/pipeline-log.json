@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3464,
+  "totalArticles": 3467,
   "runs": [
+    {
+      "timestamp": "2026-12-30T08:00:45.155Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 187,
+      "totalCandidates": 11,
+      "written": [
+        {
+          "title": "New Books Out This Week, Plus More of the Best Under-the-Radar Releases of 2026",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 7,
+          "slug": "3e56dc7a-new-books-out-this-week-plus-more-of-the-best-under-the-rada"
+        },
+        {
+          "title": "9 Must-Read New Sci-Fi and Fantasy Short Story Collections",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 7,
+          "slug": "34767759-9-must-read-new-sci-fi-and-fantasy-short-story-collections"
+        },
+        {
+          "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 6,
+          "slug": "72889a36-the-last-best-place-on-the-internet-by-richard-cooke-review-"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-30T06:00:49.893Z",
       "status": "quota",
@@ -2199,33 +2231,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-25T18:01:05.284Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 152,
-      "totalCandidates": 29,
-      "written": [
-        {
-          "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 17,
-          "slug": "aed7467a-harry-potter-review-hbo-delivers-a-whimsical-magical-reentry"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Why Lucius Malfoy From HBO's Harry Potter Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30T06:00:49.893Z"
+  "lastUpdated": "2026-12-30T08:00:45.155Z"
 }
