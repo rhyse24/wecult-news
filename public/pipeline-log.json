@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3473,
+  "totalArticles": 3476,
   "runs": [
+    {
+      "timestamp": "2026-12-30T13:53:24.437Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 180,
+      "totalCandidates": 47,
+      "written": [
+        {
+          "title": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 15,
+          "slug": "d052d084-pose-star-angelica-ross-slams-gay-harry-potter-fans-supporti"
+        },
+        {
+          "title": "‘Yellowstone’ Star Boots Southerland Dies at 80",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "slug": "a4a84e30-yellowstone-star-boots-southerland-dies-at-80"
+        },
+        {
+          "title": "‘Yellowstone’ Actor Marlin ‘Boots’ Southerland’s Cause of Death Revealed",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 9,
+          "slug": "9b7ec1e0-yellowstone-actor-marlin-boots-southerlands-cause-of-death-r"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Harry Potter Season 1 Episode 2: What Type Of Wand Is Ollivander Making?",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Russo brothers to explain themselves in theaters via Avengers: Doomsday directors’ commentary",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-30T12:00:49.043Z",
       "status": "success",
@@ -2195,40 +2242,7 @@
           ]
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-25T22:00:51.584Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 150,
-      "totalCandidates": 49,
-      "written": [
-        {
-          "title": " Genuine question: does anyone really care about DLSS 5 now? ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "a4d2c065-genuine-question-does-anyone-really-care-about-dlss-5-now"
-        },
-        {
-          "title": "What Is Every Gang And Faction In GTA 6?",
-          "category": "games",
-          "source": "TheGamer",
-          "score": 10,
-          "slug": "8a6f1265-what-is-every-gang-and-faction-in-gta-6"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "These Are The PS5 Games We Can't Wait To Play In 2027",
-          "category": "games",
-          "source": "TheGamer",
-          "score": 10,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30T12:00:49.043Z"
+  "lastUpdated": "2026-12-30T13:53:24.437Z"
 }
