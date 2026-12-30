@@ -1,6 +1,56 @@
 {
-  "totalArticles": 3467,
+  "totalArticles": 3470,
   "runs": [
+    {
+      "timestamp": "2026-12-30T10:01:06.714Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 174,
+      "totalCandidates": 18,
+      "written": [
+        {
+          "title": "7 Movies That Are Masterpieces From the First Scene to the Last",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 9,
+          "slug": "b3dc6489-7-movies-that-are-masterpieces-from-the-first-scene-to-the-l"
+        },
+        {
+          "title": "The 10 Best Horror Films of 2026",
+          "category": "film",
+          "source": "RogerEbert",
+          "score": 7,
+          "slug": "defd7324-the-10-best-horror-films-of-2026"
+        },
+        {
+          "title": "The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 6,
+          "slug": "41a3847b-the-necessary-foundation-opens-applications-for-inaugural-lg"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’",
+          "category": "film",
+          "source": "Variety",
+          "score": 7,
+          "reason": "quality_gate",
+          "errors": [
+            "EN body too long: 604 words (max 580)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-30T08:00:45.155Z",
       "status": "success",
@@ -2199,39 +2249,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-25T19:38:42.589Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 163,
-      "totalCandidates": 4,
-      "written": [
-        {
-          "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
-          "category": "books",
-          "source": "The Guardian Books",
-          "score": 4,
-          "slug": "062fa964-the-adventures-of-cliff-booth-by-quentin-tarantino-review-sp"
-        },
-        {
-          "title": "Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 3,
-          "slug": "2ba118b7-lee-stringer-who-wrote-a-celebrated-memoir-about-being-homel"
-        },
-        {
-          "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
-          "category": "books",
-          "source": "The Guardian Books",
-          "score": 3,
-          "slug": "ca3d453f-how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-b"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-30T08:00:45.155Z"
+  "lastUpdated": "2026-12-30T10:01:06.714Z"
 }
