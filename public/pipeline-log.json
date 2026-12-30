@@ -1,6 +1,31 @@
 {
-  "totalArticles": 3461,
+  "totalArticles": 3463,
   "runs": [
+    {
+      "timestamp": "2026-12-30T04:01:02.452Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 179,
+      "totalCandidates": 19,
+      "written": [
+        {
+          "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "9a33c62c-original-doctor-doom-actor-who-appears-in-avengers-doomsday-"
+        },
+        {
+          "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "5a064924-marvel-studios-is-developing-a-canon-map-database-so-that-mc"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-30T02:00:43.608Z",
       "status": "quota",
@@ -2250,47 +2275,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-25T13:21:37.293Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 174,
-      "totalCandidates": 40,
-      "written": [
-        {
-          "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 19,
-          "slug": "828266e6-harry-potter-premiere-adds-flashback-to-voldemort-killing-ha"
-        },
-        {
-          "title": "A New ‘Harry Potter,’ The Newly Married Bennet Sister, NBA Gets Animation, The NFL on Netflix",
-          "category": "tv",
-          "source": "TV Insider",
-          "score": 15,
-          "slug": "7dd1f51a-a-new-harry-potter-the-newly-married-bennet-sister-nba-gets-"
-        },
-        {
-          "title": "The Origin Of Einstein's Quote In Netflix's Dark Is Heartbreaking",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 14,
-          "slug": "a678df09-the-origin-of-einsteins-quote-in-netflixs-dark-is-heartbreak"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Harry Potter And The Philosopher's Stone Review: Like It Or Not, HBO's Series Adaptation Is Off To A Magical Start",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30T02:00:43.608Z"
+  "lastUpdated": "2026-12-30T04:01:02.452Z"
 }
