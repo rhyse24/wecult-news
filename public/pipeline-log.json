@@ -2,6 +2,16 @@
   "totalArticles": 3484,
   "runs": [
     {
+      "timestamp": "2026-12-30T22:00:43.729Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 188,
+      "totalCandidates": 19,
+      "written": [],
+      "rejected": []
+    },
+    {
       "timestamp": "2026-12-30T20:36:39.971Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2200,32 +2210,7 @@
           "reason": "gemini_fail"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-26T06:00:53.433Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 145,
-      "totalCandidates": 15,
-      "written": [],
-      "rejected": [
-        {
-          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30T20:36:39.971Z"
+  "lastUpdated": "2026-12-30T22:00:43.729Z"
 }
