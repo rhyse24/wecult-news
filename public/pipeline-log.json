@@ -2,6 +2,24 @@
   "totalArticles": 3484,
   "runs": [
     {
+      "timestamp": "2026-12-30T20:36:39.971Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 187,
+      "totalCandidates": 19,
+      "written": [],
+      "rejected": [
+        {
+          "title": "China’s Film Censors Grant ‘Dune: Part Three’ Last-Minute Reprieve Amid Dalai Lama Controversy",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-30T20:00:47.994Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2207,46 +2225,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-26T05:13:57.794Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 139,
-      "totalCandidates": 15,
-      "written": [],
-      "rejected": [
-        {
-          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-          "category": "film",
-          "source": "Variety",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "3 Best Action Thrillers To Watch on Netflix This Weekend (December 26-27)",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 12,
-          "reason": "gemini_fail"
-        },
-        {
-          "title": "5 Movies To Watch If You Like Werwulf",
-          "category": "film",
-          "source": "Looper",
-          "score": 12,
-          "reason": "gemini_fail"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30T20:00:47.994Z"
+  "lastUpdated": "2026-12-30T20:36:39.971Z"
 }
