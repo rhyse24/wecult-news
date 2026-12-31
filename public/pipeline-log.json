@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3495,
+  "totalArticles": 3498,
   "runs": [
+    {
+      "timestamp": "2026-12-31T12:05:05.301Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 175,
+      "totalCandidates": 4,
+      "written": [
+        {
+          "title": "21 New Books to Read in January: Sarah J. Maas, Karl Ove Knausgaard and More",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 7,
+          "slug": "d50f00e3-21-new-books-to-read-in-january-sarah-j-maas-karl-ove-knausg"
+        },
+        {
+          "title": "Books to look out for in 2027 – fiction",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 6,
+          "slug": "e3ea4bab-books-to-look-out-for-in-2027-fiction"
+        },
+        {
+          "title": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 6,
+          "slug": "45687025-the-shame-by-makenna-goodman-review-a-profound-portrait-of-a"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-31T12:00:10.161Z",
       "status": "success",
@@ -2079,40 +2111,7 @@
       "totalCandidates": 32,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-26T20:00:51.899Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 134,
-      "totalCandidates": 15,
-      "written": [
-        {
-          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "0e3ef937-jk-rowling-says-her-family-gave-hbos-new-harry-potter-series"
-        },
-        {
-          "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "3c3c97da-werwulf-composer-on-using-medieval-instruments-to-create-an-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-31T12:00:10.161Z"
+  "lastUpdated": "2026-12-31T12:05:05.301Z"
 }
