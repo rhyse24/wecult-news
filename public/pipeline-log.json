@@ -2,6 +2,24 @@
   "totalArticles": 3506,
   "runs": [
     {
+      "timestamp": "2026-12-31T22:00:51.996Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 175,
+      "totalCandidates": 23,
+      "written": [],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ Opens Third in China After Dalai Lama Row, Leads Early New Year’s Day Sales",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-31T20:00:45.858Z",
       "status": "quota",
       "articlesWritten": 0,
@@ -2164,39 +2182,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-27T04:59:37.187Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 142,
-      "totalCandidates": 3,
-      "written": [
-        {
-          "title": "Book Review: ‘The Shadow Stream,' by Kirk Lombard",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 4,
-          "slug": "4684aec9-book-review-the-shadow-stream-by-kirk-lombard"
-        },
-        {
-          "title": "The big books quiz of 2026",
-          "category": "books",
-          "source": "The Guardian Books",
-          "score": 2,
-          "slug": "1d605064-the-big-books-quiz-of-2026"
-        },
-        {
-          "title": "Lit Hub Weekly: December 21 – 25, 2026",
-          "category": "books",
-          "source": "Literary Hub",
-          "score": 2,
-          "slug": "b8c3a246-lit-hub-weekly-december-21-25-2026"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-31T20:00:45.858Z"
+  "lastUpdated": "2026-12-31T22:00:51.996Z"
 }
