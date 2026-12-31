@@ -2,6 +2,24 @@
   "totalArticles": 3501,
   "runs": [
     {
+      "timestamp": "2026-12-31T16:00:45.763Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 173,
+      "totalCandidates": 73,
+      "written": [],
+      "rejected": [
+        {
+          "title": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-31T14:01:01.672Z",
       "status": "success",
       "articlesWritten": 3,
@@ -2115,25 +2133,7 @@
       "totalCandidates": 3,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-26T23:28:10.498Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 141,
-      "totalCandidates": 32,
-      "written": [
-        {
-          "title": "5 Best TV Shows Like Dune",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "18c21cc8-5-best-tv-shows-like-dune"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-31T14:01:01.672Z"
+  "lastUpdated": "2026-12-31T16:00:45.763Z"
 }
