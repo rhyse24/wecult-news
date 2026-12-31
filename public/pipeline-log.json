@@ -1,6 +1,70 @@
 {
-  "totalArticles": 3492,
+  "totalArticles": 3495,
   "runs": [
+    {
+      "timestamp": "2026-12-31T12:00:10.161Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 181,
+      "totalCandidates": 43,
+      "written": [
+        {
+          "title": "The 28 Most Anticipated TV Shows of 2027",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 8,
+          "slug": "306c7e68-the-28-most-anticipated-tv-shows-of-2027"
+        },
+        {
+          "title": "Avengers: Doosmday 4DX screenings to remind us all what's really important: Chairs",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 8,
+          "slug": "f1968228-avengers-doosmday-4dx-screenings-to-remind-us-all-whats-real"
+        },
+        {
+          "title": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 7,
+          "slug": "57f3d340-from-midnight-in-paris-to-emily-in-paris-how-production-desi"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "HBO’s Harry Potter Makes a Baffling Decision That Breaks The Series’ Lore",
+          "category": "tv",
+          "source": "Den of Geek TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Cupertino: 4 Reasons You Should Use Winter Break To Catch Up On CBS' Offbeat Legal Drama",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "Quote Of The Day By Tom Hanks: 'I Start Thinking About Mistakes I Made With My Own Kids And...'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 7,
+          "reason": "hallucination_guard"
+        },
+        {
+          "title": "What To Watch Thursday: New Year's Rockin' Eve, Nashville's Big Bash On CBS, And More",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 7,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 14 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-31T10:00:54.338Z",
       "status": "success",
@@ -2048,42 +2112,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-26T18:41:52.340Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 134,
-      "totalCandidates": 15,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 14 words (max 12)"
-          ]
-        },
-        {
-          "title": "5 Reasons Why Avengers: Doomsday Has The Worst Marvel Post-Credit Scene",
-          "category": "film",
-          "source": "Looper",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-31T10:00:54.338Z"
+  "lastUpdated": "2026-12-31T12:00:10.161Z"
 }
