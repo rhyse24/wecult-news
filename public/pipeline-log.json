@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3501,
+  "totalArticles": 3504,
   "runs": [
+    {
+      "timestamp": "2026-12-31T18:00:45.041Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 179,
+      "totalCandidates": 76,
+      "written": [
+        {
+          "title": "Our Biggest 2026 Gaming Obsessions",
+          "category": "games",
+          "source": "GameSpot",
+          "score": 15,
+          "slug": "637593c9-our-biggest-2026-gaming-obsessions"
+        },
+        {
+          "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "7d0a95ca-why-gta-6-players-believe-rockstar-will-soon-add-an-options-"
+        },
+        {
+          "title": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 13,
+          "slug": "f73e4423-my-friend-died-before-gta-6-now-im-playing-for-both-of-us"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-31T16:00:45.763Z",
       "status": "quota",
@@ -2123,17 +2155,7 @@
       "totalCandidates": 3,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-27T00:01:03.617Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 132,
-      "totalCandidates": 3,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-31T16:00:45.763Z"
+  "lastUpdated": "2026-12-31T18:00:45.041Z"
 }
