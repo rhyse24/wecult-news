@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3484,
+  "totalArticles": 3485,
   "runs": [
+    {
+      "timestamp": "2026-12-31T04:00:47.952Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 190,
+      "totalCandidates": 22,
+      "written": [
+        {
+          "title": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "ae0f99be-marvel-posts-black-widow-tribute-video-after-avengers-doomsd"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-31T02:18:35.617Z",
       "status": "quota",
@@ -2073,40 +2091,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-26T12:40:59.383Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 141,
-      "totalCandidates": 12,
-      "written": [
-        {
-          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "slug": "ce72ab45-christmas-eve-box-office-avengers-doomsday-leads-with-sizabl"
-        },
-        {
-          "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "dc1367ca-shah-rukh-khans-king-to-lose-sequence-following-legal-notice"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-          "category": "film",
-          "source": "Variety",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-31T02:18:35.617Z"
+  "lastUpdated": "2026-12-31T04:00:47.952Z"
 }
