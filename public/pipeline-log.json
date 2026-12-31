@@ -2,6 +2,24 @@
   "totalArticles": 3506,
   "runs": [
     {
+      "timestamp": "2026-12-31T20:00:45.858Z",
+      "status": "quota",
+      "articlesWritten": 0,
+      "quotaExhausted": true,
+      "totalFetched": 178,
+      "totalCandidates": 23,
+      "written": [],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ Opens Third in China After Dalai Lama Row, Leads Early New Year’s Day Sales",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-31T19:45:57.340Z",
       "status": "quota",
       "articlesWritten": 2,
@@ -2178,17 +2196,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-27T04:00:53.011Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 142,
-      "totalCandidates": 3,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-31T19:45:57.340Z"
+  "lastUpdated": "2026-12-31T20:00:45.858Z"
 }
