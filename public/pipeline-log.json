@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3489,
+  "totalArticles": 3492,
   "runs": [
+    {
+      "timestamp": "2026-12-31T10:00:54.338Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 181,
+      "totalCandidates": 21,
+      "written": [
+        {
+          "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "3dc7e8d8-robert-eggers-werwulf-denied-certification-in-india-censor-b"
+        },
+        {
+          "title": "40 Movies We Can’t Wait to See in 2027",
+          "category": "film",
+          "source": "RogerEbert",
+          "score": 14,
+          "slug": "e3a3637b-40-movies-we-cant-wait-to-see-in-2027"
+        },
+        {
+          "title": "Susan Boyle Says She Wants to Sing James Bond Theme",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "0e4e74bf-susan-boyle-says-she-wants-to-sing-james-bond-theme"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "‘Dune: Part Three’ Hits $400M Globally at Faster Pace Than Second Movie",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-31T08:01:04.884Z",
       "status": "success",
@@ -2043,25 +2083,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-26T18:01:10.312Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 133,
-      "totalCandidates": 15,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-31T08:01:04.884Z"
+  "lastUpdated": "2026-12-31T10:00:54.338Z"
 }
