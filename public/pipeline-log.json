@@ -1,6 +1,49 @@
 {
-  "totalArticles": 3504,
+  "totalArticles": 3506,
   "runs": [
+    {
+      "timestamp": "2026-12-31T19:45:57.340Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 176,
+      "totalCandidates": 31,
+      "written": [
+        {
+          "title": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate Soars and More",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 14,
+          "slug": "4a859a4c-media-stocks-2026-winners-losers-netflix-and-skydance-stumbl"
+        },
+        {
+          "title": "Quote Of The Day By Tom Hanks: 'I Start Thinking About Mistakes I Made With My Own Kids And...'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 10,
+          "slug": "fb7bcdd4-quote-of-the-day-by-tom-hanks-i-start-thinking-about-mistake"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "HBO’s Harry Potter Makes a Baffling Decision That Breaks The Series’ Lore",
+          "category": "tv",
+          "source": "Den of Geek TV",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Neal McDonough Wants His ‘Yellowstone’ Character in ‘Dutton Ranch’ — Is He Alive?",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 10,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 13 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-31T18:00:45.041Z",
       "status": "success",
@@ -2145,17 +2188,7 @@
       "totalCandidates": 3,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-27T02:00:58.051Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 140,
-      "totalCandidates": 3,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-31T18:00:45.041Z"
+  "lastUpdated": "2026-12-31T19:45:57.340Z"
 }
