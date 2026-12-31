@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3498,
+  "totalArticles": 3501,
   "runs": [
+    {
+      "timestamp": "2026-12-31T14:01:01.672Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 169,
+      "totalCandidates": 16,
+      "written": [
+        {
+          "title": "‘Dune: Part Three’ Hits $400M Globally at Faster Pace Than Second Movie",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 13,
+          "slug": "0c136b71-dune-part-three-hits-400m-globally-at-faster-pace-than-secon"
+        },
+        {
+          "title": "‘The King’s Warden,’ ‘The Odyssey’ Lead 2026 Korea Box Office Rebound",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "slug": "c834b53a-the-kings-warden-the-odyssey-lead-2026-korea-box-office-rebo"
+        },
+        {
+          "title": " Forget Skynet: 2001’s HAL May Be the Better Warning About AI",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 10,
+          "slug": "f16948a4-forget-skynet-2001s-hal-may-be-the-better-warning-about-ai"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2026-12-31T12:05:05.301Z",
       "status": "success",
@@ -2101,17 +2133,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-26T22:00:54.861Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 137,
-      "totalCandidates": 32,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2026-12-31T12:05:05.301Z"
+  "lastUpdated": "2026-12-31T14:01:01.672Z"
 }
