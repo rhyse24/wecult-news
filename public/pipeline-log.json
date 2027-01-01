@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3530,
+  "totalArticles": 3533,
   "runs": [
+    {
+      "timestamp": "2027-01-01T20:01:10.677Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 154,
+      "totalCandidates": 36,
+      "written": [
+        {
+          "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+          "category": "tv",
+          "source": "Anime News Network",
+          "score": 13,
+          "slug": "2a042790-disney-2027-korean-slate-includes-live-action-series-of-3-we"
+        },
+        {
+          "title": "Dexter: Resurrection Showrunner Clyde Phillips Talks Finale's Violent Ripper/FBK Showdowns, Teases Quinn's Fate In Season 3",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "slug": "0d9cb7fe-dexter-resurrection-showrunner-clyde-phillips-talks-finales-"
+        },
+        {
+          "title": "Official Ahsoka season 2 trailer finishes out the year with zombies, witches, and big ol' droids",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 11,
+          "slug": "4ed2d9bd-official-ahsoka-season-2-trailer-finishes-out-the-year-with-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "5 Actors Who Should Play Sirius Black In The Harry Potter HBO TV Series",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 16,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T18:01:29.976Z",
       "status": "success",
@@ -2112,26 +2159,7 @@
         }
       ],
       "filterNote": "1 aday işlendi, tümü kalite/hallüsinasyon kontrolünden geçemedi"
-    },
-    {
-      "timestamp": "2026-12-28T02:00:51.354Z",
-      "status": "filtered",
-      "articlesWritten": 0,
-      "quotaExhausted": false,
-      "totalFetched": 130,
-      "totalCandidates": 1,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Book Review: ‘Magazine,’ by Ben Lasman",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 7,
-          "reason": "topic_dedup_recent"
-        }
-      ],
-      "filterNote": "1 aday işlendi, tümü kalite/hallüsinasyon kontrolünden geçemedi"
     }
   ],
-  "lastUpdated": "2027-01-01T18:01:29.976Z"
+  "lastUpdated": "2027-01-01T20:01:10.677Z"
 }
