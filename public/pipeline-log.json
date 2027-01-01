@@ -1,6 +1,49 @@
 {
-  "totalArticles": 3533,
+  "totalArticles": 3534,
   "runs": [
+    {
+      "timestamp": "2027-01-01T22:00:50.474Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 165,
+      "totalCandidates": 22,
+      "written": [
+        {
+          "title": "10 Films to See in January",
+          "category": "film",
+          "source": "The Film Stage",
+          "score": 13,
+          "slug": "28c453c6-10-films-to-see-in-january"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
+          "category": "film",
+          "source": "Variety",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "The Most Anticipated Movies of 2027",
+          "category": "film",
+          "source": "Hollywood Reporter",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 7,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 16 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T20:01:10.677Z",
       "status": "success",
@@ -2140,26 +2183,7 @@
       "totalCandidates": 1,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-28T04:00:36.805Z",
-      "status": "filtered",
-      "articlesWritten": 0,
-      "quotaExhausted": false,
-      "totalFetched": 132,
-      "totalCandidates": 1,
-      "written": [],
-      "rejected": [
-        {
-          "title": "Book Review: ‘Magazine,’ by Ben Lasman",
-          "category": "books",
-          "source": "NY Times Books",
-          "score": 5,
-          "reason": "topic_dedup_recent"
-        }
-      ],
-      "filterNote": "1 aday işlendi, tümü kalite/hallüsinasyon kontrolünden geçemedi"
     }
   ],
-  "lastUpdated": "2027-01-01T20:01:10.677Z"
+  "lastUpdated": "2027-01-01T22:00:50.474Z"
 }
