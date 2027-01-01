@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3512,
+  "totalArticles": 3515,
   "runs": [
+    {
+      "timestamp": "2027-01-01T09:29:43.404Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 175,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "Scarlett Johansson got an early Valentine from Marvel Studios",
+          "category": "tv",
+          "source": "AV Club",
+          "score": 9,
+          "slug": "92061541-scarlett-johansson-got-an-early-valentine-from-marvel-studio"
+        },
+        {
+          "title": "All the Taylor Sheridan Shows Coming in 2027",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 8,
+          "slug": "dedadb5e-all-the-taylor-sheridan-shows-coming-in-2027"
+        },
+        {
+          "title": "Netflix Removes ‘FIFA World Cup: Launch Edition’ Game Without Warning",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 8,
+          "slug": "b5bf3bf6-netflix-removes-fifa-world-cup-launch-edition-game-without-w"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "HBO’s Harry Potter Makes a Baffling Decision That Breaks The Series’ Lore",
+          "category": "tv",
+          "source": "Den of Geek TV",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Cupertino: 4 Reasons You Should Use Winter Break To Catch Up On CBS' Offbeat Legal Drama",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 8,
+          "reason": "gemini_fail"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T08:00:38.956Z",
       "status": "success",
@@ -2063,40 +2117,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-27T16:00:35.316Z",
-      "status": "quota",
-      "articlesWritten": 2,
-      "quotaExhausted": true,
-      "totalFetched": 127,
-      "totalCandidates": 26,
-      "written": [
-        {
-          "title": "The First Dune Sequel Adaptation Was A Sci-Fi Channel Miniseries Starring James McAvoy",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "6fc5586d-the-first-dune-sequel-adaptation-was-a-sci-fi-channel-minise"
-        },
-        {
-          "title": "Before Their DC Movie, This Superhero Team Had A Live-Action Series On The WB",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 12,
-          "slug": "b928f52e-before-their-dc-movie-this-superhero-team-had-a-live-action-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 14,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-01T08:00:38.956Z"
+  "lastUpdated": "2027-01-01T09:29:43.404Z"
 }
