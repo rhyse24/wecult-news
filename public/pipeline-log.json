@@ -1,6 +1,53 @@
 {
-  "totalArticles": 3517,
+  "totalArticles": 3520,
   "runs": [
+    {
+      "timestamp": "2027-01-01T12:00:50.370Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 171,
+      "totalCandidates": 19,
+      "written": [
+        {
+          "title": "New to Streaming: Frederick Wiseman, Digger, The Weight, The Rivals of Amziah King & More",
+          "category": "film",
+          "source": "The Film Stage",
+          "score": 10,
+          "slug": "8cee4ad2-new-to-streaming-frederick-wiseman-digger-the-weight-the-riv"
+        },
+        {
+          "title": "The Best Movie Posters of 2026",
+          "category": "film",
+          "source": "The Film Stage",
+          "score": 7,
+          "slug": "ec93386b-the-best-movie-posters-of-2026"
+        },
+        {
+          "title": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+          "category": "film",
+          "source": "Variety",
+          "score": 6,
+          "slug": "91db9f64-caroline-thompson-nightmare-before-christmas-and-edward-scis"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "The 10 Most Defining Movies of the 2020s So Far",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 9,
+          "reason": "hallucination_guard"
+        },
+        {
+          "title": "40 Shows We Can’t Wait to See in 2027",
+          "category": "film",
+          "source": "RogerEbert",
+          "score": 8,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T10:00:49.992Z",
       "status": "quota",
@@ -2063,50 +2110,7 @@
       "totalCandidates": 53,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-27T18:45:23.960Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 124,
-      "totalCandidates": 26,
-      "written": [
-        {
-          "title": "Why Petunia Dursley From HBO's Harry Potter Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "1e862a78-why-petunia-dursley-from-hbos-harry-potter-looks-so-familiar"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Yep, You Did Hear Hedwig's Theme In Harry Potter's Premiere Episodes — Here's Why",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 14 words (max 12)"
-          ]
-        },
-        {
-          "title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 15,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for",
-          "category": "tv",
-          "source": "THR TV",
-          "score": 12,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-01T10:00:49.992Z"
+  "lastUpdated": "2027-01-01T12:00:50.370Z"
 }
