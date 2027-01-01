@@ -1,6 +1,42 @@
 {
-  "totalArticles": 3515,
+  "totalArticles": 3517,
   "runs": [
+    {
+      "timestamp": "2027-01-01T10:00:49.992Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 174,
+      "totalCandidates": 70,
+      "written": [
+        {
+          "title": "The final RPS Christmas Cracker 2026",
+          "category": "games",
+          "source": "Rock Paper Shotgun",
+          "score": 12,
+          "slug": "d51e5f7c-the-final-rps-christmas-cracker-2026"
+        },
+        {
+          "title": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 10,
+          "slug": "03a9c154-pragmata-director-says-its-up-to-the-player-to-decide-whethe"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "First PlayStation Plus Games for 2027 Confirmed",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 9,
+          "reason": "quality_gate",
+          "errors": [
+            "Headline too long: 15 words (max 12)"
+          ]
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T09:29:43.404Z",
       "status": "success",
@@ -2070,54 +2106,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-27T18:00:38.887Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 126,
-      "totalCandidates": 13,
-      "written": [
-        {
-          "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
-          "category": "film",
-          "source": "Variety",
-          "score": 12,
-          "slug": "21e70f1a-carrie-fisher-remembered-by-daughter-billie-lourd-in-emotion"
-        },
-        {
-          "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
-          "category": "film",
-          "source": "Hollywood Reporter",
-          "score": 11,
-          "slug": "57773fe4-jumanji-devours-second-best-franchise-opening-with-56m-as-do"
-        },
-        {
-          "title": "7 Movies Like Dune, but Better",
-          "category": "film",
-          "source": "Collider Film",
-          "score": 10,
-          "slug": "a355ba7c-7-movies-like-dune-but-better"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-          "category": "film",
-          "source": "Variety",
-          "score": 21,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "5 Harry Potter Child Stars Who Grew Up To Have Surprising Careers",
-          "category": "film",
-          "source": "Looper",
-          "score": 11,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-01T09:29:43.404Z"
+  "lastUpdated": "2027-01-01T10:00:49.992Z"
 }
