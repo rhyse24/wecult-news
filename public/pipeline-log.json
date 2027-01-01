@@ -1,6 +1,24 @@
 {
-  "totalArticles": 3507,
+  "totalArticles": 3508,
   "runs": [
+    {
+      "timestamp": "2027-01-01T02:00:40.821Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 177,
+      "totalCandidates": 70,
+      "written": [
+        {
+          "title": " Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next ",
+          "category": "games",
+          "source": "PC Gamer",
+          "score": 16,
+          "slug": "85ea3c77-queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-r"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2027-01-01T01:16:48.902Z",
       "status": "quota",
@@ -2103,50 +2121,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-27T10:00:51.653Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 135,
-      "totalCandidates": 53,
-      "written": [
-        {
-          "title": " Stardew Valley is still king of cozy gaming and that's healthy, actually ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 15,
-          "slug": "5dd980a2-stardew-valley-is-still-king-of-cozy-gaming-and-thats-health"
-        },
-        {
-          "title": "007 First Light Reaffirms IO Interactive Is The Best In The Business At One Very Particular Thing",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 11,
-          "slug": "cdf6fe68-007-first-light-reaffirms-io-interactive-is-the-best-in-the-"
-        },
-        {
-          "title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
-          "category": "games",
-          "source": "Nintendo Life",
-          "score": 11,
-          "slug": "202f08f3-zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Fortnite x The Lord of the Rings release countdown: Exact date and time",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 12,
-          "reason": "quality_gate",
-          "errors": [
-            "Headline too long: 15 words (max 12)"
-          ]
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-01T01:16:48.902Z"
+  "lastUpdated": "2027-01-01T02:00:40.821Z"
 }
