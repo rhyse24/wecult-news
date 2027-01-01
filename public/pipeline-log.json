@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3523,
+  "totalArticles": 3526,
   "runs": [
+    {
+      "timestamp": "2027-01-01T16:00:50.483Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 161,
+      "totalCandidates": 4,
+      "written": [
+        {
+          "title": "Books to look out for in 2027 – nonfiction",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 9,
+          "slug": "f143aff6-books-to-look-out-for-in-2027-nonfiction"
+        },
+        {
+          "title": "Alice Winn: ‘Bridget Jones’s Diary is still one of the funniest books I’ve ever read’",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 9,
+          "slug": "f7496698-alice-winn-bridget-joness-diary-is-still-one-of-the-funniest"
+        },
+        {
+          "title": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 4,
+          "slug": "06cee97d-fleeting-encounters-on-london-buses-by-michle-roberts-review"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2027-01-01T14:01:07.466Z",
       "status": "success",
@@ -2108,39 +2140,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-27T22:00:29.893Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 130,
-      "totalCandidates": 54,
-      "written": [
-        {
-          "title": "Christmas isn’t the same when I’m not baking cookies for an amnesiac robot in Destiny 2",
-          "category": "games",
-          "source": "Destructoid",
-          "score": 16,
-          "slug": "5b4a4749-christmas-isnt-the-same-when-im-not-baking-cookies-for-an-am"
-        },
-        {
-          "title": "What to Expect From Xbox in 2027",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "c0f3183f-what-to-expect-from-xbox-in-2027"
-        },
-        {
-          "title": " Doja Cat has spoken: 'Square Enix your website is so garbage' ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 13,
-          "slug": "c133c9da-doja-cat-has-spoken-square-enix-your-website-is-so-garbage"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-01T14:01:07.466Z"
+  "lastUpdated": "2027-01-01T16:00:50.483Z"
 }
