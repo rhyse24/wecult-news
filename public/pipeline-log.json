@@ -1,6 +1,38 @@
 {
-  "totalArticles": 3509,
+  "totalArticles": 3512,
   "runs": [
+    {
+      "timestamp": "2027-01-01T08:00:38.956Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 177,
+      "totalCandidates": 21,
+      "written": [
+        {
+          "title": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "slug": "13431e49-sri-ramakrishna-two-part-biopic-in-the-works-from-avijatrik-"
+        },
+        {
+          "title": "Marvel Confirms Kang The Conqueror's Fate In Avengers: Doomsday",
+          "category": "film",
+          "source": "Looper",
+          "score": 13,
+          "slug": "92184819-marvel-confirms-kang-the-conquerors-fate-in-avengers-doomsda"
+        },
+        {
+          "title": "Inde Navarrette Explains Why Obsession Became a Dating Scene Red Flags Test",
+          "category": "film",
+          "source": "Den of Geek Film",
+          "score": 12,
+          "slug": "abe6c797-inde-navarrette-explains-why-obsession-became-a-dating-scene"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2027-01-01T06:00:45.172Z",
       "status": "quota",
@@ -2064,39 +2096,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-27T14:01:07.193Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 123,
-      "totalCandidates": 50,
-      "written": [
-        {
-          "title": "GTA 6 Leaker Claims New Update Will Let You “Reduce Vignetting”",
-          "category": "games",
-          "source": "TheGamer",
-          "score": 12,
-          "slug": "d327d224-gta-6-leaker-claims-new-update-will-let-you-reduce-vignettin"
-        },
-        {
-          "title": " PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2 ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 11,
-          "slug": "b8838a3d-pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is"
-        },
-        {
-          "title": "Talking Point: What Are You Playing This Weekend? - Issue 664",
-          "category": "games",
-          "source": "Push Square",
-          "score": 11,
-          "slug": "11d60098-talking-point-what-are-you-playing-this-weekend---issue-664"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-01T06:00:45.172Z"
+  "lastUpdated": "2027-01-01T08:00:38.956Z"
 }
