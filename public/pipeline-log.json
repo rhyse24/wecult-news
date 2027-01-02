@@ -1,6 +1,31 @@
 {
-  "totalArticles": 3556,
+  "totalArticles": 3558,
   "runs": [
+    {
+      "timestamp": "2027-01-02T19:15:53.509Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 133,
+      "totalCandidates": 60,
+      "written": [
+        {
+          "title": "Cinema forced to halt Avengers: Doomsday screening over “stinky feet” smell",
+          "category": "games",
+          "source": "Dexerto",
+          "score": 15,
+          "slug": "8fdc50cf-cinema-forced-to-halt-avengers-doomsday-screening-over-stink"
+        },
+        {
+          "title": "Skyblivion, the fan-made Oblivion remake built in Skyrim's engine, finally has a release date",
+          "category": "games",
+          "source": "Eurogamer",
+          "score": 12,
+          "slug": "fffb6c53-skyblivion-the-fan-made-oblivion-remake-built-in-skyrims-eng"
+        }
+      ],
+      "rejected": []
+    },
     {
       "timestamp": "2027-01-02T18:00:45.853Z",
       "status": "quota",
@@ -2238,25 +2263,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-29T02:00:31.046Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 165,
-      "totalCandidates": 59,
-      "written": [
-        {
-          "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 13,
-          "slug": "0000e9df-actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-02T18:00:45.853Z"
+  "lastUpdated": "2027-01-02T19:15:53.509Z"
 }
