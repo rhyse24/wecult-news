@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3543,
+  "totalArticles": 3546,
   "runs": [
+    {
+      "timestamp": "2027-01-02T12:00:49.345Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 149,
+      "totalCandidates": 51,
+      "written": [
+        {
+          "title": "How to solve the Vice Squad ’86 case in GTA 6",
+          "category": "games",
+          "source": "Destructoid",
+          "score": 11,
+          "slug": "6ca5d7ce-how-to-solve-the-vice-squad-86-case-in-gta-6"
+        },
+        {
+          "title": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 10,
+          "slug": "6e7c6608-rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-r"
+        },
+        {
+          "title": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
+          "category": "games",
+          "source": "IGN Games",
+          "score": 8,
+          "slug": "5f3cb829-final-fantasy-resonance-map-and-guide-your-100-completion-co"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Talking Point: What Are You Playing This Weekend? (2nd January)",
+          "category": "games",
+          "source": "Nintendo Life",
+          "score": 11,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-02T10:00:46.382Z",
       "status": "success",
@@ -2113,40 +2153,7 @@
       "totalCandidates": 12,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-28T18:00:54.953Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 142,
-      "totalCandidates": 33,
-      "written": [
-        {
-          "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 16,
-          "slug": "6aece00a-kit-harington-says-controversy-around-jk-rowling-and-harry-p"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "Why Molly Weasley From HBO's Harry Potter Looks So Familiar",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        },
-        {
-          "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
-          "category": "tv",
-          "source": "Variety TV",
-          "score": 13,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-02T10:00:46.382Z"
+  "lastUpdated": "2027-01-02T12:00:49.345Z"
 }
