@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3540,
+  "totalArticles": 3543,
   "runs": [
+    {
+      "timestamp": "2027-01-02T10:00:46.382Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 151,
+      "totalCandidates": 34,
+      "written": [
+        {
+          "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 15,
+          "slug": "8794d2cb-critic-removes-negative-harry-potter-review-from-rotten-toma"
+        },
+        {
+          "title": "‘The Twin’ Review: Netflix Starts 2027 Strong With Jamie Dornan Twisty Drama",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 15,
+          "slug": "7fc5901a-the-twin-review-netflix-starts-2027-strong-with-jamie-dornan"
+        },
+        {
+          "title": "5 Things to Know About ‘Neuromancer’ Before Watching",
+          "category": "tv",
+          "source": "TV Insider",
+          "score": 12,
+          "slug": "461e1f73-5-things-to-know-about-neuromancer-before-watching"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Quote Of The Day By Gary Sinise: 'I Thought I Knew Everything, But...'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-02T08:00:51.766Z",
       "status": "success",
@@ -2106,39 +2146,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-28T16:00:38.485Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 142,
-      "totalCandidates": 55,
-      "written": [
-        {
-          "title": " The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026 ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 15,
-          "slug": "382cf929-the-future-of-fallout-and-the-elder-scrolls-everything-bethe"
-        },
-        {
-          "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
-          "category": "games",
-          "source": "Dexerto",
-          "score": 12,
-          "slug": "2339d320-gta-6-players-think-airbnb-feature-was-scrapped-after-findin"
-        },
-        {
-          "title": " PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW ",
-          "category": "games",
-          "source": "PC Gamer",
-          "score": 11,
-          "slug": "7ebd600f-pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-02T08:00:51.766Z"
+  "lastUpdated": "2027-01-02T10:00:46.382Z"
 }
