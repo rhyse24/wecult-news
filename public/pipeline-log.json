@@ -1,6 +1,39 @@
 {
-  "totalArticles": 3552,
+  "totalArticles": 3554,
   "runs": [
+    {
+      "timestamp": "2027-01-02T16:00:48.951Z",
+      "status": "success",
+      "articlesWritten": 2,
+      "quotaExhausted": false,
+      "totalFetched": 135,
+      "totalCandidates": 3,
+      "written": [
+        {
+          "title": "Book Review: ‘Sisters Alone,’ by Shifa Saltagi Safadi",
+          "category": "books",
+          "source": "NY Times Books",
+          "score": 7,
+          "slug": "cbeb8998-book-review-sisters-alone-by-shifa-saltagi-safadi"
+        },
+        {
+          "title": "1,200+ LGBTQ Books That Came Out in 2026",
+          "category": "books",
+          "source": "Book Riot",
+          "score": 4,
+          "slug": "eee58427-1200-lgbtq-books-that-came-out-in-2026"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "The books to look out for in 2027",
+          "category": "books",
+          "source": "The Guardian Books",
+          "score": 5,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-02T14:01:00.162Z",
       "status": "success",
@@ -2193,25 +2226,7 @@
       "totalCandidates": 60,
       "written": [],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-29T00:03:49.283Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 154,
-      "totalCandidates": 34,
-      "written": [
-        {
-          "title": "Harry Potter Draws 46.8 Million Viewers Worldwide, Sets HBO Premiere Record",
-          "category": "tv",
-          "source": "TVLine",
-          "score": 17,
-          "slug": "eb8091e3-harry-potter-draws-468-million-viewers-worldwide-sets-hbo-pr"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-02T14:01:00.162Z"
+  "lastUpdated": "2027-01-02T16:00:48.951Z"
 }
