@@ -1,6 +1,32 @@
 {
-  "totalArticles": 3536,
+  "totalArticles": 3537,
   "runs": [
+    {
+      "timestamp": "2027-01-02T04:00:51.405Z",
+      "status": "quota",
+      "articlesWritten": 1,
+      "quotaExhausted": true,
+      "totalFetched": 156,
+      "totalCandidates": 37,
+      "written": [
+        {
+          "title": "Harry Potter's Argus Filch Actor Had A Different Role In One Of The Warner Bros. Movies",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 17,
+          "slug": "62189cfd-harry-potters-argus-filch-actor-had-a-different-role-in-one-"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+          "category": "tv",
+          "source": "Variety TV",
+          "score": 15,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-02T02:00:50.380Z",
       "status": "quota",
@@ -2136,39 +2162,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-28T10:00:36.731Z",
-      "status": "success",
-      "articlesWritten": 3,
-      "quotaExhausted": false,
-      "totalFetched": 135,
-      "totalCandidates": 54,
-      "written": [
-        {
-          "title": "The fourth RPS Christmas Cracker 2026",
-          "category": "games",
-          "source": "Rock Paper Shotgun",
-          "score": 12,
-          "slug": "38f44e14-the-fourth-rps-christmas-cracker-2026"
-        },
-        {
-          "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-          "category": "games",
-          "source": "IGN Games",
-          "score": 11,
-          "slug": "92170de7-emergency-doctors-say-they-want-violent-hospital-missions-re"
-        },
-        {
-          "title": "2026’s Best Games Showed AI For The Villain It Truly Is",
-          "category": "games",
-          "source": "GameSpot",
-          "score": 11,
-          "slug": "378f5252-2026s-best-games-showed-ai-for-the-villain-it-truly-is"
-        }
-      ],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-02T02:00:50.380Z"
+  "lastUpdated": "2027-01-02T04:00:51.405Z"
 }
