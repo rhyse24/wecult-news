@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3546,
+  "totalArticles": 3549,
   "runs": [
+    {
+      "timestamp": "2027-01-02T13:17:02.373Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 149,
+      "totalCandidates": 17,
+      "written": [
+        {
+          "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "slug": "ceb90452-spider-man-the-odyssey-and-avengers-doomsday-drive-2026-uk-i"
+        },
+        {
+          "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+          "category": "film",
+          "source": "Variety",
+          "score": 16,
+          "slug": "02810b0d-20-best-movies-new-to-streaming-in-january-primetime-fjord-h"
+        },
+        {
+          "title": "The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 8,
+          "slug": "e2da40ca-the-10-most-universally-loved-psychological-thrillers-of-the"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Florence Pugh’s 3-Part Sci-Fi Epic Is a 10/10 Weekend Binge",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 12,
+          "reason": "hallucination_guard"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-02T12:00:49.345Z",
       "status": "success",
@@ -2143,17 +2183,7 @@
           "reason": "topic_dedup_recent"
         }
       ]
-    },
-    {
-      "timestamp": "2026-12-28T20:00:54.907Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 123,
-      "totalCandidates": 12,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-02T12:00:49.345Z"
+  "lastUpdated": "2027-01-02T13:17:02.373Z"
 }
