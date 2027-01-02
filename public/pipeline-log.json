@@ -1,6 +1,60 @@
 {
-  "totalArticles": 3549,
+  "totalArticles": 3552,
   "runs": [
+    {
+      "timestamp": "2027-01-02T14:01:00.162Z",
+      "status": "success",
+      "articlesWritten": 3,
+      "quotaExhausted": false,
+      "totalFetched": 145,
+      "totalCandidates": 32,
+      "written": [
+        {
+          "title": "‘Black Mirror’ Creator’s New Netflix Comedy ‘Blackmere’ Sets February Release Date and Adds 13 More Cast Members",
+          "category": "tv",
+          "source": "What's on Netflix",
+          "score": 10,
+          "slug": "c1125148-black-mirror-creators-new-netflix-comedy-blackmere-sets-febr"
+        },
+        {
+          "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
+          "category": "tv",
+          "source": "Anime News Network",
+          "score": 8,
+          "slug": "415a4fe9-mangagamer-launches-rose-guns-days-visual-novels-season-3"
+        },
+        {
+          "title": "Ghosts Is A Remake Of A British Sitcom (And There Are Even More Versions Of The Show)",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 7,
+          "slug": "5331aaea-ghosts-is-a-remake-of-a-british-sitcom-and-there-are-even-mo"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "5 Best 'Very Special Episodes' From '70s Sitcoms",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "gemini_fail"
+        },
+        {
+          "title": "Quote Of The Day By Gary Sinise: 'I Thought I Knew Everything, But...'",
+          "category": "tv",
+          "source": "TVLine",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
+          "category": "tv",
+          "source": "THR TV",
+          "score": 12,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-02T13:17:02.373Z",
       "status": "success",
@@ -2157,33 +2211,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-28T22:01:00.881Z",
-      "status": "quota",
-      "articlesWritten": 1,
-      "quotaExhausted": true,
-      "totalFetched": 152,
-      "totalCandidates": 15,
-      "written": [
-        {
-          "title": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "slug": "3878743a-kit-harington-calls-out-james-bond-casting-search-as-shockin"
-        }
-      ],
-      "rejected": [
-        {
-          "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
-          "category": "film",
-          "source": "Variety",
-          "score": 17,
-          "reason": "topic_dedup_recent"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-02T13:17:02.373Z"
+  "lastUpdated": "2027-01-02T14:01:00.162Z"
 }
