@@ -1,6 +1,46 @@
 {
-  "totalArticles": 3554,
+  "totalArticles": 3556,
   "runs": [
+    {
+      "timestamp": "2027-01-02T18:00:45.853Z",
+      "status": "quota",
+      "articlesWritten": 2,
+      "quotaExhausted": true,
+      "totalFetched": 134,
+      "totalCandidates": 16,
+      "written": [
+        {
+          "title": "Netflix’s New Sci-Fi Movie Recruited the ‘Star Wars’ Legend Behind Darth Vader and R2-D2",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 11,
+          "slug": "cda57aad-netflixs-new-sci-fi-movie-recruited-the-star-wars-legend-beh"
+        },
+        {
+          "title": "6 Movies Like James Bond, but Better",
+          "category": "film",
+          "source": "Collider Film",
+          "score": 10,
+          "slug": "0937b4b9-6-movies-like-james-bond-but-better"
+        }
+      ],
+      "rejected": [
+        {
+          "title": "Box Office: ‘Avengers: Doomsday’ Holds at No. 1 With $21 Million, ‘Jumanji 3’ Follows With $12.3 Million on New Year’s Day",
+          "category": "film",
+          "source": "Variety",
+          "score": 17,
+          "reason": "topic_dedup_recent"
+        },
+        {
+          "title": "Critics Choice Awards Predictions: Can ‘You Can See Everything’ Conquer Christopher Nolan’s ‘The Odyssey’?",
+          "category": "film",
+          "source": "Variety",
+          "score": 14,
+          "reason": "topic_dedup_recent"
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-02T16:00:48.951Z",
       "status": "success",
@@ -2216,17 +2256,7 @@
         }
       ],
       "rejected": []
-    },
-    {
-      "timestamp": "2026-12-29T00:34:25.785Z",
-      "status": "quota",
-      "articlesWritten": 0,
-      "quotaExhausted": true,
-      "totalFetched": 162,
-      "totalCandidates": 60,
-      "written": [],
-      "rejected": []
     }
   ],
-  "lastUpdated": "2027-01-02T16:00:48.951Z"
+  "lastUpdated": "2027-01-02T18:00:45.853Z"
 }
